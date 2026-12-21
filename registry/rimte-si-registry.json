@@ -1,0 +1,4802 @@
+{
+  "registry_id": "RIMTE-SI-REGISTRY",
+  "version": "0.1.0",
+  "project": "Rational Irrationality and MTE Selection in Intelligent Societies",
+  "status": "INITIAL_RESEARCH_REGISTRY",
+  "language": "en",
+  "sources": {
+    "concepts": {
+      "path": "CORE-CONCEPT-REGISTRY.md",
+      "sha256": "ab585f6e1247ca48bf3c9f0eaf936dc078fa72b44a976b56c28c7d30ff5eab16"
+    },
+    "objects": {
+      "path": "STRUCTURAL-OBJECT-REGISTRY.md",
+      "sha256": "d22856c4692ef10a26fd9ae11e1aa3b675803ac33516adacccceb09157b0b206"
+    },
+    "algorithms": {
+      "path": "ALGORITHM-REGISTRY.md",
+      "sha256": "ae01faad3d0d241212f1e780a2f0e83e30d8fdfa4b9c9f896b06d0febebcf1e6"
+    },
+    "methods": {
+      "path": "INTERVENTION-METHOD-REGISTRY.md",
+      "sha256": "216e9526ddd003c64da97f142c695cfa1cf7508488e487898e640a5252c29e36"
+    },
+    "relays": {
+      "path": "RESEARCH-RELAY-REGISTRY.md",
+      "sha256": "6a483a7dd7b8091dcefe9b038b0f6782f4b907c3b325be6797b69ab2bb958bc0"
+    }
+  },
+  "policy": {
+    "identity_scope": "Repository-local candidate identifiers; not globally qualified UTN identifiers.",
+    "evidence": "Definitions, conditional formal properties, hypotheses and proposals are distinct. Registration is not empirical validation.",
+    "authority": "No registration, score, inheritance or historical PASS confers execution authorization.",
+    "source_precedence": "Markdown registries are authoritative for this snapshot; reconcile changes by versioned regeneration.",
+    "anchor_resolution": "Source anchor strings retained verbatim; repository-wide link resolution pending.",
+    "alignment_states": [
+      "ALIGNED",
+      "UNALIGNED",
+      "UNKNOWN",
+      "NOT_APPLICABLE"
+    ],
+    "qualification_states": [
+      "PASS",
+      "FAIL",
+      "UNKNOWN",
+      "NOT_APPLICABLE"
+    ],
+    "mte": "Minimal Threshold Evolution",
+    "met": "Method Evolution and Transfer"
+  },
+  "concepts": [
+    {
+      "id": "CC-001",
+      "name": "Rational Irrationality",
+      "meaning_and_boundary": "Locally defensible choices that may produce collectively or temporally undesirable outcomes under heterogeneous constraints; not a universal explanation of irrational behavior.",
+      "evidence_class": "H",
+      "research_anchor": "RIMTE-001",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 24,
+        "section": "2. Foundational concepts"
+      }
+    },
+    {
+      "id": "CC-002",
+      "name": "Heterogeneous Rationality",
+      "meaning_and_boundary": "Differences in objectives, knowledge, capabilities, resources, horizons and risk exposure across actors.",
+      "evidence_class": "D",
+      "research_anchor": "RIMTE-002",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 25,
+        "section": "2. Foundational concepts"
+      }
+    },
+    {
+      "id": "CC-003",
+      "name": "Optimality",
+      "meaning_and_boundary": "Relative superiority under a declared objective, feasible set and evaluation contract.",
+      "evidence_class": "D",
+      "research_anchor": "RIMTE-003",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 26,
+        "section": "2. Foundational concepts"
+      }
+    },
+    {
+      "id": "CC-004",
+      "name": "Adoptability",
+      "meaning_and_boundary": "Ability and willingness to adopt a method under current constraints and legitimate governance.",
+      "evidence_class": "D",
+      "research_anchor": "RIMTE-003",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 27,
+        "section": "2. Foundational concepts"
+      }
+    },
+    {
+      "id": "CC-005",
+      "name": "Minimal Threshold Evolution (MTE)",
+      "meaning_and_boundary": "Evolution through currently qualifying entry thresholds; not necessarily minimum numerical change or global optimization.",
+      "evidence_class": "D/H",
+      "research_anchor": "RIMTE-004",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 28,
+        "section": "2. Foundational concepts"
+      }
+    },
+    {
+      "id": "CC-006",
+      "name": "MTE Selection",
+      "meaning_and_boundary": "Selection among currently qualifying evolutionary opportunities; precedence over optimal selection is a contextual hypothesis, not a universal law.",
+      "evidence_class": "H",
+      "research_anchor": "RIMTE-004",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 29,
+        "section": "2. Foundational concepts"
+      }
+    },
+    {
+      "id": "CC-007",
+      "name": "Minimal Sufficient Coalition",
+      "meaning_and_boundary": "Inclusion-minimal coalition satisfying declared joint conditions; not necessarily smallest by cardinality or a majority.",
+      "evidence_class": "D",
+      "research_anchor": "SPEC-006",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 30,
+        "section": "2. Foundational concepts"
+      }
+    },
+    {
+      "id": "CC-008",
+      "name": "Growing Rationality",
+      "meaning_and_boundary": "Improvement of knowledge, methods and feasible choices through qualified transitions and objective revision.",
+      "evidence_class": "P",
+      "research_anchor": "RIMTE-010",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 31,
+        "section": "2. Foundational concepts"
+      }
+    },
+    {
+      "id": "CC-009",
+      "name": "Method Adoption Intelligence",
+      "meaning_and_boundary": "Intelligence for making methods legitimately adoptable, distinct from generating, executing and verifying them.",
+      "evidence_class": "P",
+      "research_anchor": "RIMTE-003",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 32,
+        "section": "2. Foundational concepts"
+      }
+    },
+    {
+      "id": "CC-010",
+      "name": "Rational Space (RS)",
+      "meaning_and_boundary": "Versioned objectives, knowledge, methods, perspectives, evidence, constraints and evaluation.",
+      "evidence_class": "P",
+      "research_anchor": "SPEC-001",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 40,
+        "section": "3. Dual-space representation"
+      }
+    },
+    {
+      "id": "CC-011",
+      "name": "Selection Space (SS)",
+      "meaning_and_boundary": "Versioned acceptance, capabilities, resources, thresholds, dependencies, governance and history.",
+      "evidence_class": "P",
+      "research_anchor": "SPEC-001",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 41,
+        "section": "3. Dual-space representation"
+      }
+    },
+    {
+      "id": "CC-012",
+      "name": "Independent Space Evolution",
+      "meaning_and_boundary": "RS and SS may change independently; neither is intrinsically correct or subordinate.",
+      "evidence_class": "P",
+      "research_anchor": "RIMTE-010",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 42,
+        "section": "3. Dual-space representation"
+      }
+    },
+    {
+      "id": "CC-013",
+      "name": "Perspective",
+      "meaning_and_boundary": "Declared comparison or observation lens with semantic and operational scope.",
+      "evidence_class": "D",
+      "research_anchor": "SPEC-002",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 43,
+        "section": "3. Dual-space representation"
+      }
+    },
+    {
+      "id": "CC-014",
+      "name": "Cross-Space Perspective Mapping",
+      "meaning_and_boundary": "Qualified translation between space-specific representations.",
+      "evidence_class": "P",
+      "research_anchor": "SPEC-002",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 44,
+        "section": "3. Dual-space representation"
+      }
+    },
+    {
+      "id": "CC-015",
+      "name": "Mapping Qualification",
+      "meaning_and_boundary": "Assessment of semantic, metric, granularity, context/time, evidence and governance compatibility.",
+      "evidence_class": "P",
+      "research_anchor": "SPEC-002",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 45,
+        "section": "3. Dual-space representation"
+      }
+    },
+    {
+      "id": "CC-016",
+      "name": "Comparison Contract",
+      "meaning_and_boundary": "Versioned declaration of roles, universe, units, tolerance, scope, evidence and mapping requirements.",
+      "evidence_class": "D",
+      "research_anchor": "SPEC-003",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 46,
+        "section": "3. Dual-space representation"
+      }
+    },
+    {
+      "id": "CC-017",
+      "name": "Qualified Projection",
+      "meaning_and_boundary": "Comparable representation obtained under a qualified mapping and comparison contract.",
+      "evidence_class": "D",
+      "research_anchor": "SPEC-003",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 47,
+        "section": "3. Dual-space representation"
+      }
+    },
+    {
+      "id": "CC-018",
+      "name": "Alignment State",
+      "meaning_and_boundary": "ALIGNED, UNALIGNED, UNKNOWN or NOT_APPLICABLE under a specific contract.",
+      "evidence_class": "D",
+      "research_anchor": "SPEC-003",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 48,
+        "section": "3. Dual-space representation"
+      }
+    },
+    {
+      "id": "CC-019",
+      "name": "Mapping Residual",
+      "meaning_and_boundary": "Deficiency in translation or comparison compatibility, distinct from substantive mismatch.",
+      "evidence_class": "D",
+      "research_anchor": "SPEC-002",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 49,
+        "section": "3. Dual-space representation"
+      }
+    },
+    {
+      "id": "CC-020",
+      "name": "Evidence Residual",
+      "meaning_and_boundary": "Missing, stale or inadequate evidence preventing a qualified conclusion.",
+      "evidence_class": "D",
+      "research_anchor": "SPEC-003",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 50,
+        "section": "3. Dual-space representation"
+      }
+    },
+    {
+      "id": "CC-021",
+      "name": "Substantive Residual",
+      "meaning_and_boundary": "Confirmed discrepancy between qualified comparable representations.",
+      "evidence_class": "D",
+      "research_anchor": "SPEC-003",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 51,
+        "section": "3. Dual-space representation"
+      }
+    },
+    {
+      "id": "CC-022",
+      "name": "CCC",
+      "meaning_and_boundary": "Qualified commonality between comparable projections; retain the established SI abbreviation.",
+      "evidence_class": "D",
+      "research_anchor": "SPEC-003",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 59,
+        "section": "4. CCC and directional residuals"
+      }
+    },
+    {
+      "id": "CC-023",
+      "name": "Two-Ways CCC",
+      "meaning_and_boundary": "Commonality and independently represented directional residuals under qualified comparison.",
+      "evidence_class": "D",
+      "research_anchor": "SPEC-003",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 60,
+        "section": "4. CCC and directional residuals"
+      }
+    },
+    {
+      "id": "CC-024",
+      "name": "RS-Originating Residual",
+      "meaning_and_boundary": "Rational-space content not matched by the selection-space projection.",
+      "evidence_class": "D",
+      "research_anchor": "RIMTE-008",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 61,
+        "section": "4. CCC and directional residuals"
+      }
+    },
+    {
+      "id": "CC-025",
+      "name": "SS-Originating Residual",
+      "meaning_and_boundary": "Selection-space content not matched by the rational-space projection; may reveal omitted knowledge.",
+      "evidence_class": "D",
+      "research_anchor": "RIMTE-008",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 62,
+        "section": "4. CCC and directional residuals"
+      }
+    },
+    {
+      "id": "CC-026",
+      "name": "Dual Residuals",
+      "meaning_and_boundary": "The two directional residual sets; direction does not determine cause, blame or intervention target.",
+      "evidence_class": "D",
+      "research_anchor": "SPEC-003",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 63,
+        "section": "4. CCC and directional residuals"
+      }
+    },
+    {
+      "id": "CC-027",
+      "name": "Residual Signature",
+      "meaning_and_boundary": "Canonical comparison key including perspective, predicate, direction, type and scope.",
+      "evidence_class": "P",
+      "research_anchor": "SPEC-003",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 64,
+        "section": "4. CCC and directional residuals"
+      }
+    },
+    {
+      "id": "CC-028",
+      "name": "Metric Residual",
+      "meaning_and_boundary": "Qualified numerical discrepancy with declared units, direction and tolerance.",
+      "evidence_class": "D",
+      "research_anchor": "SPEC-003",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 65,
+        "section": "4. CCC and directional residuals"
+      }
+    },
+    {
+      "id": "CC-029",
+      "name": "Multi-Granularity CCC",
+      "meaning_and_boundary": "Commonality computed at independently qualified abstraction levels.",
+      "evidence_class": "P",
+      "research_anchor": "EXT-001",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 66,
+        "section": "4. CCC and directional residuals"
+      }
+    },
+    {
+      "id": "CC-030",
+      "name": "Multi-Perspective CCC",
+      "meaning_and_boundary": "Commonality organized across declared perspectives without silently conflating their semantics.",
+      "evidence_class": "P",
+      "research_anchor": "EXT-001",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 67,
+        "section": "4. CCC and directional residuals"
+      }
+    },
+    {
+      "id": "CC-031",
+      "name": "Active Intervention",
+      "meaning_and_boundary": "Authorized attempt to change a space, mapping or intermediate structure in response to diagnosed residuals.",
+      "evidence_class": "P",
+      "research_anchor": "RIMTE-009",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 81,
+        "section": "5. Active intervention and qualification"
+      }
+    },
+    {
+      "id": "CC-032",
+      "name": "Rational Space Intervention (RSI)",
+      "meaning_and_boundary": "Revision or growth of rational-space knowledge, objectives, methods or constraints.",
+      "evidence_class": "P",
+      "research_anchor": "SPEC-004",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 82,
+        "section": "5. Active intervention and qualification"
+      }
+    },
+    {
+      "id": "CC-033",
+      "name": "Selection Space Intervention (SSI)",
+      "meaning_and_boundary": "Legitimate change to capabilities, resources or other selection-space conditions.",
+      "evidence_class": "P",
+      "research_anchor": "SPEC-004",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 83,
+        "section": "5. Active intervention and qualification"
+      }
+    },
+    {
+      "id": "CC-034",
+      "name": "Cross-Space Translation (CST)",
+      "meaning_and_boundary": "Improvement of qualified cross-space understanding or representation.",
+      "evidence_class": "P",
+      "research_anchor": "SPEC-004",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 84,
+        "section": "5. Active intervention and qualification"
+      }
+    },
+    {
+      "id": "CC-035",
+      "name": "Intermediate Structure Generation (ISG)",
+      "meaning_and_boundary": "Generation of a useful intermediate structure that opens a candidate transition path.",
+      "evidence_class": "P",
+      "research_anchor": "EXT-003",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 85,
+        "section": "5. Active intervention and qualification"
+      }
+    },
+    {
+      "id": "CC-036",
+      "name": "Residual Localization",
+      "meaning_and_boundary": "Identification of the relevant discrepancy under a qualified contract.",
+      "evidence_class": "P",
+      "research_anchor": "SPEC-004",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 86,
+        "section": "5. Active intervention and qualification"
+      }
+    },
+    {
+      "id": "CC-037",
+      "name": "Cause Localization",
+      "meaning_and_boundary": "Evidence-based diagnosis of why a discrepancy exists; not inferred solely from its signature.",
+      "evidence_class": "P",
+      "research_anchor": "SPEC-004",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 87,
+        "section": "5. Active intervention and qualification"
+      }
+    },
+    {
+      "id": "CC-038",
+      "name": "Intervention Localization",
+      "meaning_and_boundary": "Retrieval, adaptation or generation of candidate methods addressing a diagnosed problem.",
+      "evidence_class": "P",
+      "research_anchor": "SPEC-004",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 88,
+        "section": "5. Active intervention and qualification"
+      }
+    },
+    {
+      "id": "CC-039",
+      "name": "MTE Qualification",
+      "meaning_and_boundary": "Evaluation of current mandatory entry conditions, with PASS, FAIL and UNKNOWN outcomes.",
+      "evidence_class": "D/P",
+      "research_anchor": "SPEC-006",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 89,
+        "section": "5. Active intervention and qualification"
+      }
+    },
+    {
+      "id": "CC-040",
+      "name": "Threshold Margin",
+      "meaning_and_boundary": "Signed distance to a declared qualification boundary in compatible units.",
+      "evidence_class": "D",
+      "research_anchor": "SPEC-006",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 90,
+        "section": "5. Active intervention and qualification"
+      }
+    },
+    {
+      "id": "CC-041",
+      "name": "Noncompensatory Gate",
+      "meaning_and_boundary": "Mandatory condition that cannot be offset by a high utility score.",
+      "evidence_class": "D",
+      "research_anchor": "SPEC-006",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 91,
+        "section": "5. Active intervention and qualification"
+      }
+    },
+    {
+      "id": "CC-042",
+      "name": "Intervention Method Asset (IMA)",
+      "meaning_and_boundary": "Versioned reusable method with applicability, execution and verification interfaces, history and governance.",
+      "evidence_class": "P",
+      "research_anchor": "SPEC-005",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 92,
+        "section": "5. Active intervention and qualification"
+      }
+    },
+    {
+      "id": "CC-043",
+      "name": "Execution Contract (EC)",
+      "meaning_and_boundary": "Instantiated scope, resources, authorization, dependencies and execution controls.",
+      "evidence_class": "P",
+      "research_anchor": "SPEC-005",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 93,
+        "section": "5. Active intervention and qualification"
+      }
+    },
+    {
+      "id": "CC-044",
+      "name": "Verification Contract (VC)",
+      "meaning_and_boundary": "Independently defined outcome and evidence requirements.",
+      "evidence_class": "P",
+      "research_anchor": "SPEC-005",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 94,
+        "section": "5. Active intervention and qualification"
+      }
+    },
+    {
+      "id": "CC-045",
+      "name": "Qualified Transition Path",
+      "meaning_and_boundary": "Sequence of candidate transitions with current qualification and independent checkpoints; future edges require requalification.",
+      "evidence_class": "P",
+      "research_anchor": "EXT-003",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 95,
+        "section": "5. Active intervention and qualification"
+      }
+    },
+    {
+      "id": "CC-046",
+      "name": "Bounded Probe",
+      "meaning_and_boundary": "Separately qualified, authorized evidence-producing action with limited scope and cost.",
+      "evidence_class": "P",
+      "research_anchor": "SPEC-006",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 96,
+        "section": "5. Active intervention and qualification"
+      }
+    },
+    {
+      "id": "CC-047",
+      "name": "Scoring Tree with Uncertainty",
+      "meaning_and_boundary": "Hierarchical comparison of qualified candidates using declared evaluation and uncertainty semantics.",
+      "evidence_class": "P",
+      "research_anchor": "EXT-007",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 97,
+        "section": "5. Active intervention and qualification"
+      }
+    },
+    {
+      "id": "CC-048",
+      "name": "Evaluation Contract",
+      "meaning_and_boundary": "Objectives, baseline, horizon, units, normalization, weights, uncertainty and decision rules.",
+      "evidence_class": "D",
+      "research_anchor": "SPEC-006",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 98,
+        "section": "5. Active intervention and qualification"
+      }
+    },
+    {
+      "id": "CC-049",
+      "name": "Dual-Residual Driven Space Alignment (DRDSA)",
+      "meaning_and_boundary": "ALG-001: residual-driven diagnosis, intervention, qualification, verification and learning.",
+      "evidence_class": "P",
+      "research_anchor": "SPEC-004",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 106,
+        "section": "6. Pairwise and collective alignment"
+      }
+    },
+    {
+      "id": "CC-050",
+      "name": "Pairwise Space Alignment (PSA)",
+      "meaning_and_boundary": "ALG-002: persistent organization and computation of qualified pairwise relationships.",
+      "evidence_class": "P",
+      "research_anchor": "SPEC-007",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 107,
+        "section": "6. Pairwise and collective alignment"
+      }
+    },
+    {
+      "id": "CC-051",
+      "name": "Pairwise Alignment Record (PAR)",
+      "meaning_and_boundary": "Versioned pairwise comparison, evidence, residuals, dependencies and intervention history.",
+      "evidence_class": "P",
+      "research_anchor": "SPEC-007",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 108,
+        "section": "6. Pairwise and collective alignment"
+      }
+    },
+    {
+      "id": "CC-052",
+      "name": "Pairwise Alignment Group (PAG)",
+      "meaning_and_boundary": "Nonempty group of pinned PAR versions with qualified group comparison semantics.",
+      "evidence_class": "P",
+      "research_anchor": "SPEC-008",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 109,
+        "section": "6. Pairwise and collective alignment"
+      }
+    },
+    {
+      "id": "CC-053",
+      "name": "Unaligned AND (UA-AND)",
+      "meaning_and_boundary": "ALG-003: strict intersection of confirmed unaligned signatures across a qualified nonempty group.",
+      "evidence_class": "D/P",
+      "research_anchor": "SPEC-009",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 110,
+        "section": "6. Pairwise and collective alignment"
+      }
+    },
+    {
+      "id": "CC-054",
+      "name": "Shared Residual Certificate (SRC)",
+      "meaning_and_boundary": "Versioned evidence of confirmed shared residual under a group contract.",
+      "evidence_class": "P",
+      "research_anchor": "SPEC-010",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 111,
+        "section": "6. Pairwise and collective alignment"
+      }
+    },
+    {
+      "id": "CC-055",
+      "name": "Shared Intervention Method (SIM)",
+      "meaning_and_boundary": "Reusable intervention skeleton with independently qualified local applicability and separate joint execution conditions.",
+      "evidence_class": "P",
+      "research_anchor": "SPEC-010",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 112,
+        "section": "6. Pairwise and collective alignment"
+      }
+    },
+    {
+      "id": "CC-056",
+      "name": "Unaligned Group Differential Tree (UGDT)",
+      "meaning_and_boundary": "Hierarchical organization of strict shared residuals and subgroup differences.",
+      "evidence_class": "P",
+      "research_anchor": "SPEC-011",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 113,
+        "section": "6. Pairwise and collective alignment"
+      }
+    },
+    {
+      "id": "CC-057",
+      "name": "Per-Node Intervention Intelligence",
+      "meaning_and_boundary": "Addressable diagnosis, method and verification intelligence associated with a structural node.",
+      "evidence_class": "P",
+      "research_anchor": "RIMTE-018",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 114,
+        "section": "6. Pairwise and collective alignment"
+      }
+    },
+    {
+      "id": "CC-058",
+      "name": "Higher-Order Alignment Residual (HOAR)",
+      "meaning_and_boundary": "Discrepancy arising from collective composition, dependencies or interaction.",
+      "evidence_class": "D/P",
+      "research_anchor": "EXT-002",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 115,
+        "section": "6. Pairwise and collective alignment"
+      }
+    },
+    {
+      "id": "CC-059",
+      "name": "Pure Interaction Witness",
+      "meaning_and_boundary": "Collective failure with all relevant proper subgroups passing under a consistent contract.",
+      "evidence_class": "D",
+      "research_anchor": "EXT-002",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 116,
+        "section": "6. Pairwise and collective alignment"
+      }
+    },
+    {
+      "id": "CC-060",
+      "name": "Threshold AND",
+      "meaning_and_boundary": "Commonality based on declared support threshold and explicit uncertainty bounds.",
+      "evidence_class": "D/P",
+      "research_anchor": "EXT-001",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 117,
+        "section": "6. Pairwise and collective alignment"
+      }
+    },
+    {
+      "id": "CC-061",
+      "name": "Weighted AND",
+      "meaning_and_boundary": "Support aggregation under declared nonnegative weights and denominator policy.",
+      "evidence_class": "D/P",
+      "research_anchor": "EXT-001",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 118,
+        "section": "6. Pairwise and collective alignment"
+      }
+    },
+    {
+      "id": "CC-062",
+      "name": "Conditional AND",
+      "meaning_and_boundary": "Strict or threshold commonality within an explicitly qualified condition or scope.",
+      "evidence_class": "D/P",
+      "research_anchor": "EXT-001",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 119,
+        "section": "6. Pairwise and collective alignment"
+      }
+    },
+    {
+      "id": "CC-063",
+      "name": "Generalized Group Differential",
+      "meaning_and_boundary": "Two directional differences between group commonality sets when monotonicity is not guaranteed.",
+      "evidence_class": "D",
+      "research_anchor": "EXT-001",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 120,
+        "section": "6. Pairwise and collective alignment"
+      }
+    },
+    {
+      "id": "CC-064",
+      "name": "Growing Alignment Method Learning (GAML)",
+      "meaning_and_boundary": "Learning to align, intervene and improve alignment-method learning itself.",
+      "evidence_class": "P",
+      "research_anchor": "SPEC-012",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 130,
+        "section": "7. Growing method intelligence"
+      }
+    },
+    {
+      "id": "CC-065",
+      "name": "Weak Method Inheritance",
+      "meaning_and_boundary": "Transfer of a candidate method seed subject to local adaptation and independent qualification.",
+      "evidence_class": "P",
+      "research_anchor": "EXT-005",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 131,
+        "section": "7. Growing method intelligence"
+      }
+    },
+    {
+      "id": "CC-066",
+      "name": "Mother Method",
+      "meaning_and_boundary": "Reusable abstraction supporting candidate descendant methods.",
+      "evidence_class": "P",
+      "research_anchor": "EXT-005",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 132,
+        "section": "7. Growing method intelligence"
+      }
+    },
+    {
+      "id": "CC-067",
+      "name": "Child Method",
+      "meaning_and_boundary": "Context-specific descendant with explicit adaptation and evidence history.",
+      "evidence_class": "P",
+      "research_anchor": "EXT-005",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 133,
+        "section": "7. Growing method intelligence"
+      }
+    },
+    {
+      "id": "CC-068",
+      "name": "Contextual Evidence Inheritance",
+      "meaning_and_boundary": "Reuse of evidence only within its qualified context or explicitly justified transfer boundary.",
+      "evidence_class": "D/P",
+      "research_anchor": "EXT-005",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 134,
+        "section": "7. Growing method intelligence"
+      }
+    },
+    {
+      "id": "CC-069",
+      "name": "Negative Transfer",
+      "meaning_and_boundary": "Failure or harm caused by inappropriate method reuse; retained as learning evidence.",
+      "evidence_class": "D",
+      "research_anchor": "EXT-005",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 135,
+        "section": "7. Growing method intelligence"
+      }
+    },
+    {
+      "id": "CC-070",
+      "name": "Method Lineage",
+      "meaning_and_boundary": "Versioned ancestry, adaptation, counterexamples and provenance.",
+      "evidence_class": "P",
+      "research_anchor": "SPEC-012",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 136,
+        "section": "7. Growing method intelligence"
+      }
+    },
+    {
+      "id": "CC-071",
+      "name": "Controlled Proliferation",
+      "meaning_and_boundary": "Budgeted generation, evaluation, retention and retirement of candidate methods.",
+      "evidence_class": "P",
+      "research_anchor": "EXT-008",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 137,
+        "section": "7. Growing method intelligence"
+      }
+    },
+    {
+      "id": "CC-072",
+      "name": "Offline Learning",
+      "meaning_and_boundary": "Learning and abstraction of reusable intelligence outside the immediate execution path.",
+      "evidence_class": "P",
+      "research_anchor": "EXT-006",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 138,
+        "section": "7. Growing method intelligence"
+      }
+    },
+    {
+      "id": "CC-073",
+      "name": "Online Alignment",
+      "meaning_and_boundary": "Current-state mapping, localization, qualification and intervention using available methods.",
+      "evidence_class": "P",
+      "research_anchor": "EXT-006",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 139,
+        "section": "7. Growing method intelligence"
+      }
+    },
+    {
+      "id": "CC-074",
+      "name": "In-Situ Intelligence",
+      "meaning_and_boundary": "Computation at the responsible intelligence or data locus under declared interfaces.",
+      "evidence_class": "P",
+      "research_anchor": "EXT-004",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 140,
+        "section": "7. Growing method intelligence"
+      }
+    },
+    {
+      "id": "CC-075",
+      "name": "Learning Control Intelligence",
+      "meaning_and_boundary": "Methods for allocating learning resources, selecting experiments and controlling method growth.",
+      "evidence_class": "P",
+      "research_anchor": "EXT-008",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 141,
+        "section": "7. Growing method intelligence"
+      }
+    },
+    {
+      "id": "CC-076",
+      "name": "Method Evolution and Transfer (MET)",
+      "meaning_and_boundary": "Related SI research axis for method evolution and transfer; distinct from MTE.",
+      "evidence_class": "D",
+      "research_anchor": "EXT-005",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 142,
+        "section": "7. Growing method intelligence"
+      }
+    },
+    {
+      "id": "CC-077",
+      "name": "Threshold Debt",
+      "meaning_and_boundary": "Deferred or transferred burdens associated with crossing a present threshold; mandatory gates cannot be deferred.",
+      "evidence_class": "P",
+      "research_anchor": "RIMTE-020",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 150,
+        "section": "8. Temporal and evolutionary intelligence"
+      }
+    },
+    {
+      "id": "CC-078",
+      "name": "MTE Lock-In",
+      "meaning_and_boundary": "Path dependence that restricts future alternatives after a qualifying entry decision.",
+      "evidence_class": "H",
+      "research_anchor": "RIMTE-020",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 151,
+        "section": "8. Temporal and evolutionary intelligence"
+      }
+    },
+    {
+      "id": "CC-079",
+      "name": "Evolutionary Freedom",
+      "meaning_and_boundary": "Preservation of meaningful alternatives, portability, reversibility, exit and objective revision.",
+      "evidence_class": "P",
+      "research_anchor": "RIMTE-020",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 152,
+        "section": "8. Temporal and evolutionary intelligence"
+      }
+    },
+    {
+      "id": "CC-080",
+      "name": "Evolutionary Freedom of Intelligence (EFI)",
+      "meaning_and_boundary": "Related SI research framework for open-ended intelligence evolution.",
+      "evidence_class": "D",
+      "research_anchor": "EXT-008",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 153,
+        "section": "8. Temporal and evolutionary intelligence"
+      }
+    },
+    {
+      "id": "CC-081",
+      "name": "Extended Alignment State",
+      "meaning_and_boundary": "Joint versioned representation of RS, SS, qualified CCC, mapping intelligence and intervention intelligence.",
+      "evidence_class": "P",
+      "research_anchor": "RIMTE-010",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 154,
+        "section": "8. Temporal and evolutionary intelligence"
+      }
+    },
+    {
+      "id": "CC-082",
+      "name": "Growth Accounting",
+      "meaning_and_boundary": "Separation of discovery, mapping improvement, substantive growth, qualification change, retirement and scope change.",
+      "evidence_class": "P",
+      "research_anchor": "SPEC-012",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 155,
+        "section": "8. Temporal and evolutionary intelligence"
+      }
+    },
+    {
+      "id": "CC-083",
+      "name": "Open-Ended Evolution",
+      "meaning_and_boundary": "Continued generation of new methods, structures and learning opportunities under bounded governance.",
+      "evidence_class": "P",
+      "research_anchor": "EXT-008",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 156,
+        "section": "8. Temporal and evolutionary intelligence"
+      }
+    },
+    {
+      "id": "CC-084",
+      "name": "Evolution Intelligence",
+      "meaning_and_boundary": "Candidate higher-level intelligence for improving the capacity to evolve.",
+      "evidence_class": "P",
+      "research_anchor": "EXT-008",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 157,
+        "section": "8. Temporal and evolutionary intelligence"
+      }
+    },
+    {
+      "id": "CC-085",
+      "name": "Brain Unit (BU)",
+      "meaning_and_boundary": "Independently evolving intelligence unit with declared interaction interfaces.",
+      "evidence_class": "P",
+      "research_anchor": "RIMTE-023",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 165,
+        "section": "9. Cross-system and society intelligence"
+      }
+    },
+    {
+      "id": "CC-086",
+      "name": "Brain Unit Society Intelligence (BUSI)",
+      "meaning_and_boundary": "Related framework for autonomous interaction, cooperation and collective learning.",
+      "evidence_class": "D",
+      "research_anchor": "RIMTE-023",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 166,
+        "section": "9. Cross-system and society intelligence"
+      }
+    },
+    {
+      "id": "CC-087",
+      "name": "Dual-System Mountain-Echo Intelligence (DSMEI)",
+      "meaning_and_boundary": "Related framework for cross-system calling, echoing and grouping.",
+      "evidence_class": "D",
+      "research_anchor": "EXT-004",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 167,
+        "section": "9. Cross-system and society intelligence"
+      }
+    },
+    {
+      "id": "CC-088",
+      "name": "Generalized Calling Driver",
+      "meaning_and_boundary": "Structured driver for discovering residuals, perspectives, evidence, methods or partners.",
+      "evidence_class": "P",
+      "research_anchor": "EXT-004",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 168,
+        "section": "9. Cross-system and society intelligence"
+      }
+    },
+    {
+      "id": "CC-089",
+      "name": "Caller-Side Perspective Mapping",
+      "meaning_and_boundary": "Caller responsibility for translating its request into qualified recipient perspectives.",
+      "evidence_class": "P",
+      "research_anchor": "EXT-004",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 169,
+        "section": "9. Cross-system and society intelligence"
+      }
+    },
+    {
+      "id": "CC-090",
+      "name": "Digital Handshaking",
+      "meaning_and_boundary": "Progressive exchange of permitted schema, capability, interface and constraint descriptions.",
+      "evidence_class": "P",
+      "research_anchor": "EXT-004",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 170,
+        "section": "9. Cross-system and society intelligence"
+      }
+    },
+    {
+      "id": "CC-091",
+      "name": "Qualified Echo",
+      "meaning_and_boundary": "Response with adequate mapping, provenance, scope and evidence for its declared use.",
+      "evidence_class": "D/P",
+      "research_anchor": "EXT-004",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 171,
+        "section": "9. Cross-system and society intelligence"
+      }
+    },
+    {
+      "id": "CC-092",
+      "name": "Structural Contract",
+      "meaning_and_boundary": "Explicit cooperative commitments, responsibilities, conditions and verification interfaces.",
+      "evidence_class": "P",
+      "research_anchor": "RIMTE-023",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 172,
+        "section": "9. Cross-system and society intelligence"
+      }
+    },
+    {
+      "id": "CC-093",
+      "name": "Collective Learning",
+      "meaning_and_boundary": "Production and exchange of reusable intelligence across independently evolving units.",
+      "evidence_class": "P",
+      "research_anchor": "RIMTE-023",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 173,
+        "section": "9. Cross-system and society intelligence"
+      }
+    },
+    {
+      "id": "CC-094",
+      "name": "Growing Organization Intelligence",
+      "meaning_and_boundary": "Learning of cooperation, governance and organizational methods over time.",
+      "evidence_class": "P",
+      "research_anchor": "RIMTE-023",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 174,
+        "section": "9. Cross-system and society intelligence"
+      }
+    },
+    {
+      "id": "CC-095",
+      "name": "Flow Intelligence Unit (FIU)",
+      "meaning_and_boundary": "Related SI abstraction for composable flow-method intelligence; candidate implementation interface.",
+      "evidence_class": "D/P",
+      "research_anchor": "EXT-008",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 175,
+        "section": "9. Cross-system and society intelligence"
+      }
+    },
+    {
+      "id": "CC-096",
+      "name": "AI for Management",
+      "meaning_and_boundary": "Use of AI to assist management tasks and decisions.",
+      "evidence_class": "D",
+      "research_anchor": "RIMTE-021",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 183,
+        "section": "10. Management intelligence and research relay"
+      }
+    },
+    {
+      "id": "CC-097",
+      "name": "Management Intelligence as AI",
+      "meaning_and_boundary": "Representation and learning of management methods as qualified, executable or human-mediated intelligence assets.",
+      "evidence_class": "P",
+      "research_anchor": "RIMTE-022",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 184,
+        "section": "10. Management intelligence and research relay"
+      }
+    },
+    {
+      "id": "CC-098",
+      "name": "Management Method Asset (MMA)",
+      "meaning_and_boundary": "Domain-specialized method asset with problem signature, applicability, core, adaptation, execution, verification, lineage and governance.",
+      "evidence_class": "P",
+      "research_anchor": "RIMTE-022",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 185,
+        "section": "10. Management intelligence and research relay"
+      }
+    },
+    {
+      "id": "CC-099",
+      "name": "Management Intelligence Maturity",
+      "meaning_and_boundary": "K0 narrative, K1 structural, K2 candidate, K3 qualified, K4 verified, K5 growing method asset.",
+      "evidence_class": "P",
+      "research_anchor": "EX-012",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 186,
+        "section": "10. Management intelligence and research relay"
+      }
+    },
+    {
+      "id": "CC-100",
+      "name": "Cross-Cohort Collective Learning",
+      "meaning_and_boundary": "Hypothesis that successive student cohorts can inherit, challenge and grow shared method assets.",
+      "evidence_class": "H",
+      "research_anchor": "EX-012",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 187,
+        "section": "10. Management intelligence and research relay"
+      }
+    },
+    {
+      "id": "CC-101",
+      "name": "Research Relay",
+      "meaning_and_boundary": "Explicit transfer of open questions, candidate structures and evidence requirements to further research.",
+      "evidence_class": "P",
+      "research_anchor": "RIMTE-024",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 188,
+        "section": "10. Management intelligence and research relay"
+      }
+    }
+  ],
+  "concepts_supplementary_rows": [
+    {
+      "columns": [
+        "Source",
+        "Relation",
+        "Target",
+        "Condition"
+      ],
+      "values": [
+        "CC-003",
+        "distinct_from",
+        "CC-004",
+        "Same candidate and declared context"
+      ],
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 196,
+        "section": "11. Semantic relationship registry"
+      }
+    },
+    {
+      "columns": [
+        "Source",
+        "Relation",
+        "Target",
+        "Condition"
+      ],
+      "values": [
+        "CC-005",
+        "distinct_from",
+        "CC-076",
+        "Never use MTE and MET interchangeably"
+      ],
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 197,
+        "section": "11. Semantic relationship registry"
+      }
+    },
+    {
+      "columns": [
+        "Source",
+        "Relation",
+        "Target",
+        "Condition"
+      ],
+      "values": [
+        "CC-010",
+        "independently_evolves_with",
+        "CC-011",
+        "Versioned space identities"
+      ],
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 198,
+        "section": "11. Semantic relationship registry"
+      }
+    },
+    {
+      "columns": [
+        "Source",
+        "Relation",
+        "Target",
+        "Condition"
+      ],
+      "values": [
+        "CC-014",
+        "requires",
+        "CC-015",
+        "Before substantive comparison"
+      ],
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 199,
+        "section": "11. Semantic relationship registry"
+      }
+    },
+    {
+      "columns": [
+        "Source",
+        "Relation",
+        "Target",
+        "Condition"
+      ],
+      "values": [
+        "CC-023",
+        "decomposes_into",
+        "CC-022, CC-024, CC-025",
+        "Qualified finite-set projection"
+      ],
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 200,
+        "section": "11. Semantic relationship registry"
+      }
+    },
+    {
+      "columns": [
+        "Source",
+        "Relation",
+        "Target",
+        "Condition"
+      ],
+      "values": [
+        "CC-049",
+        "uses",
+        "CC-036–CC-046",
+        "Composable responsibilities"
+      ],
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 201,
+        "section": "11. Semantic relationship registry"
+      }
+    },
+    {
+      "columns": [
+        "Source",
+        "Relation",
+        "Target",
+        "Condition"
+      ],
+      "values": [
+        "CC-050",
+        "persists",
+        "CC-051",
+        "Versioned pairwise relationships"
+      ],
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 202,
+        "section": "11. Semantic relationship registry"
+      }
+    },
+    {
+      "columns": [
+        "Source",
+        "Relation",
+        "Target",
+        "Condition"
+      ],
+      "values": [
+        "CC-053",
+        "operates_on",
+        "CC-052",
+        "Qualified nonempty group"
+      ],
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 203,
+        "section": "11. Semantic relationship registry"
+      }
+    },
+    {
+      "columns": [
+        "Source",
+        "Relation",
+        "Target",
+        "Condition"
+      ],
+      "values": [
+        "CC-056",
+        "organizes",
+        "CC-054",
+        "Fixed strict group contract"
+      ],
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 204,
+        "section": "11. Semantic relationship registry"
+      }
+    },
+    {
+      "columns": [
+        "Source",
+        "Relation",
+        "Target",
+        "Condition"
+      ],
+      "values": [
+        "CC-055",
+        "requires",
+        "CC-039",
+        "Local and joint qualification separately"
+      ],
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 205,
+        "section": "11. Semantic relationship registry"
+      }
+    },
+    {
+      "columns": [
+        "Source",
+        "Relation",
+        "Target",
+        "Condition"
+      ],
+      "values": [
+        "CC-058",
+        "may_trigger",
+        "CC-035, CC-049",
+        "Diagnosed collective discrepancy"
+      ],
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 206,
+        "section": "11. Semantic relationship registry"
+      }
+    },
+    {
+      "columns": [
+        "Source",
+        "Relation",
+        "Target",
+        "Condition"
+      ],
+      "values": [
+        "CC-064",
+        "learns",
+        "CC-049, CC-050, CC-053",
+        "Evidence and cost tracked"
+      ],
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 207,
+        "section": "11. Semantic relationship registry"
+      }
+    },
+    {
+      "columns": [
+        "Source",
+        "Relation",
+        "Target",
+        "Condition"
+      ],
+      "values": [
+        "CC-065",
+        "does_not_confer",
+        "CC-043 authorization",
+        "Independent local authorization"
+      ],
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 208,
+        "section": "11. Semantic relationship registry"
+      }
+    },
+    {
+      "columns": [
+        "Source",
+        "Relation",
+        "Target",
+        "Condition"
+      ],
+      "values": [
+        "CC-072",
+        "supplies_candidates_to",
+        "CC-073",
+        "Versioned dispatch and requalification"
+      ],
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 209,
+        "section": "11. Semantic relationship registry"
+      }
+    },
+    {
+      "columns": [
+        "Source",
+        "Relation",
+        "Target",
+        "Condition"
+      ],
+      "values": [
+        "CC-073",
+        "supplies_evidence_to",
+        "CC-072",
+        "Permitted, contextual feedback"
+      ],
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 210,
+        "section": "11. Semantic relationship registry"
+      }
+    },
+    {
+      "columns": [
+        "Source",
+        "Relation",
+        "Target",
+        "Condition"
+      ],
+      "values": [
+        "CC-087",
+        "supports",
+        "CC-086",
+        "Qualified interaction interfaces"
+      ],
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 211,
+        "section": "11. Semantic relationship registry"
+      }
+    },
+    {
+      "columns": [
+        "Source",
+        "Relation",
+        "Target",
+        "Condition"
+      ],
+      "values": [
+        "CC-098",
+        "specializes",
+        "CC-042",
+        "Compatible method contract"
+      ],
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 212,
+        "section": "11. Semantic relationship registry"
+      }
+    },
+    {
+      "columns": [
+        "Term",
+        "Canonical resolution"
+      ],
+      "values": [
+        "MTE",
+        "Minimal Threshold Evolution (CC-005)"
+      ],
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 220,
+        "section": "12. Alias and collision policy"
+      }
+    },
+    {
+      "columns": [
+        "Term",
+        "Canonical resolution"
+      ],
+      "values": [
+        "MET",
+        "Method Evolution and Transfer (CC-076)"
+      ],
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 221,
+        "section": "12. Alias and collision policy"
+      }
+    },
+    {
+      "columns": [
+        "Term",
+        "Canonical resolution"
+      ],
+      "values": [
+        "Strict AND / UA-AND",
+        "CC-053 when applied to confirmed unaligned group residuals"
+      ],
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 222,
+        "section": "12. Alias and collision policy"
+      }
+    },
+    {
+      "columns": [
+        "Term",
+        "Canonical resolution"
+      ],
+      "values": [
+        "Commonality",
+        "CC-022 only under a qualified CCC contract"
+      ],
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 223,
+        "section": "12. Alias and collision policy"
+      }
+    },
+    {
+      "columns": [
+        "Term",
+        "Canonical resolution"
+      ],
+      "values": [
+        "Shared residual",
+        "CC-054 certificate when confirmed; otherwise a candidate claim"
+      ],
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 224,
+        "section": "12. Alias and collision policy"
+      }
+    },
+    {
+      "columns": [
+        "Term",
+        "Canonical resolution"
+      ],
+      "values": [
+        "Method sharing",
+        "CC-055 applicability, not execution permission"
+      ],
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 225,
+        "section": "12. Alias and collision policy"
+      }
+    },
+    {
+      "columns": [
+        "Term",
+        "Canonical resolution"
+      ],
+      "values": [
+        "Self-evolving AI",
+        "CC-083/084 research direction, not a claim of implemented autonomy"
+      ],
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 226,
+        "section": "12. Alias and collision policy"
+      }
+    },
+    {
+      "columns": [
+        "Term",
+        "Canonical resolution"
+      ],
+      "values": [
+        "Rational irrationality",
+        "CC-001 local project definition; do not equate automatically with other authors' theories"
+      ],
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 227,
+        "section": "12. Alias and collision policy"
+      }
+    }
+  ],
+  "objects": [
+    {
+      "id": "SO-001",
+      "name": "Rational Space",
+      "alias": "RS",
+      "research_anchor": "SPEC-001",
+      "logical_payload": "Objectives, knowledge, methods, perspectives, evidence, constraints, evaluation",
+      "interface_responsibility": "Publish versioned projections; propose patches",
+      "boundary": "Independent objective revision; no authority over SS",
+      "provenance": {
+        "source": "STRUCTURAL-OBJECT-REGISTRY.md",
+        "line": 28,
+        "section": "3. Registered structural objects"
+      }
+    },
+    {
+      "id": "SO-002",
+      "name": "Selection Space",
+      "alias": "SS",
+      "research_anchor": "SPEC-001",
+      "logical_payload": "Acceptance, capabilities, resources, thresholds, dependencies, governance, history",
+      "interface_responsibility": "Publish permitted projections; qualify local transitions",
+      "boundary": "Consent and local governance remain independent",
+      "provenance": {
+        "source": "STRUCTURAL-OBJECT-REGISTRY.md",
+        "line": 29,
+        "section": "3. Registered structural objects"
+      }
+    },
+    {
+      "id": "SO-003",
+      "name": "Space Snapshot",
+      "alias": "SNAP",
+      "research_anchor": "SPEC-001",
+      "logical_payload": "Space ID, version, scope, time, object references",
+      "interface_responsibility": "Resolve immutable version; compute delta",
+      "boundary": "Never silently substitute latest version",
+      "provenance": {
+        "source": "STRUCTURAL-OBJECT-REGISTRY.md",
+        "line": 30,
+        "section": "3. Registered structural objects"
+      }
+    },
+    {
+      "id": "SO-004",
+      "name": "Perspective Contract",
+      "alias": "PC",
+      "research_anchor": "SPEC-002",
+      "logical_payload": "Predicate, roles, units, granularity, scope, tolerance",
+      "interface_responsibility": "Project and compare",
+      "boundary": "Explicit semantics and missing-value policy",
+      "provenance": {
+        "source": "STRUCTURAL-OBJECT-REGISTRY.md",
+        "line": 31,
+        "section": "3. Registered structural objects"
+      }
+    },
+    {
+      "id": "SO-005",
+      "name": "Mapping Record",
+      "alias": "MR",
+      "research_anchor": "SPEC-002",
+      "logical_payload": "Source and target contracts, translation, loss, evidence, versions",
+      "interface_responsibility": "Translate; qualify; invalidate",
+      "boundary": "Directional mapping; reverse requires qualification",
+      "provenance": {
+        "source": "STRUCTURAL-OBJECT-REGISTRY.md",
+        "line": 32,
+        "section": "3. Registered structural objects"
+      }
+    },
+    {
+      "id": "SO-006",
+      "name": "Evidence Record",
+      "alias": "ER",
+      "research_anchor": "SPEC-003",
+      "logical_payload": "Source, observation, time, scope, uncertainty, provenance",
+      "interface_responsibility": "Resolve evidence; assess freshness",
+      "boundary": "Withheld or missing is not negative evidence",
+      "provenance": {
+        "source": "STRUCTURAL-OBJECT-REGISTRY.md",
+        "line": 33,
+        "section": "3. Registered structural objects"
+      }
+    },
+    {
+      "id": "SO-007",
+      "name": "Comparison Contract",
+      "alias": "CCON",
+      "research_anchor": "SPEC-003",
+      "logical_payload": "Qualified projections, canonical keys, direction, scope, tolerance",
+      "interface_responsibility": "Evaluate comparable predicates",
+      "boundary": "Pin mapping and evidence policy",
+      "provenance": {
+        "source": "STRUCTURAL-OBJECT-REGISTRY.md",
+        "line": 34,
+        "section": "3. Registered structural objects"
+      }
+    },
+    {
+      "id": "SO-008",
+      "name": "CCC Record",
+      "alias": "CCR",
+      "research_anchor": "SPEC-003",
+      "logical_payload": "Commonality type, key, source refs, qualification",
+      "interface_responsibility": "Compute and reconstruct common part",
+      "boundary": "Mutual absence is not positive CCC",
+      "provenance": {
+        "source": "STRUCTURAL-OBJECT-REGISTRY.md",
+        "line": 35,
+        "section": "3. Registered structural objects"
+      }
+    },
+    {
+      "id": "SO-009",
+      "name": "Directional Residual Record",
+      "alias": "DRR",
+      "research_anchor": "SPEC-003",
+      "logical_payload": "Key, class, direction, magnitude, state, evidence",
+      "interface_responsibility": "Localize; update; resolve",
+      "boundary": "Direction is not cause or blame",
+      "provenance": {
+        "source": "STRUCTURAL-OBJECT-REGISTRY.md",
+        "line": 36,
+        "section": "3. Registered structural objects"
+      }
+    },
+    {
+      "id": "SO-010",
+      "name": "Residual Signature",
+      "alias": "RSIG",
+      "research_anchor": "SPEC-003",
+      "logical_payload": "Perspective, predicate, role direction, type, scope class",
+      "interface_responsibility": "Index and retrieve candidates",
+      "boundary": "Signature equality does not establish shared cause",
+      "provenance": {
+        "source": "STRUCTURAL-OBJECT-REGISTRY.md",
+        "line": 37,
+        "section": "3. Registered structural objects"
+      }
+    },
+    {
+      "id": "SO-011",
+      "name": "Diagnosis Record",
+      "alias": "DIAG",
+      "research_anchor": "SPEC-004",
+      "logical_payload": "Residual refs, hypotheses, supporting and refuting evidence",
+      "interface_responsibility": "Propose and test causes",
+      "boundary": "Distinguish supported, refuted and unknown",
+      "provenance": {
+        "source": "STRUCTURAL-OBJECT-REGISTRY.md",
+        "line": 38,
+        "section": "3. Registered structural objects"
+      }
+    },
+    {
+      "id": "SO-012",
+      "name": "Intervention Method Asset",
+      "alias": "IMA",
+      "research_anchor": "SPEC-005",
+      "logical_payload": "Identity, family, signature, applicability, core, parameters, contracts, history, governance",
+      "interface_responsibility": "Retrieve, adapt, propose child",
+      "boundary": "Method reuse never transfers authority",
+      "provenance": {
+        "source": "STRUCTURAL-OBJECT-REGISTRY.md",
+        "line": 39,
+        "section": "3. Registered structural objects"
+      }
+    },
+    {
+      "id": "SO-013",
+      "name": "Execution Contract",
+      "alias": "EC",
+      "research_anchor": "SPEC-005",
+      "logical_payload": "Method version, participants, resources, preconditions, authorization, abort and compensation",
+      "interface_responsibility": "Instantiate; authorize; execute",
+      "boundary": "Recheck current state and reservations",
+      "provenance": {
+        "source": "STRUCTURAL-OBJECT-REGISTRY.md",
+        "line": 40,
+        "section": "3. Registered structural objects"
+      }
+    },
+    {
+      "id": "SO-014",
+      "name": "Verification Contract",
+      "alias": "VC",
+      "research_anchor": "SPEC-005",
+      "logical_payload": "Outcome predicates, baseline, evidence, verifier, window",
+      "interface_responsibility": "Verify independently; report counterexamples",
+      "boundary": "Execution completion is not verification",
+      "provenance": {
+        "source": "STRUCTURAL-OBJECT-REGISTRY.md",
+        "line": 41,
+        "section": "3. Registered structural objects"
+      }
+    },
+    {
+      "id": "SO-015",
+      "name": "Qualification Record",
+      "alias": "QR",
+      "research_anchor": "SPEC-006",
+      "logical_payload": "Pinned inputs, mandatory gates, margins, uncertainty, validity",
+      "interface_responsibility": "Evaluate PASS FAIL UNKNOWN; invalidate",
+      "boundary": "No compensatory scoring of failed gates",
+      "provenance": {
+        "source": "STRUCTURAL-OBJECT-REGISTRY.md",
+        "line": 42,
+        "section": "3. Registered structural objects"
+      }
+    },
+    {
+      "id": "SO-016",
+      "name": "Evaluation Contract",
+      "alias": "EVAL",
+      "research_anchor": "SPEC-006",
+      "logical_payload": "Objectives, weights, normalization, horizon, missing policy",
+      "interface_responsibility": "Compare qualified candidates",
+      "boundary": "Version policy; do not silently renormalize",
+      "provenance": {
+        "source": "STRUCTURAL-OBJECT-REGISTRY.md",
+        "line": 43,
+        "section": "3. Registered structural objects"
+      }
+    },
+    {
+      "id": "SO-017",
+      "name": "Scoring Tree with Uncertainty",
+      "alias": "STU",
+      "research_anchor": "SPEC-006",
+      "logical_payload": "Perspective leaves, aggregation nodes, bounds, dependencies",
+      "interface_responsibility": "Propagate bounds; recompute affected nodes",
+      "boundary": "Account for dependence and double counting",
+      "provenance": {
+        "source": "STRUCTURAL-OBJECT-REGISTRY.md",
+        "line": 44,
+        "section": "3. Registered structural objects"
+      }
+    },
+    {
+      "id": "SO-018",
+      "name": "Transition Path",
+      "alias": "TP",
+      "research_anchor": "SPEC-006",
+      "logical_payload": "States, candidate edges, checkpoints, fallback, costs",
+      "interface_responsibility": "Search and requalify next edge",
+      "boundary": "Forecast is not current qualification",
+      "provenance": {
+        "source": "STRUCTURAL-OBJECT-REGISTRY.md",
+        "line": 45,
+        "section": "3. Registered structural objects"
+      }
+    },
+    {
+      "id": "SO-019",
+      "name": "Pairwise Alignment Record",
+      "alias": "PAR",
+      "research_anchor": "SPEC-007",
+      "logical_payload": "Space refs, contract, mapping, alignment, dependencies, intervention, history, version, governance",
+      "interface_responsibility": "Refresh; query; invalidate",
+      "boundary": "Pin source versions and direction",
+      "provenance": {
+        "source": "STRUCTURAL-OBJECT-REGISTRY.md",
+        "line": 46,
+        "section": "3. Registered structural objects"
+      }
+    },
+    {
+      "id": "SO-020",
+      "name": "Pairwise Alignment Group",
+      "alias": "PAG",
+      "research_anchor": "SPEC-008",
+      "logical_payload": "Membership, canonical contract, direction policy, qualification, dependencies, history, version",
+      "interface_responsibility": "Group; qualify; refresh",
+      "boundary": "Nonempty explicit membership; no silent omission",
+      "provenance": {
+        "source": "STRUCTURAL-OBJECT-REGISTRY.md",
+        "line": 47,
+        "section": "3. Registered structural objects"
+      }
+    },
+    {
+      "id": "SO-021",
+      "name": "Group Comparison Contract",
+      "alias": "GCC",
+      "research_anchor": "SPEC-009",
+      "logical_payload": "Canonical cross-pair keys, scope, direction, type, mapping",
+      "interface_responsibility": "Qualify second-level mapping",
+      "boundary": "Pairwise qualification alone insufficient",
+      "provenance": {
+        "source": "STRUCTURAL-OBJECT-REGISTRY.md",
+        "line": 48,
+        "section": "3. Registered structural objects"
+      }
+    },
+    {
+      "id": "SO-022",
+      "name": "Group Support Profile",
+      "alias": "GSP",
+      "research_anchor": "SPEC-009",
+      "logical_payload": "Member states and counts U A UNKNOWN NA",
+      "interface_responsibility": "Intersect; report unresolved keys",
+      "boundary": "Strict common iff all members confirmed U",
+      "provenance": {
+        "source": "STRUCTURAL-OBJECT-REGISTRY.md",
+        "line": 49,
+        "section": "3. Registered structural objects"
+      }
+    },
+    {
+      "id": "SO-023",
+      "name": "Shared Residual Certificate",
+      "alias": "SRC",
+      "research_anchor": "SPEC-010",
+      "logical_payload": "Pinned PAG, PARs, key, evidence, disclosure",
+      "interface_responsibility": "Certify strict shared residual",
+      "boundary": "Not a shared cause or execution certificate",
+      "provenance": {
+        "source": "STRUCTURAL-OBJECT-REGISTRY.md",
+        "line": 50,
+        "section": "3. Registered structural objects"
+      }
+    },
+    {
+      "id": "SO-024",
+      "name": "Shared Intervention Method",
+      "alias": "SIM",
+      "research_anchor": "SPEC-010",
+      "logical_payload": "IMA specialization, hypotheses, branches, local qualification, contracts",
+      "interface_responsibility": "Compute coverage; adapt locally",
+      "boundary": "Knowledge, method and execution sharing separate",
+      "provenance": {
+        "source": "STRUCTURAL-OBJECT-REGISTRY.md",
+        "line": 51,
+        "section": "3. Registered structural objects"
+      }
+    },
+    {
+      "id": "SO-025",
+      "name": "Collective Qualification Record",
+      "alias": "CQR",
+      "research_anchor": "SPEC-010",
+      "logical_payload": "Local QR refs, joint predicates, reservations, consent",
+      "interface_responsibility": "Check joint feasibility",
+      "boundary": "Local PASS does not imply joint PASS",
+      "provenance": {
+        "source": "STRUCTURAL-OBJECT-REGISTRY.md",
+        "line": 52,
+        "section": "3. Registered structural objects"
+      }
+    },
+    {
+      "id": "SO-026",
+      "name": "Unaligned Group Differential Tree",
+      "alias": "UGDT",
+      "research_anchor": "SPEC-011",
+      "logical_payload": "Group nodes, parent edges, strict common sets, deltas",
+      "interface_responsibility": "Reconstruct; localize; update",
+      "boundary": "Fixed contract and pinned snapshots",
+      "provenance": {
+        "source": "STRUCTURAL-OBJECT-REGISTRY.md",
+        "line": 53,
+        "section": "3. Registered structural objects"
+      }
+    },
+    {
+      "id": "SO-027",
+      "name": "UGDT Node",
+      "alias": "UGN",
+      "research_anchor": "SPEC-011",
+      "logical_payload": "Identity, structure, localization, evidence, diagnosis, methods, qualification, execution refs, verification, history, boundaries",
+      "interface_responsibility": "Dispatch local intelligence",
+      "boundary": "Node placement does not confer authority",
+      "provenance": {
+        "source": "STRUCTURAL-OBJECT-REGISTRY.md",
+        "line": 54,
+        "section": "3. Registered structural objects"
+      }
+    },
+    {
+      "id": "SO-028",
+      "name": "Group Differential Edge",
+      "alias": "GDE",
+      "research_anchor": "SPEC-011",
+      "logical_payload": "Parent and child refs, contract, edge-relative delta",
+      "interface_responsibility": "Reconstruct child; invalidate",
+      "boundary": "Overlapping groups may require DAG",
+      "provenance": {
+        "source": "STRUCTURAL-OBJECT-REGISTRY.md",
+        "line": 55,
+        "section": "3. Registered structural objects"
+      }
+    },
+    {
+      "id": "SO-029",
+      "name": "Learning Episode",
+      "alias": "LE",
+      "research_anchor": "SPEC-012",
+      "logical_payload": "Context, method, decisions, outcome, costs, counterexamples",
+      "interface_responsibility": "Append and retrieve permitted evidence",
+      "boundary": "Retain failures; no fabricated verification",
+      "provenance": {
+        "source": "STRUCTURAL-OBJECT-REGISTRY.md",
+        "line": 56,
+        "section": "3. Registered structural objects"
+      }
+    },
+    {
+      "id": "SO-030",
+      "name": "Method Lineage Record",
+      "alias": "MLR",
+      "research_anchor": "SPEC-012",
+      "logical_payload": "Parent and child versions, adaptation, evidence, status",
+      "interface_responsibility": "Branch; abstract; retire",
+      "boundary": "Historical evidence remains contextual",
+      "provenance": {
+        "source": "STRUCTURAL-OBJECT-REGISTRY.md",
+        "line": 57,
+        "section": "3. Registered structural objects"
+      }
+    },
+    {
+      "id": "SO-031",
+      "name": "Extended Alignment State",
+      "alias": "Z",
+      "research_anchor": "SPEC-012",
+      "logical_payload": "RS, SS, CCC, mapping intelligence, intervention intelligence",
+      "interface_responsibility": "Track independent evolution",
+      "boundary": "No single distance metric substitutes for growth",
+      "provenance": {
+        "source": "STRUCTURAL-OBJECT-REGISTRY.md",
+        "line": 58,
+        "section": "3. Registered structural objects"
+      }
+    },
+    {
+      "id": "SO-032",
+      "name": "Growth Accounting Record",
+      "alias": "GAR",
+      "research_anchor": "SPEC-012",
+      "logical_payload": "Baseline, contract, change class, evidence, costs",
+      "interface_responsibility": "Classify and report changes",
+      "boundary": "Discovery is not substantive growth",
+      "provenance": {
+        "source": "STRUCTURAL-OBJECT-REGISTRY.md",
+        "line": 59,
+        "section": "3. Registered structural objects"
+      }
+    },
+    {
+      "id": "SO-033",
+      "name": "Management Method Asset",
+      "alias": "MMA",
+      "research_anchor": "RIMTE-022",
+      "logical_payload": "Identity, problem signature, applicability, core, adaptation, execution, verification, history, governance",
+      "interface_responsibility": "Package management method; transfer",
+      "boundary": "Specialization of method asset responsibilities",
+      "provenance": {
+        "source": "STRUCTURAL-OBJECT-REGISTRY.md",
+        "line": 60,
+        "section": "3. Registered structural objects"
+      }
+    },
+    {
+      "id": "SO-034",
+      "name": "Threshold Debt Ledger",
+      "alias": "TDL",
+      "research_anchor": "RIMTE-020",
+      "logical_payload": "Category, amount, units, owner, due date, additions, repayment, revaluation",
+      "interface_responsibility": "Record and reconcile debt",
+      "boundary": "Mandatory gates cannot be deferred",
+      "provenance": {
+        "source": "STRUCTURAL-OBJECT-REGISTRY.md",
+        "line": 61,
+        "section": "3. Registered structural objects"
+      }
+    },
+    {
+      "id": "SO-035",
+      "name": "Higher-Order Alignment Residual",
+      "alias": "HOAR",
+      "research_anchor": "EXT-002",
+      "logical_payload": "Group, joint predicate, interaction, magnitude, witnesses",
+      "interface_responsibility": "Localize collective conflict",
+      "boundary": "Do not infer from pairwise residual sum",
+      "provenance": {
+        "source": "STRUCTURAL-OBJECT-REGISTRY.md",
+        "line": 62,
+        "section": "3. Registered structural objects"
+      }
+    },
+    {
+      "id": "SO-036",
+      "name": "Intermediate Structure Record",
+      "alias": "ISR",
+      "research_anchor": "EXT-003",
+      "logical_payload": "Generated structure, entry and exit gates, utility, dependencies, fallback",
+      "interface_responsibility": "Generate; qualify; verify",
+      "boundary": "Preserve alternative paths and stop options",
+      "provenance": {
+        "source": "STRUCTURAL-OBJECT-REGISTRY.md",
+        "line": 63,
+        "section": "3. Registered structural objects"
+      }
+    },
+    {
+      "id": "SO-037",
+      "name": "Calling Driver",
+      "alias": "CD",
+      "research_anchor": "EXT-004",
+      "logical_payload": "Intent, perspective, scope, budget, expiry, response contract",
+      "interface_responsibility": "Call qualified endpoints",
+      "boundary": "No unrestricted access or recursive calls",
+      "provenance": {
+        "source": "STRUCTURAL-OBJECT-REGISTRY.md",
+        "line": 64,
+        "section": "3. Registered structural objects"
+      }
+    },
+    {
+      "id": "SO-038",
+      "name": "Echo Record",
+      "alias": "ECHO",
+      "research_anchor": "EXT-004",
+      "logical_payload": "Caller and responder refs, mapping, outcome, evidence, expiry",
+      "interface_responsibility": "Return permitted local result",
+      "boundary": "Silence, refusal and timeout are not alignment",
+      "provenance": {
+        "source": "STRUCTURAL-OBJECT-REGISTRY.md",
+        "line": 65,
+        "section": "3. Registered structural objects"
+      }
+    },
+    {
+      "id": "SO-039",
+      "name": "Intervention Inheritance Record",
+      "alias": "IIR",
+      "research_anchor": "EXT-005",
+      "logical_payload": "Source and target methods, mapping, applicability residuals, adaptation, evidence",
+      "interface_responsibility": "Propose weak inheritance",
+      "boundary": "No automatic local qualification",
+      "provenance": {
+        "source": "STRUCTURAL-OBJECT-REGISTRY.md",
+        "line": 66,
+        "section": "3. Registered structural objects"
+      }
+    },
+    {
+      "id": "SO-040",
+      "name": "Method Registry Snapshot",
+      "alias": "MREG",
+      "research_anchor": "EXT-006",
+      "logical_payload": "Versioned assets, dispatch indexes, provenance, release status",
+      "interface_responsibility": "Retrieve; publish; rollback",
+      "boundary": "Offline PASS is not current PASS",
+      "provenance": {
+        "source": "STRUCTURAL-OBJECT-REGISTRY.md",
+        "line": 67,
+        "section": "3. Registered structural objects"
+      }
+    },
+    {
+      "id": "SO-041",
+      "name": "Evolution Control Record",
+      "alias": "ECR",
+      "research_anchor": "EXT-008",
+      "logical_payload": "Budget, novelty, branching limits, stopping rules, evidence",
+      "interface_responsibility": "Bound recursive learning",
+      "boundary": "Cannot override governance or verification",
+      "provenance": {
+        "source": "STRUCTURAL-OBJECT-REGISTRY.md",
+        "line": 68,
+        "section": "3. Registered structural objects"
+      }
+    }
+  ],
+  "objects_supplementary_rows": [
+    {
+      "columns": [
+        "Family",
+        "Type range",
+        "Responsibility"
+      ],
+      "values": [
+        "Representation and comparison",
+        "SO-001–010",
+        "Preserve independently evolving spaces and qualified evidence"
+      ],
+      "provenance": {
+        "source": "STRUCTURAL-OBJECT-REGISTRY.md",
+        "line": 74,
+        "section": "4. Object families and responsibility allocation"
+      }
+    },
+    {
+      "columns": [
+        "Family",
+        "Type range",
+        "Responsibility"
+      ],
+      "values": [
+        "Intervention and evaluation",
+        "SO-011–018",
+        "Separate proposal, qualification, execution and verification"
+      ],
+      "provenance": {
+        "source": "STRUCTURAL-OBJECT-REGISTRY.md",
+        "line": 75,
+        "section": "4. Object families and responsibility allocation"
+      }
+    },
+    {
+      "columns": [
+        "Family",
+        "Type range",
+        "Responsibility"
+      ],
+      "values": [
+        "Pairwise and collective structures",
+        "SO-019–028",
+        "Localize shared residuals and higher-order constraints"
+      ],
+      "provenance": {
+        "source": "STRUCTURAL-OBJECT-REGISTRY.md",
+        "line": 76,
+        "section": "4. Object families and responsibility allocation"
+      }
+    },
+    {
+      "columns": [
+        "Family",
+        "Type range",
+        "Responsibility"
+      ],
+      "values": [
+        "Learning and temporal accounting",
+        "SO-029–034",
+        "Preserve method lineage, growth and deferred burdens"
+      ],
+      "provenance": {
+        "source": "STRUCTURAL-OBJECT-REGISTRY.md",
+        "line": 77,
+        "section": "4. Object families and responsibility allocation"
+      }
+    },
+    {
+      "columns": [
+        "Family",
+        "Type range",
+        "Responsibility"
+      ],
+      "values": [
+        "Extension structures",
+        "SO-035–041",
+        "Support higher-order discovery, calling, inheritance and controlled evolution"
+      ],
+      "provenance": {
+        "source": "STRUCTURAL-OBJECT-REGISTRY.md",
+        "line": 78,
+        "section": "4. Object families and responsibility allocation"
+      }
+    }
+  ],
+  "algorithms": [
+    {
+      "id": "ALG-001",
+      "name": "Dual-Residual Driven Space Alignment (DRDSA)",
+      "input_output": "Qualified comparison, budget → intervention candidates and verified updates",
+      "responsibility_and_boundary": "Localize residual, cause and method; never infer authority from score",
+      "evidence_class": "P",
+      "research_anchor": "RIMTE-011/012; SPEC-004",
+      "provenance": {
+        "source": "ALGORITHM-REGISTRY.md",
+        "line": 18,
+        "section": "2. Canonical algorithm inventory"
+      }
+    },
+    {
+      "id": "ALG-002",
+      "name": "Pairwise Space Alignment (PSA)",
+      "input_output": "Versioned spaces, contract → PAR",
+      "responsibility_and_boundary": "Persist qualified comparisons and dependencies; retain unknowns",
+      "evidence_class": "P",
+      "research_anchor": "RIMTE-013/014; SPEC-007",
+      "provenance": {
+        "source": "ALGORITHM-REGISTRY.md",
+        "line": 19,
+        "section": "2. Canonical algorithm inventory"
+      }
+    },
+    {
+      "id": "ALG-003",
+      "name": "Unaligned AND (UA-AND)",
+      "input_output": "Qualified nonempty PAG → common residual set",
+      "responsibility_and_boundary": "Strict intersection; no silent exclusion",
+      "evidence_class": "F/R",
+      "research_anchor": "RIMTE-015; SPEC-009",
+      "provenance": {
+        "source": "ALGORITHM-REGISTRY.md",
+        "line": 20,
+        "section": "2. Canonical algorithm inventory"
+      }
+    },
+    {
+      "id": "ALG-004",
+      "name": "Perspective Mapping Qualification",
+      "input_output": "Source and target perspectives → mapping decision",
+      "responsibility_and_boundary": "Semantic, metric, granularity, context/time, evidence, governance",
+      "evidence_class": "P",
+      "research_anchor": "SPEC-002",
+      "provenance": {
+        "source": "ALGORITHM-REGISTRY.md",
+        "line": 21,
+        "section": "2. Canonical algorithm inventory"
+      }
+    },
+    {
+      "id": "ALG-005",
+      "name": "Two-Ways CCC Decomposition",
+      "input_output": "Determinate comparable projections → CCC and directional residuals",
+      "responsibility_and_boundary": "Exact finite-set decomposition; mutual absence is not positive CCC",
+      "evidence_class": "F/R",
+      "research_anchor": "SPEC-003",
+      "provenance": {
+        "source": "ALGORITHM-REGISTRY.md",
+        "line": 22,
+        "section": "2. Canonical algorithm inventory"
+      }
+    },
+    {
+      "id": "ALG-006",
+      "name": "Metric Residual Evaluation",
+      "input_output": "Qualified measurements and tolerance → interval and state",
+      "responsibility_and_boundary": "Unknown when bounds straddle threshold",
+      "evidence_class": "F/R",
+      "research_anchor": "SPEC-003",
+      "provenance": {
+        "source": "ALGORITHM-REGISTRY.md",
+        "line": 23,
+        "section": "2. Canonical algorithm inventory"
+      }
+    },
+    {
+      "id": "ALG-007",
+      "name": "Residual Localization",
+      "input_output": "Residual index, trigger → affected keys",
+      "responsibility_and_boundary": "Locality depends on complete dependency index",
+      "evidence_class": "P",
+      "research_anchor": "SPEC-004",
+      "provenance": {
+        "source": "ALGORITHM-REGISTRY.md",
+        "line": 24,
+        "section": "2. Canonical algorithm inventory"
+      }
+    },
+    {
+      "id": "ALG-008",
+      "name": "Cause Hypothesis Localization",
+      "input_output": "Residual, evidence → hypotheses",
+      "responsibility_and_boundary": "Residual identity does not prove cause",
+      "evidence_class": "P",
+      "research_anchor": "RIMTE-012; SPEC-010",
+      "provenance": {
+        "source": "ALGORITHM-REGISTRY.md",
+        "line": 25,
+        "section": "2. Canonical algorithm inventory"
+      }
+    },
+    {
+      "id": "ALG-009",
+      "name": "Intervention Method Dispatch",
+      "input_output": "Signature, registry → candidates",
+      "responsibility_and_boundary": "Retrieve, weakly inherit, adapt or generate",
+      "evidence_class": "P",
+      "research_anchor": "SPEC-004/005",
+      "provenance": {
+        "source": "ALGORITHM-REGISTRY.md",
+        "line": 26,
+        "section": "2. Canonical algorithm inventory"
+      }
+    },
+    {
+      "id": "ALG-010",
+      "name": "MTE Gate Qualification",
+      "input_output": "Candidate, current state → qualification record",
+      "responsibility_and_boundary": "Noncompensatory mandatory gates",
+      "evidence_class": "R/P",
+      "research_anchor": "SPEC-006",
+      "provenance": {
+        "source": "ALGORITHM-REGISTRY.md",
+        "line": 27,
+        "section": "2. Canonical algorithm inventory"
+      }
+    },
+    {
+      "id": "ALG-011",
+      "name": "Qualified Interval Scoring",
+      "input_output": "PASS candidates, evaluation contract → score bounds",
+      "responsibility_and_boundary": "No score compensates for failed mandatory gates",
+      "evidence_class": "F/R",
+      "research_anchor": "SPEC-006; EXT-007",
+      "provenance": {
+        "source": "ALGORITHM-REGISTRY.md",
+        "line": 28,
+        "section": "2. Canonical algorithm inventory"
+      }
+    },
+    {
+      "id": "ALG-012",
+      "name": "Transition Path Search",
+      "input_output": "State, target, methods, budget → candidate path",
+      "responsibility_and_boundary": "Future edges require fresh qualification",
+      "evidence_class": "P",
+      "research_anchor": "EX-002; EXT-003",
+      "provenance": {
+        "source": "ALGORITHM-REGISTRY.md",
+        "line": 29,
+        "section": "2. Canonical algorithm inventory"
+      }
+    },
+    {
+      "id": "ALG-013",
+      "name": "PAR Incremental Refresh",
+      "input_output": "Changed dependencies → refreshed PAR versions",
+      "responsibility_and_boundary": "Atomic publication or explicit stale state",
+      "evidence_class": "P",
+      "research_anchor": "SPEC-007",
+      "provenance": {
+        "source": "ALGORITHM-REGISTRY.md",
+        "line": 30,
+        "section": "2. Canonical algorithm inventory"
+      }
+    },
+    {
+      "id": "ALG-014",
+      "name": "PAG Formation",
+      "input_output": "PAR candidates, group contract → qualified PAG",
+      "responsibility_and_boundary": "Membership and residual states are distinct",
+      "evidence_class": "P",
+      "research_anchor": "SPEC-008",
+      "provenance": {
+        "source": "ALGORITHM-REGISTRY.md",
+        "line": 31,
+        "section": "2. Canonical algorithm inventory"
+      }
+    },
+    {
+      "id": "ALG-015",
+      "name": "Group Support Index",
+      "input_output": "Pinned member states → support counts",
+      "responsibility_and_boundary": "Count unknown and out-of-scope separately",
+      "evidence_class": "F/R",
+      "research_anchor": "SPEC-009",
+      "provenance": {
+        "source": "ALGORITHM-REGISTRY.md",
+        "line": 32,
+        "section": "2. Canonical algorithm inventory"
+      }
+    },
+    {
+      "id": "ALG-016",
+      "name": "UGDT Construction",
+      "input_output": "Qualified groups → edge-relative differential structure",
+      "responsibility_and_boundary": "Exact reconstruction under fixed strict contract",
+      "evidence_class": "F/R",
+      "research_anchor": "SPEC-011",
+      "provenance": {
+        "source": "ALGORITHM-REGISTRY.md",
+        "line": 33,
+        "section": "2. Canonical algorithm inventory"
+      }
+    },
+    {
+      "id": "ALG-017",
+      "name": "Shared Method Qualification",
+      "input_output": "Shared residual certificate, method → local coverage",
+      "responsibility_and_boundary": "Local qualification independently for each member",
+      "evidence_class": "P",
+      "research_anchor": "SPEC-010",
+      "provenance": {
+        "source": "ALGORITHM-REGISTRY.md",
+        "line": 34,
+        "section": "2. Canonical algorithm inventory"
+      }
+    },
+    {
+      "id": "ALG-018",
+      "name": "Collective Feasibility",
+      "input_output": "Local decisions, joint constraints → collective qualification",
+      "responsibility_and_boundary": "Pairwise pass does not imply joint pass",
+      "evidence_class": "R/P",
+      "research_anchor": "SPEC-010; EXT-002",
+      "provenance": {
+        "source": "ALGORITHM-REGISTRY.md",
+        "line": 35,
+        "section": "2. Canonical algorithm inventory"
+      }
+    },
+    {
+      "id": "ALG-019",
+      "name": "Per-Node Intervention",
+      "input_output": "Node, trigger, budget → bounded intervention episode",
+      "responsibility_and_boundary": "Node address is not execution authority",
+      "evidence_class": "P",
+      "research_anchor": "RIMTE-018; SPEC-011",
+      "provenance": {
+        "source": "ALGORITHM-REGISTRY.md",
+        "line": 36,
+        "section": "2. Canonical algorithm inventory"
+      }
+    },
+    {
+      "id": "ALG-020",
+      "name": "Growing Alignment Method Learning (GAML)",
+      "input_output": "Episodes, counterexamples → candidate method versions",
+      "responsibility_and_boundary": "Separate generation, execution and verification",
+      "evidence_class": "P/H",
+      "research_anchor": "SPEC-012",
+      "provenance": {
+        "source": "ALGORITHM-REGISTRY.md",
+        "line": 37,
+        "section": "2. Canonical algorithm inventory"
+      }
+    },
+    {
+      "id": "ALG-021",
+      "name": "Threshold and Weighted Support",
+      "input_output": "Qualified member states, weights → support interval",
+      "responsibility_and_boundary": "Independent semantics from strict AND",
+      "evidence_class": "F/R",
+      "research_anchor": "EXT-001",
+      "provenance": {
+        "source": "ALGORITHM-REGISTRY.md",
+        "line": 38,
+        "section": "2. Canonical algorithm inventory"
+      }
+    },
+    {
+      "id": "ALG-022",
+      "name": "Bidirectional Group Differential",
+      "input_output": "Parent and child common sets → additions/removals",
+      "responsibility_and_boundary": "Supports nonmonotone operators",
+      "evidence_class": "F/R",
+      "research_anchor": "EXT-001",
+      "provenance": {
+        "source": "ALGORITHM-REGISTRY.md",
+        "line": 39,
+        "section": "2. Canonical algorithm inventory"
+      }
+    },
+    {
+      "id": "ALG-023",
+      "name": "Higher-Order Residual Localization",
+      "input_output": "Coalition constraints → interaction witnesses",
+      "responsibility_and_boundary": "Bounded search; no general polynomial guarantee",
+      "evidence_class": "P",
+      "research_anchor": "EXT-002",
+      "provenance": {
+        "source": "ALGORITHM-REGISTRY.md",
+        "line": 40,
+        "section": "2. Canonical algorithm inventory"
+      }
+    },
+    {
+      "id": "ALG-024",
+      "name": "Intermediate Structure Generation",
+      "input_output": "Blocked transition, constraints → candidate structures",
+      "responsibility_and_boundary": "Preserve alternatives and verify each stage",
+      "evidence_class": "P",
+      "research_anchor": "EXT-003",
+      "provenance": {
+        "source": "ALGORITHM-REGISTRY.md",
+        "line": 41,
+        "section": "2. Canonical algorithm inventory"
+      }
+    },
+    {
+      "id": "ALG-025",
+      "name": "Cross-Space Mountain-Echo",
+      "input_output": "Calling driver, profiles → qualified echoes",
+      "responsibility_and_boundary": "Silence is not alignment; caller-side mapping",
+      "evidence_class": "P",
+      "research_anchor": "EXT-004",
+      "provenance": {
+        "source": "ALGORITHM-REGISTRY.md",
+        "line": 42,
+        "section": "2. Canonical algorithm inventory"
+      }
+    },
+    {
+      "id": "ALG-026",
+      "name": "Weak Method Inheritance",
+      "input_output": "Source asset, target context → adapted candidate",
+      "responsibility_and_boundary": "No inherited execution authority",
+      "evidence_class": "P",
+      "research_anchor": "EXT-005",
+      "provenance": {
+        "source": "ALGORITHM-REGISTRY.md",
+        "line": 43,
+        "section": "2. Canonical algorithm inventory"
+      }
+    },
+    {
+      "id": "ALG-027",
+      "name": "Offline Abstraction and Online Dispatch",
+      "input_output": "Episodes, current state → reusable assets and local candidates",
+      "responsibility_and_boundary": "Historical PASS is not current PASS",
+      "evidence_class": "P/H",
+      "research_anchor": "EXT-006",
+      "provenance": {
+        "source": "ALGORITHM-REGISTRY.md",
+        "line": 44,
+        "section": "2. Canonical algorithm inventory"
+      }
+    },
+    {
+      "id": "ALG-028",
+      "name": "Threshold Debt Accounting",
+      "input_output": "Ledger, additions, repayments, revisions → updated ledger",
+      "responsibility_and_boundary": "Transfer is not repayment",
+      "evidence_class": "R/P",
+      "research_anchor": "RIMTE-020",
+      "provenance": {
+        "source": "ALGORITHM-REGISTRY.md",
+        "line": 45,
+        "section": "2. Canonical algorithm inventory"
+      }
+    },
+    {
+      "id": "ALG-029",
+      "name": "Controlled Method Proliferation",
+      "input_output": "Candidate lineage, budget, counterexamples → retained branches",
+      "responsibility_and_boundary": "Preserve failures; bounded generation",
+      "evidence_class": "P",
+      "research_anchor": "EXT-008",
+      "provenance": {
+        "source": "ALGORITHM-REGISTRY.md",
+        "line": 46,
+        "section": "2. Canonical algorithm inventory"
+      }
+    },
+    {
+      "id": "ALG-030",
+      "name": "Independent Outcome Verification",
+      "input_output": "Execution evidence, verification contract → outcome",
+      "responsibility_and_boundary": "Independent of proposal score",
+      "evidence_class": "P",
+      "research_anchor": "SPEC-005/012",
+      "provenance": {
+        "source": "ALGORITHM-REGISTRY.md",
+        "line": 47,
+        "section": "2. Canonical algorithm inventory"
+      }
+    },
+    {
+      "id": "ALG-031",
+      "name": "Growth Accounting",
+      "input_output": "Versioned states, fixed benchmark → classified changes",
+      "responsibility_and_boundary": "Discovery is not substantive growth",
+      "evidence_class": "P",
+      "research_anchor": "RIMTE-010; SPEC-012",
+      "provenance": {
+        "source": "ALGORITHM-REGISTRY.md",
+        "line": 48,
+        "section": "2. Canonical algorithm inventory"
+      }
+    }
+  ],
+  "algorithms_supplementary_rows": [
+    {
+      "columns": [
+        "Kernel",
+        "Conditional cost expectation"
+      ],
+      "values": [
+        "Finite-set CCC",
+        "Expected O(n+m) hash operations for two input sets"
+      ],
+      "provenance": {
+        "source": "ALGORITHM-REGISTRY.md",
+        "line": 102,
+        "section": "8. Complexity and cost ledger"
+      }
+    },
+    {
+      "columns": [
+        "Kernel",
+        "Conditional cost expectation"
+      ],
+      "values": [
+        "Strict group intersection",
+        "O(L) expected hash work over L member-key entries, excluding mapping"
+      ],
+      "provenance": {
+        "source": "ALGORITHM-REGISTRY.md",
+        "line": 103,
+        "section": "8. Complexity and cost ledger"
+      }
+    },
+    {
+      "columns": [
+        "Kernel",
+        "Conditional cost expectation"
+      ],
+      "values": [
+        "Incremental group support",
+        "O(bk) updates for k changed keys affecting at most b groups, excluding requalification"
+      ],
+      "provenance": {
+        "source": "ALGORITHM-REGISTRY.md",
+        "line": 104,
+        "section": "8. Complexity and cost ledger"
+      }
+    },
+    {
+      "columns": [
+        "Kernel",
+        "Conditional cost expectation"
+      ],
+      "values": [
+        "UGDT edge reconstruction",
+        "O(parent size + differential size) expected set operations"
+      ],
+      "provenance": {
+        "source": "ALGORITHM-REGISTRY.md",
+        "line": 105,
+        "section": "8. Complexity and cost ledger"
+      }
+    },
+    {
+      "columns": [
+        "Kernel",
+        "Conditional cost expectation"
+      ],
+      "values": [
+        "Exhaustive subgroup search",
+        "2^n−1 nonempty groups; use bounded candidates in practice"
+      ],
+      "provenance": {
+        "source": "ALGORITHM-REGISTRY.md",
+        "line": 106,
+        "section": "8. Complexity and cost ledger"
+      }
+    },
+    {
+      "columns": [
+        "Kernel",
+        "Conditional cost expectation"
+      ],
+      "values": [
+        "Joint scheduling and path search",
+        "Problem-dependent; no universal complexity advantage claimed"
+      ],
+      "provenance": {
+        "source": "ALGORITHM-REGISTRY.md",
+        "line": 107,
+        "section": "8. Complexity and cost ledger"
+      }
+    },
+    {
+      "columns": [
+        "Stage",
+        "Target",
+        "Acceptance condition"
+      ],
+      "values": [
+        "E0",
+        "Typed representation and mapping",
+        "Explicit unknown and scope; reject incompatible contracts"
+      ],
+      "provenance": {
+        "source": "ALGORITHM-REGISTRY.md",
+        "line": 166,
+        "section": "10. Validation roadmap and baselines"
+      }
+    },
+    {
+      "columns": [
+        "Stage",
+        "Target",
+        "Acceptance condition"
+      ],
+      "values": [
+        "E1",
+        "DRDSA kernel",
+        "Exact decomposition, blocked unsafe transitions, independent outcome records"
+      ],
+      "provenance": {
+        "source": "ALGORITHM-REGISTRY.md",
+        "line": 167,
+        "section": "10. Validation roadmap and baselines"
+      }
+    },
+    {
+      "columns": [
+        "Stage",
+        "Target",
+        "Acceptance condition"
+      ],
+      "values": [
+        "E2",
+        "PAR/PAG store",
+        "Incremental results equal full recomputation after changes"
+      ],
+      "provenance": {
+        "source": "ALGORITHM-REGISTRY.md",
+        "line": 168,
+        "section": "10. Validation roadmap and baselines"
+      }
+    },
+    {
+      "columns": [
+        "Stage",
+        "Target",
+        "Acceptance condition"
+      ],
+      "values": [
+        "E3",
+        "UA-AND and UGDT",
+        "Oracle agreement and edge reconstruction"
+      ],
+      "provenance": {
+        "source": "ALGORITHM-REGISTRY.md",
+        "line": 169,
+        "section": "10. Validation roadmap and baselines"
+      }
+    },
+    {
+      "columns": [
+        "Stage",
+        "Target",
+        "Acceptance condition"
+      ],
+      "values": [
+        "E4",
+        "Shared method and joint feasibility",
+        "Detect local-pass/joint-fail counterexamples"
+      ],
+      "provenance": {
+        "source": "ALGORITHM-REGISTRY.md",
+        "line": 170,
+        "section": "10. Validation roadmap and baselines"
+      }
+    },
+    {
+      "columns": [
+        "Stage",
+        "Target",
+        "Acceptance condition"
+      ],
+      "values": [
+        "E5",
+        "GAML",
+        "Held-out transfer with full costs and negative outcomes"
+      ],
+      "provenance": {
+        "source": "ALGORITHM-REGISTRY.md",
+        "line": 171,
+        "section": "10. Validation roadmap and baselines"
+      }
+    },
+    {
+      "columns": [
+        "Stage",
+        "Target",
+        "Acceptance condition"
+      ],
+      "values": [
+        "E6",
+        "Temporal evolution",
+        "Debt accounting, revocation, alternatives and recovery"
+      ],
+      "provenance": {
+        "source": "ALGORITHM-REGISTRY.md",
+        "line": 172,
+        "section": "10. Validation roadmap and baselines"
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "IM-001",
+      "family": "RSI",
+      "name": "Objective revision",
+      "trigger_and_method_core": "Local evidence contradicts objective assumptions; propose versioned objective change",
+      "verification_obligation": "Independent evidence and authorized objective review; report scope change",
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 31,
+        "section": "3. Canonical method-template inventory"
+      },
+      "status": "CANDIDATE_TEMPLATE"
+    },
+    {
+      "id": "IM-002",
+      "family": "RSI",
+      "name": "Local knowledge incorporation",
+      "trigger_and_method_core": "SS-originating opportunity; integrate omitted domain knowledge",
+      "verification_obligation": "Validate provenance, applicability and resulting design",
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 32,
+        "section": "3. Canonical method-template inventory"
+      },
+      "status": "CANDIDATE_TEMPLATE"
+    },
+    {
+      "id": "IM-003",
+      "family": "RSI",
+      "name": "Constraint correction",
+      "trigger_and_method_core": "Missing or inconsistent rational constraints; repair specification",
+      "verification_obligation": "Recheck all affected mandatory predicates",
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 33,
+        "section": "3. Canonical method-template inventory"
+      },
+      "status": "CANDIDATE_TEMPLATE"
+    },
+    {
+      "id": "IM-004",
+      "family": "RSI",
+      "name": "Alternative method generation",
+      "trigger_and_method_core": "Existing rational method blocked; generate competing method",
+      "verification_obligation": "Compare equivalent outcomes and qualification under fixed contract",
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 34,
+        "section": "3. Canonical method-template inventory"
+      },
+      "status": "CANDIDATE_TEMPLATE"
+    },
+    {
+      "id": "IM-005",
+      "family": "RSI",
+      "name": "Perspective discovery",
+      "trigger_and_method_core": "Current comparison omits relevant effect; propose new perspective",
+      "verification_obligation": "Establish semantic identity and independent relevance",
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 35,
+        "section": "3. Canonical method-template inventory"
+      },
+      "status": "CANDIDATE_TEMPLATE"
+    },
+    {
+      "id": "IM-006",
+      "family": "SSI",
+      "name": "Capability reinforcement",
+      "trigger_and_method_core": "Confirmed skill or capability gap; provide bounded training or tooling",
+      "verification_obligation": "Measure actual capability under agreed conditions",
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 36,
+        "section": "3. Canonical method-template inventory"
+      },
+      "status": "CANDIDATE_TEMPLATE"
+    },
+    {
+      "id": "IM-007",
+      "family": "SSI",
+      "name": "Resource augmentation",
+      "trigger_and_method_core": "Confirmed resource shortfall; allocate approved additional capacity",
+      "verification_obligation": "Verify availability, certification and competing reservations",
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 37,
+        "section": "3. Canonical method-template inventory"
+      },
+      "status": "CANDIDATE_TEMPLATE"
+    },
+    {
+      "id": "IM-008",
+      "family": "SSI",
+      "name": "Resource reallocation",
+      "trigger_and_method_core": "Existing capacity poorly allocated; propose redistribution",
+      "verification_obligation": "Verify joint feasibility and distributional effects",
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 38,
+        "section": "3. Canonical method-template inventory"
+      },
+      "status": "CANDIDATE_TEMPLATE"
+    },
+    {
+      "id": "IM-009",
+      "family": "SSI",
+      "name": "Workflow adaptation",
+      "trigger_and_method_core": "Operational incompatibility; revise local workflow",
+      "verification_obligation": "Verify outcome equivalence, burden and consent",
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 39,
+        "section": "3. Canonical method-template inventory"
+      },
+      "status": "CANDIDATE_TEMPLATE"
+    },
+    {
+      "id": "IM-010",
+      "family": "SSI",
+      "name": "Evidence-control improvement",
+      "trigger_and_method_core": "Required evidence controls absent; implement controls",
+      "verification_obligation": "Independent audit against unchanged mandatory requirements",
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 40,
+        "section": "3. Canonical method-template inventory"
+      },
+      "status": "CANDIDATE_TEMPLATE"
+    },
+    {
+      "id": "IM-011",
+      "family": "SSI",
+      "name": "Voluntary cooperation formation",
+      "trigger_and_method_core": "Complementary capabilities; negotiate participation",
+      "verification_obligation": "Verify consent, dependencies and commitments",
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 41,
+        "section": "3. Canonical method-template inventory"
+      },
+      "status": "CANDIDATE_TEMPLATE"
+    },
+    {
+      "id": "IM-012",
+      "family": "CST",
+      "name": "Semantic translation",
+      "trigger_and_method_core": "Terminology mismatch; construct qualified mapping",
+      "verification_obligation": "Test meaning preservation and counterexamples",
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 42,
+        "section": "3. Canonical method-template inventory"
+      },
+      "status": "CANDIDATE_TEMPLATE"
+    },
+    {
+      "id": "IM-013",
+      "family": "CST",
+      "name": "Metric normalization",
+      "trigger_and_method_core": "Incompatible units or scales; establish conversion",
+      "verification_obligation": "Verify units, calibration and uncertainty propagation",
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 43,
+        "section": "3. Canonical method-template inventory"
+      },
+      "status": "CANDIDATE_TEMPLATE"
+    },
+    {
+      "id": "IM-014",
+      "family": "CST",
+      "name": "Granularity adaptation",
+      "trigger_and_method_core": "Comparison levels differ; map aggregate and local predicates",
+      "verification_obligation": "Verify information loss and prevent false equivalence",
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 44,
+        "section": "3. Canonical method-template inventory"
+      },
+      "status": "CANDIDATE_TEMPLATE"
+    },
+    {
+      "id": "IM-015",
+      "family": "CST",
+      "name": "Context and time reconciliation",
+      "trigger_and_method_core": "Stale or mismatched observation windows; refresh comparison",
+      "verification_obligation": "Verify snapshot validity and scope",
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 45,
+        "section": "3. Canonical method-template inventory"
+      },
+      "status": "CANDIDATE_TEMPLATE"
+    },
+    {
+      "id": "IM-016",
+      "family": "CST",
+      "name": "Bounded evidence probe",
+      "trigger_and_method_core": "Unknown state or cause; obtain permitted discriminating evidence",
+      "verification_obligation": "Record uncertainty reduction without inventing substantive growth",
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 46,
+        "section": "3. Canonical method-template inventory"
+      },
+      "status": "CANDIDATE_TEMPLATE"
+    },
+    {
+      "id": "IM-017",
+      "family": "CST",
+      "name": "Mountain-Echo discovery",
+      "trigger_and_method_core": "External intelligence needed; call, qualify echoes and group",
+      "verification_obligation": "Missing or declined echoes remain unknown",
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 47,
+        "section": "3. Canonical method-template inventory"
+      },
+      "status": "CANDIDATE_TEMPLATE"
+    },
+    {
+      "id": "IM-018",
+      "family": "ISG",
+      "name": "Reversible pilot",
+      "trigger_and_method_core": "Direct transition infeasible; generate useful bounded pilot",
+      "verification_obligation": "Verify pilot outcome, exit option and next-stage prerequisites",
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 48,
+        "section": "3. Canonical method-template inventory"
+      },
+      "status": "CANDIDATE_TEMPLATE"
+    },
+    {
+      "id": "IM-019",
+      "family": "ISG",
+      "name": "Staged capability expansion",
+      "trigger_and_method_core": "Full target blocked by current budget or capacity",
+      "verification_obligation": "Verify each stage independently and requalify remaining path",
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 49,
+        "section": "3. Canonical method-template inventory"
+      },
+      "status": "CANDIDATE_TEMPLATE"
+    },
+    {
+      "id": "IM-020",
+      "family": "ISG",
+      "name": "Nonoverlapping reservation",
+      "trigger_and_method_core": "Concurrent resource conflict; generate temporal separation",
+      "verification_obligation": "Verify peak demand, deadlines and equivalent service",
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 50,
+        "section": "3. Canonical method-template inventory"
+      },
+      "status": "CANDIDATE_TEMPLATE"
+    },
+    {
+      "id": "IM-021",
+      "family": "ISG",
+      "name": "Compatibility adapter",
+      "trigger_and_method_core": "Direct integration blocked; generate bounded adapter",
+      "verification_obligation": "Verify interface semantics, security and portability",
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 51,
+        "section": "3. Canonical method-template inventory"
+      },
+      "status": "CANDIDATE_TEMPLATE"
+    },
+    {
+      "id": "IM-022",
+      "family": "ISG",
+      "name": "Shared service structure",
+      "trigger_and_method_core": "Common residual and qualified local methods; propose shared service",
+      "verification_obligation": "Verify joint feasibility, full cost and fair allocation",
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 52,
+        "section": "3. Canonical method-template inventory"
+      },
+      "status": "CANDIDATE_TEMPLATE"
+    },
+    {
+      "id": "IM-023",
+      "family": "ISG",
+      "name": "Progressive cooperation contract",
+      "trigger_and_method_core": "Qualified partners lack executable commitments; propose staged contract",
+      "verification_obligation": "Independent consent, authority, obligations and exit review",
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 53,
+        "section": "3. Canonical method-template inventory"
+      },
+      "status": "CANDIDATE_TEMPLATE"
+    },
+    {
+      "id": "IM-024",
+      "family": "ISG",
+      "name": "Portable migration bridge",
+      "trigger_and_method_core": "Transition risks lock-in; generate reversible migration structure",
+      "verification_obligation": "Verify portability, rollback and lifecycle costs",
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 54,
+        "section": "3. Canonical method-template inventory"
+      },
+      "status": "CANDIDATE_TEMPLATE"
+    }
+  ],
+  "methods_supplementary_rows": [
+    {
+      "columns": [
+        "Family",
+        "Target responsibility",
+        "Typical outcome",
+        "Boundary"
+      ],
+      "values": [
+        "RSI — Rational Space Intervention",
+        "Revise objectives, knowledge, assumptions or candidate methods",
+        "Better-supported rational proposal",
+        "Do not silently redefine success to hide failure"
+      ],
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 18,
+        "section": "2. Four intervention families"
+      }
+    },
+    {
+      "columns": [
+        "Family",
+        "Target responsibility",
+        "Typical outcome",
+        "Boundary"
+      ],
+      "values": [
+        "SSI — Selection Space Intervention",
+        "Improve capabilities, resources or feasible arrangements",
+        "New feasible action",
+        "Consent and mandatory safeguards remain independent"
+      ],
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 19,
+        "section": "2. Four intervention families"
+      }
+    },
+    {
+      "columns": [
+        "Family",
+        "Target responsibility",
+        "Typical outcome",
+        "Boundary"
+      ],
+      "values": [
+        "CST — Cross-Space Translation",
+        "Improve semantic, metric or contextual comparability",
+        "Qualified mapping or resolved evidence ambiguity",
+        "Mapping improvement is not substantive capability growth"
+      ],
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 20,
+        "section": "2. Four intervention families"
+      }
+    },
+    {
+      "columns": [
+        "Family",
+        "Target responsibility",
+        "Typical outcome",
+        "Boundary"
+      ],
+      "values": [
+        "ISG — Intermediate Structure Generation",
+        "Generate useful intermediate states and transition structures",
+        "Qualified staged path",
+        "Future transitions require fresh qualification"
+      ],
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 21,
+        "section": "2. Four intervention families"
+      }
+    },
+    {
+      "columns": [
+        "Asset identifier",
+        "Proposed template",
+        "Research anchor"
+      ],
+      "values": [
+        "IMA-STAGED-CAPACITY",
+        "IM-018, IM-019",
+        "EX-002"
+      ],
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 64,
+        "section": "4. Existing candidate asset index"
+      }
+    },
+    {
+      "columns": [
+        "Asset identifier",
+        "Proposed template",
+        "Research anchor"
+      ],
+      "values": [
+        "IMA-NONOVERLAP-RESERVATION",
+        "IM-020",
+        "EX-011"
+      ],
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 65,
+        "section": "4. Existing candidate asset index"
+      }
+    },
+    {
+      "columns": [
+        "Asset identifier",
+        "Proposed template",
+        "Research anchor"
+      ],
+      "values": [
+        "IMA-QUALIFIED-NONOVERLAPPING-RESERVATION-001",
+        "IM-020",
+        "EXT-002, EXT-005"
+      ],
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 66,
+        "section": "4. Existing candidate asset index"
+      }
+    },
+    {
+      "columns": [
+        "Asset identifier",
+        "Proposed template",
+        "Research anchor"
+      ],
+      "values": [
+        "IMA-CERTIFIED-COMPUTE-RESERVATION-AC",
+        "IM-020",
+        "EXT-005"
+      ],
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 67,
+        "section": "4. Existing candidate asset index"
+      }
+    },
+    {
+      "columns": [
+        "Asset identifier",
+        "Proposed template",
+        "Research anchor"
+      ],
+      "values": [
+        "IMA-ISG-QUALIFIED-STAGED-TRANSITION-001",
+        "IM-018, IM-019",
+        "EXT-003"
+      ],
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 68,
+        "section": "4. Existing candidate asset index"
+      }
+    },
+    {
+      "columns": [
+        "Asset identifier",
+        "Proposed template",
+        "Research anchor"
+      ],
+      "values": [
+        "IMA-ME-QUALIFIED-RESIDUAL-DISCOVERY-001",
+        "IM-017",
+        "EXT-004"
+      ],
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 69,
+        "section": "4. Existing candidate asset index"
+      }
+    },
+    {
+      "columns": [
+        "Asset identifier",
+        "Proposed template",
+        "Research anchor"
+      ],
+      "values": [
+        "IMA-OFFLINE-RESERVATION-001",
+        "IM-020",
+        "EXT-006"
+      ],
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 70,
+        "section": "4. Existing candidate asset index"
+      }
+    },
+    {
+      "columns": [
+        "Asset identifier",
+        "Proposed template",
+        "Research anchor"
+      ],
+      "values": [
+        "IMA-STU-QUALIFIED-INTERVAL-COMPARISON-001",
+        "Evaluation support; ALG-011",
+        "EXT-007"
+      ],
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 71,
+        "section": "4. Existing candidate asset index"
+      }
+    },
+    {
+      "columns": [
+        "Asset identifier",
+        "Proposed template",
+        "Research anchor"
+      ],
+      "values": [
+        "MMA-STRATEGY-CAPACITY-001",
+        "IM-020, IM-022",
+        "EX-005"
+      ],
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 72,
+        "section": "4. Existing candidate asset index"
+      }
+    },
+    {
+      "columns": [
+        "Asset identifier",
+        "Proposed template",
+        "Research anchor"
+      ],
+      "values": [
+        "MMA-PMF-GUIDED-PILOT-001",
+        "IM-018, IM-009",
+        "EX-006"
+      ],
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 73,
+        "section": "4. Existing candidate asset index"
+      }
+    },
+    {
+      "columns": [
+        "Asset identifier",
+        "Proposed template",
+        "Research anchor"
+      ],
+      "values": [
+        "MMA-CHANGE-REVERSIBLE-PILOT-001",
+        "IM-018, IM-024",
+        "EX-007"
+      ],
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 74,
+        "section": "4. Existing candidate asset index"
+      }
+    },
+    {
+      "columns": [
+        "Asset identifier",
+        "Proposed template",
+        "Research anchor"
+      ],
+      "values": [
+        "MMA-SC-STAGGERED-001",
+        "IM-020",
+        "EX-008"
+      ],
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 75,
+        "section": "4. Existing candidate asset index"
+      }
+    },
+    {
+      "columns": [
+        "Asset identifier",
+        "Proposed template",
+        "Research anchor"
+      ],
+      "values": [
+        "MMA-CAPITAL-STAGED-001",
+        "IM-019",
+        "EX-009"
+      ],
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 76,
+        "section": "4. Existing candidate asset index"
+      }
+    },
+    {
+      "columns": [
+        "Asset identifier",
+        "Proposed template",
+        "Research anchor"
+      ],
+      "values": [
+        "MMA-NEGOTIATION-BOUNDED-PILOT-001",
+        "IM-018, IM-023",
+        "EX-010"
+      ],
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 77,
+        "section": "4. Existing candidate asset index"
+      }
+    },
+    {
+      "columns": [
+        "Asset identifier",
+        "Proposed template",
+        "Research anchor"
+      ],
+      "values": [
+        "MMA-CAPSTONE-RESERVATION-001",
+        "IM-020",
+        "EX-012"
+      ],
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 78,
+        "section": "4. Existing candidate asset index"
+      }
+    }
+  ],
+  "relays": [
+    {
+      "id": "RR-001",
+      "priority": "P0",
+      "question_and_anchor": "How can heterogeneous RS/SS objects be represented? SPEC-001",
+      "proposed_deliverable": "Typed finite-set snapshot kernel",
+      "minimum_verification": "Round-trip identity, version and unknown-state preservation",
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 32,
+        "section": "3. Engineering relay inventory"
+      },
+      "status": "OPEN_PROPOSAL"
+    },
+    {
+      "id": "RR-002",
+      "priority": "P0",
+      "question_and_anchor": "When is cross-space mapping qualified? SPEC-002",
+      "proposed_deliverable": "Mapping contract and adversarial fixture suite",
+      "minimum_verification": "Reject semantic, metric, scope and time mismatches",
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 33,
+        "section": "3. Engineering relay inventory"
+      },
+      "status": "OPEN_PROPOSAL"
+    },
+    {
+      "id": "RR-003",
+      "priority": "P0",
+      "question_and_anchor": "Can CCC and directional residuals be computed without conflating absence and uncertainty? SPEC-003",
+      "proposed_deliverable": "Exact decomposition oracle",
+      "minimum_verification": "Partition, reconstruction, reversal under identical contract",
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 34,
+        "section": "3. Engineering relay inventory"
+      },
+      "status": "OPEN_PROPOSAL"
+    },
+    {
+      "id": "RR-004",
+      "priority": "P0",
+      "question_and_anchor": "Can DRDSA localize residual, cause and intervention independently? ALG-001; SPEC-004",
+      "proposed_deliverable": "Bounded intervention simulator",
+      "minimum_verification": "Distinct cause counterexamples; no execution from unknown gates",
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 35,
+        "section": "3. Engineering relay inventory"
+      },
+      "status": "OPEN_PROPOSAL"
+    },
+    {
+      "id": "RR-005",
+      "priority": "P0",
+      "question_and_anchor": "Can PSA maintain consistent comparisons under change? ALG-002; SPEC-007",
+      "proposed_deliverable": "Versioned PAR store and dependency index",
+      "minimum_verification": "Incremental result equals full recomputation; stale references blocked",
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 36,
+        "section": "3. Engineering relay inventory"
+      },
+      "status": "OPEN_PROPOSAL"
+    },
+    {
+      "id": "RR-006",
+      "priority": "P0",
+      "question_and_anchor": "Can strict UA-AND preserve all group member states? ALG-003; SPEC-009",
+      "proposed_deliverable": "Group intersection kernel",
+      "minimum_verification": "Nonempty group, unknown/NA handling, permutation and subgroup properties",
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 37,
+        "section": "3. Engineering relay inventory"
+      },
+      "status": "OPEN_PROPOSAL"
+    },
+    {
+      "id": "RR-007",
+      "priority": "P1",
+      "question_and_anchor": "How can UGDT organize overlapping groups? SPEC-011",
+      "proposed_deliverable": "Edge-relative tree/DAG prototype",
+      "minimum_verification": "Exact reconstruction; update parent-dependent edges",
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 38,
+        "section": "3. Engineering relay inventory"
+      },
+      "status": "OPEN_PROPOSAL"
+    },
+    {
+      "id": "RR-008",
+      "priority": "P1",
+      "question_and_anchor": "Can residual signatures support useful cause and method localization? SPEC-010",
+      "proposed_deliverable": "Cause hypothesis and method coverage index",
+      "minimum_verification": "Same residual/different cause and negative transfer fixtures",
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 39,
+        "section": "3. Engineering relay inventory"
+      },
+      "status": "OPEN_PROPOSAL"
+    },
+    {
+      "id": "RR-009",
+      "priority": "P1",
+      "question_and_anchor": "How can higher-order collective constraints be localized? EXT-002",
+      "proposed_deliverable": "Resource-time interaction witness detector",
+      "minimum_verification": "Pairwise-pass/triple-fail and deadline counterexamples",
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 40,
+        "section": "3. Engineering relay inventory"
+      },
+      "status": "OPEN_PROPOSAL"
+    },
+    {
+      "id": "RR-010",
+      "priority": "P1",
+      "question_and_anchor": "Can intermediate structures open viable paths? EXT-003",
+      "proposed_deliverable": "Receding-horizon path generator",
+      "minimum_verification": "Fresh qualification at each step; failed pilot and cost overrun",
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 41,
+        "section": "3. Engineering relay inventory"
+      },
+      "status": "OPEN_PROPOSAL"
+    },
+    {
+      "id": "RR-011",
+      "priority": "P1",
+      "question_and_anchor": "Can cross-space Mountain-Echo discover useful evidence and methods? EXT-004",
+      "proposed_deliverable": "Bounded calling/echoing/grouping protocol",
+      "minimum_verification": "Timeout, refusal, stale and unqualified echoes remain distinct",
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 42,
+        "section": "3. Engineering relay inventory"
+      },
+      "status": "OPEN_PROPOSAL"
+    },
+    {
+      "id": "RR-012",
+      "priority": "P1",
+      "question_and_anchor": "When is weak method inheritance economical? EXT-005",
+      "proposed_deliverable": "Mother-child method registry and transfer benchmark",
+      "minimum_verification": "Held-out contexts, negative transfer, full adaptation cost",
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 43,
+        "section": "3. Engineering relay inventory"
+      },
+      "status": "OPEN_PROPOSAL"
+    },
+    {
+      "id": "RR-013",
+      "priority": "P1",
+      "question_and_anchor": "When does offline learning reduce online cost? EXT-006",
+      "proposed_deliverable": "Offline/online dispatch comparison",
+      "minimum_verification": "Amortized total cost, equivalent outcomes and current qualification",
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 44,
+        "section": "3. Engineering relay inventory"
+      },
+      "status": "OPEN_PROPOSAL"
+    },
+    {
+      "id": "RR-014",
+      "priority": "P1",
+      "question_and_anchor": "How can scoring uncertainty guide intervention? EXT-007",
+      "proposed_deliverable": "Qualified interval scoring tree",
+      "minimum_verification": "Hard gates, overlap, shared-variable dependence and missing evidence",
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 45,
+        "section": "3. Engineering relay inventory"
+      },
+      "status": "OPEN_PROPOSAL"
+    },
+    {
+      "id": "RR-015",
+      "priority": "P2",
+      "question_and_anchor": "Can GAML improve method production itself? ALG-020; SPEC-012; EXT-008",
+      "proposed_deliverable": "Versioned learning-control experiment",
+      "minimum_verification": "Held-out transfer, bounded proliferation, independent verification",
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 46,
+        "section": "3. Engineering relay inventory"
+      },
+      "status": "OPEN_PROPOSAL"
+    },
+    {
+      "id": "RR-016",
+      "priority": "P2",
+      "question_and_anchor": "Can generalized group operators add useful granularity? EXT-001",
+      "proposed_deliverable": "Threshold/weighted/conditional support plug-ins",
+      "minimum_verification": "Explicit semantics, nonmonotonic counterexample, bidirectional edge reconstruction",
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 47,
+        "section": "3. Engineering relay inventory"
+      },
+      "status": "OPEN_PROPOSAL"
+    },
+    {
+      "id": "RR-017",
+      "priority": "P1",
+      "domain_and_anchor": "Strategy; EX-005",
+      "research_question_and_deliverable": "Represent strategy and department adoption as RS/SS; produce a strategy MMA",
+      "minimum_verification": "Equivalent outcome, budget, shared-resource feasibility",
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 55,
+        "section": "4. MBA and management relay inventory"
+      },
+      "status": "OPEN_PROPOSAL"
+    },
+    {
+      "id": "RR-018",
+      "priority": "P1",
+      "domain_and_anchor": "Marketing/product; EX-006",
+      "research_question_and_deliverable": "Learn onboarding and product-market alignment methods from customer constraints",
+      "minimum_verification": "Voluntary participation, held-out customer contexts, no conversion-only causal claim",
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 56,
+        "section": "4. MBA and management relay inventory"
+      },
+      "status": "OPEN_PROPOSAL"
+    },
+    {
+      "id": "RR-019",
+      "priority": "P1",
+      "domain_and_anchor": "Organizational change; EX-007",
+      "research_question_and_deliverable": "Generate reversible pilot-to-expansion methods",
+      "minimum_verification": "Independent outcomes, refusal/exit, failed pilot and transition costs",
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 57,
+        "section": "4. MBA and management relay inventory"
+      },
+      "status": "OPEN_PROPOSAL"
+    },
+    {
+      "id": "RR-020",
+      "priority": "P1",
+      "domain_and_anchor": "Operations/supply chain; EX-008",
+      "research_question_and_deliverable": "Discover reusable partner coordination and inspection methods",
+      "minimum_verification": "Quality, capacity, deadlines, joint reservation and consent",
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 58,
+        "section": "4. MBA and management relay inventory"
+      },
+      "status": "OPEN_PROPOSAL"
+    },
+    {
+      "id": "RR-021",
+      "priority": "P1",
+      "domain_and_anchor": "Finance/capital allocation; EX-009",
+      "research_question_and_deliverable": "Separate investment attractiveness from funding and risk feasibility",
+      "minimum_verification": "Explicit risk model, uncertainty, no automatic spending authority",
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 59,
+        "section": "4. MBA and management relay inventory"
+      },
+      "status": "OPEN_PROPOSAL"
+    },
+    {
+      "id": "RR-022",
+      "priority": "P1",
+      "domain_and_anchor": "Negotiation; EX-010",
+      "research_question_and_deliverable": "Learn mutually acceptable intermediate agreements",
+      "minimum_verification": "Independent party consent, financing, quality and contract boundaries",
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 60,
+        "section": "4. MBA and management relay inventory"
+      },
+      "status": "OPEN_PROPOSAL"
+    },
+    {
+      "id": "RR-023",
+      "priority": "P2",
+      "domain_and_anchor": "Human resources; RIMTE-021",
+      "research_question_and_deliverable": "Model role and capability constraints without ranking human worth",
+      "minimum_verification": "Privacy, fairness, review, contestability and lawful use",
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 61,
+        "section": "4. MBA and management relay inventory"
+      },
+      "status": "OPEN_PROPOSAL"
+    },
+    {
+      "id": "RR-024",
+      "priority": "P2",
+      "domain_and_anchor": "Innovation; RIMTE-021/022",
+      "research_question_and_deliverable": "Learn experiment selection and portfolio transition methods",
+      "minimum_verification": "Predeclared success/failure criteria, opportunity cost and negative evidence",
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 62,
+        "section": "4. MBA and management relay inventory"
+      },
+      "status": "OPEN_PROPOSAL"
+    },
+    {
+      "id": "RR-025",
+      "priority": "P1",
+      "question_and_anchor": "Can MBA cases become reusable AI-native method assets? RIMTE-022; EX-012",
+      "proposed_deliverable": "K0–K5 case-to-method laboratory",
+      "minimum_verification": "Independent qualification, held-out reuse, no authority transfer",
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 68,
+        "section": "5. Joint and society-level research relays"
+      },
+      "status": "OPEN_PROPOSAL"
+    },
+    {
+      "id": "RR-026",
+      "priority": "P1",
+      "question_and_anchor": "Can Brain Units cooperate without losing autonomy? RIMTE-023; EX-011",
+      "proposed_deliverable": "BUSI handshaking and voluntary coalition lab",
+      "minimum_verification": "Separate discovery, method sharing, joint execution and consent",
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 69,
+        "section": "5. Joint and society-level research relays"
+      },
+      "status": "OPEN_PROPOSAL"
+    },
+    {
+      "id": "RR-027",
+      "priority": "P1",
+      "question_and_anchor": "Can threshold debt be made visible across transitions? RIMTE-020",
+      "proposed_deliverable": "Typed debt ledger and repayment audit",
+      "minimum_verification": "Transfer is not repayment; mandatory gates cannot be deferred",
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 70,
+        "section": "5. Joint and society-level research relays"
+      },
+      "status": "OPEN_PROPOSAL"
+    },
+    {
+      "id": "RR-028",
+      "priority": "P2",
+      "question_and_anchor": "Can evolutionary freedom be preserved while commonality grows? RIMTE-010/020; EXT-008",
+      "proposed_deliverable": "Alternative-path and portability evaluation",
+      "minimum_verification": "Exit, reversibility, competing methods and legitimate disagreement",
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 71,
+        "section": "5. Joint and society-level research relays"
+      },
+      "status": "OPEN_PROPOSAL"
+    },
+    {
+      "id": "RR-029",
+      "priority": "P1",
+      "question_and_anchor": "Can SI comparative advantages be measured fairly? RIMTE-024",
+      "proposed_deliverable": "G0–G4 reproducible benchmark harness",
+      "minimum_verification": "Same evidence, constraints, budgets, outcome quality and complete costs",
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 72,
+        "section": "5. Joint and society-level research relays"
+      },
+      "status": "OPEN_PROPOSAL"
+    },
+    {
+      "id": "RR-030",
+      "priority": "P2",
+      "question_and_anchor": "Can research cohorts collectively learn across generations? EX-012; RIMTE-023",
+      "proposed_deliverable": "Versioned multi-cohort method and counterexample exchange",
+      "minimum_verification": "Independent replication, provenance, transfer cost and consent",
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 73,
+        "section": "5. Joint and society-level research relays"
+      },
+      "status": "OPEN_PROPOSAL"
+    }
+  ],
+  "relays_supplementary_rows": [
+    {
+      "columns": [
+        "Track",
+        "Primary contribution",
+        "Typical output",
+        "Independent verification"
+      ],
+      "values": [
+        "M — MBA and Management Research",
+        "Domain knowledge, objectives, adoption conditions, organizational cases and counterexamples",
+        "Structured case, qualified management method asset (MMA), outcome evidence",
+        "Domain experts, affected participants, independent evaluation"
+      ],
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 20,
+        "section": "2. Two complementary research tracks"
+      }
+    },
+    {
+      "columns": [
+        "Track",
+        "Primary contribution",
+        "Typical output",
+        "Independent verification"
+      ],
+      "values": [
+        "E — SI and AI Engineering",
+        "Representations, indexes, algorithms, method interfaces and learning controls",
+        "Executable reference kernel, benchmark, reproducible failure case",
+        "Oracle comparison, held-out tests, independent technical review"
+      ],
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 21,
+        "section": "2. Two complementary research tracks"
+      }
+    },
+    {
+      "columns": [
+        "Track",
+        "Primary contribution",
+        "Typical output",
+        "Independent verification"
+      ],
+      "values": [
+        "J — Joint research interface",
+        "Translate domain cases into computational contracts and return findings to domain practice",
+        "Versioned case-method-evidence package",
+        "Both domain and technical review, with separate authority"
+      ],
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 22,
+        "section": "2. Two complementary research tracks"
+      }
+    },
+    {
+      "columns": [
+        "Open residual",
+        "Candidate relays"
+      ],
+      "values": [
+        "OR-01 Semantic mapping",
+        "RR-001, RR-002, RR-011"
+      ],
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 81,
+        "section": "6. Research residual and dependency crosswalk"
+      }
+    },
+    {
+      "columns": [
+        "Open residual",
+        "Candidate relays"
+      ],
+      "values": [
+        "OR-02 Unknown versus unaligned",
+        "RR-003, RR-006, RR-016"
+      ],
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 82,
+        "section": "6. Research residual and dependency crosswalk"
+      }
+    },
+    {
+      "columns": [
+        "Open residual",
+        "Candidate relays"
+      ],
+      "values": [
+        "OR-03 Residual-to-cause",
+        "RR-004, RR-008"
+      ],
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 83,
+        "section": "6. Research residual and dependency crosswalk"
+      }
+    },
+    {
+      "columns": [
+        "Open residual",
+        "Candidate relays"
+      ],
+      "values": [
+        "OR-04 Intervention effectiveness",
+        "RR-010, RR-017–024"
+      ],
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 84,
+        "section": "6. Research residual and dependency crosswalk"
+      }
+    },
+    {
+      "columns": [
+        "Open residual",
+        "Candidate relays"
+      ],
+      "values": [
+        "OR-05 Group scalability",
+        "RR-005–007, RR-016, RR-029"
+      ],
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 85,
+        "section": "6. Research residual and dependency crosswalk"
+      }
+    },
+    {
+      "columns": [
+        "Open residual",
+        "Candidate relays"
+      ],
+      "values": [
+        "OR-06 Higher-order feasibility",
+        "RR-009, RR-020, RR-026"
+      ],
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 86,
+        "section": "6. Research residual and dependency crosswalk"
+      }
+    },
+    {
+      "columns": [
+        "Open residual",
+        "Candidate relays"
+      ],
+      "values": [
+        "OR-07 Method transfer",
+        "RR-012, RR-013, RR-025"
+      ],
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 87,
+        "section": "6. Research residual and dependency crosswalk"
+      }
+    },
+    {
+      "columns": [
+        "Open residual",
+        "Candidate relays"
+      ],
+      "values": [
+        "OR-08 Threshold debt",
+        "RR-027"
+      ],
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 88,
+        "section": "6. Research residual and dependency crosswalk"
+      }
+    },
+    {
+      "columns": [
+        "Open residual",
+        "Candidate relays"
+      ],
+      "values": [
+        "OR-09 Evolutionary freedom",
+        "RR-019, RR-028"
+      ],
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 89,
+        "section": "6. Research residual and dependency crosswalk"
+      }
+    },
+    {
+      "columns": [
+        "Open residual",
+        "Candidate relays"
+      ],
+      "values": [
+        "OR-10 Strategic behavior",
+        "RR-018, RR-022, RR-026"
+      ],
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 90,
+        "section": "6. Research residual and dependency crosswalk"
+      }
+    },
+    {
+      "columns": [
+        "Open residual",
+        "Candidate relays"
+      ],
+      "values": [
+        "OR-11 Learning control",
+        "RR-014, RR-015"
+      ],
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 91,
+        "section": "6. Research residual and dependency crosswalk"
+      }
+    },
+    {
+      "columns": [
+        "Open residual",
+        "Candidate relays"
+      ],
+      "values": [
+        "OR-12 Educational transfer",
+        "RR-025, RR-030"
+      ],
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 92,
+        "section": "6. Research residual and dependency crosswalk"
+      }
+    },
+    {
+      "columns": [
+        "Baseline",
+        "Architecture"
+      ],
+      "values": [
+        "G0",
+        "Global Re-Optimization"
+      ],
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 160,
+        "section": "9. Common evaluation and evidence contract"
+      }
+    },
+    {
+      "columns": [
+        "Baseline",
+        "Architecture"
+      ],
+      "values": [
+        "G1",
+        "Independent Pairwise Matching"
+      ],
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 161,
+        "section": "9. Common evaluation and evidence contract"
+      }
+    },
+    {
+      "columns": [
+        "Baseline",
+        "Architecture"
+      ],
+      "values": [
+        "G2",
+        "Dual-Residual Driven Alignment"
+      ],
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 162,
+        "section": "9. Common evaluation and evidence contract"
+      }
+    },
+    {
+      "columns": [
+        "Baseline",
+        "Architecture"
+      ],
+      "values": [
+        "G3",
+        "Pairwise Alignment + Unaligned AND"
+      ],
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 163,
+        "section": "9. Common evaluation and evidence contract"
+      }
+    },
+    {
+      "columns": [
+        "Baseline",
+        "Architecture"
+      ],
+      "values": [
+        "G4",
+        "Growing Alignment Method Learning"
+      ],
+      "provenance": {
+        "source": "RESEARCH-RELAY-REGISTRY.md",
+        "line": 164,
+        "section": "9. Common evaluation and evidence contract"
+      }
+    }
+  ],
+  "method_assets": [
+    {
+      "id": "IMA-STAGED-CAPACITY",
+      "template_mapping": "IM-018, IM-019",
+      "template_refs": [
+        "IM-018",
+        "IM-019"
+      ],
+      "algorithm_refs": [],
+      "research_anchor": "EX-002",
+      "status": "PROPOSED",
+      "execution_authorized": false,
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 64,
+        "section": "4. Existing candidate asset index"
+      }
+    },
+    {
+      "id": "IMA-NONOVERLAP-RESERVATION",
+      "template_mapping": "IM-020",
+      "template_refs": [
+        "IM-020"
+      ],
+      "algorithm_refs": [],
+      "research_anchor": "EX-011",
+      "status": "PROPOSED",
+      "execution_authorized": false,
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 65,
+        "section": "4. Existing candidate asset index"
+      }
+    },
+    {
+      "id": "IMA-QUALIFIED-NONOVERLAPPING-RESERVATION-001",
+      "template_mapping": "IM-020",
+      "template_refs": [
+        "IM-020"
+      ],
+      "algorithm_refs": [],
+      "research_anchor": "EXT-002, EXT-005",
+      "status": "PROPOSED",
+      "execution_authorized": false,
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 66,
+        "section": "4. Existing candidate asset index"
+      }
+    },
+    {
+      "id": "IMA-CERTIFIED-COMPUTE-RESERVATION-AC",
+      "template_mapping": "IM-020",
+      "template_refs": [
+        "IM-020"
+      ],
+      "algorithm_refs": [],
+      "research_anchor": "EXT-005",
+      "status": "PROPOSED",
+      "execution_authorized": false,
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 67,
+        "section": "4. Existing candidate asset index"
+      }
+    },
+    {
+      "id": "IMA-ISG-QUALIFIED-STAGED-TRANSITION-001",
+      "template_mapping": "IM-018, IM-019",
+      "template_refs": [
+        "IM-018",
+        "IM-019"
+      ],
+      "algorithm_refs": [],
+      "research_anchor": "EXT-003",
+      "status": "PROPOSED",
+      "execution_authorized": false,
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 68,
+        "section": "4. Existing candidate asset index"
+      }
+    },
+    {
+      "id": "IMA-ME-QUALIFIED-RESIDUAL-DISCOVERY-001",
+      "template_mapping": "IM-017",
+      "template_refs": [
+        "IM-017"
+      ],
+      "algorithm_refs": [],
+      "research_anchor": "EXT-004",
+      "status": "PROPOSED",
+      "execution_authorized": false,
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 69,
+        "section": "4. Existing candidate asset index"
+      }
+    },
+    {
+      "id": "IMA-OFFLINE-RESERVATION-001",
+      "template_mapping": "IM-020",
+      "template_refs": [
+        "IM-020"
+      ],
+      "algorithm_refs": [],
+      "research_anchor": "EXT-006",
+      "status": "PROPOSED",
+      "execution_authorized": false,
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 70,
+        "section": "4. Existing candidate asset index"
+      }
+    },
+    {
+      "id": "IMA-STU-QUALIFIED-INTERVAL-COMPARISON-001",
+      "template_mapping": "Evaluation support; ALG-011",
+      "template_refs": [],
+      "algorithm_refs": [
+        "ALG-011"
+      ],
+      "research_anchor": "EXT-007",
+      "status": "PROPOSED",
+      "execution_authorized": false,
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 71,
+        "section": "4. Existing candidate asset index"
+      }
+    },
+    {
+      "id": "MMA-STRATEGY-CAPACITY-001",
+      "template_mapping": "IM-020, IM-022",
+      "template_refs": [
+        "IM-020",
+        "IM-022"
+      ],
+      "algorithm_refs": [],
+      "research_anchor": "EX-005",
+      "status": "PROPOSED",
+      "execution_authorized": false,
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 72,
+        "section": "4. Existing candidate asset index"
+      }
+    },
+    {
+      "id": "MMA-PMF-GUIDED-PILOT-001",
+      "template_mapping": "IM-018, IM-009",
+      "template_refs": [
+        "IM-018",
+        "IM-009"
+      ],
+      "algorithm_refs": [],
+      "research_anchor": "EX-006",
+      "status": "PROPOSED",
+      "execution_authorized": false,
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 73,
+        "section": "4. Existing candidate asset index"
+      }
+    },
+    {
+      "id": "MMA-CHANGE-REVERSIBLE-PILOT-001",
+      "template_mapping": "IM-018, IM-024",
+      "template_refs": [
+        "IM-018",
+        "IM-024"
+      ],
+      "algorithm_refs": [],
+      "research_anchor": "EX-007",
+      "status": "PROPOSED",
+      "execution_authorized": false,
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 74,
+        "section": "4. Existing candidate asset index"
+      }
+    },
+    {
+      "id": "MMA-SC-STAGGERED-001",
+      "template_mapping": "IM-020",
+      "template_refs": [
+        "IM-020"
+      ],
+      "algorithm_refs": [],
+      "research_anchor": "EX-008",
+      "status": "PROPOSED",
+      "execution_authorized": false,
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 75,
+        "section": "4. Existing candidate asset index"
+      }
+    },
+    {
+      "id": "MMA-CAPITAL-STAGED-001",
+      "template_mapping": "IM-019",
+      "template_refs": [
+        "IM-019"
+      ],
+      "algorithm_refs": [],
+      "research_anchor": "EX-009",
+      "status": "PROPOSED",
+      "execution_authorized": false,
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 76,
+        "section": "4. Existing candidate asset index"
+      }
+    },
+    {
+      "id": "MMA-NEGOTIATION-BOUNDED-PILOT-001",
+      "template_mapping": "IM-018, IM-023",
+      "template_refs": [
+        "IM-018",
+        "IM-023"
+      ],
+      "algorithm_refs": [],
+      "research_anchor": "EX-010",
+      "status": "PROPOSED",
+      "execution_authorized": false,
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 77,
+        "section": "4. Existing candidate asset index"
+      }
+    },
+    {
+      "id": "MMA-CAPSTONE-RESERVATION-001",
+      "template_mapping": "IM-020",
+      "template_refs": [
+        "IM-020"
+      ],
+      "algorithm_refs": [],
+      "research_anchor": "EX-012",
+      "status": "PROPOSED",
+      "execution_authorized": false,
+      "provenance": {
+        "source": "INTERVENTION-METHOD-REGISTRY.md",
+        "line": 78,
+        "section": "4. Existing candidate asset index"
+      }
+    }
+  ],
+  "semantic_relationships": [
+    {
+      "subject": "CC-003",
+      "relation": "distinct_from",
+      "target_expression": "CC-004",
+      "boundary": "Same candidate and declared context",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 196,
+        "section": "11. Semantic relationship registry"
+      }
+    },
+    {
+      "subject": "CC-005",
+      "relation": "distinct_from",
+      "target_expression": "CC-076",
+      "boundary": "Never use MTE and MET interchangeably",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 197,
+        "section": "11. Semantic relationship registry"
+      }
+    },
+    {
+      "subject": "CC-010",
+      "relation": "independently_evolves_with",
+      "target_expression": "CC-011",
+      "boundary": "Versioned space identities",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 198,
+        "section": "11. Semantic relationship registry"
+      }
+    },
+    {
+      "subject": "CC-014",
+      "relation": "requires",
+      "target_expression": "CC-015",
+      "boundary": "Before substantive comparison",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 199,
+        "section": "11. Semantic relationship registry"
+      }
+    },
+    {
+      "subject": "CC-023",
+      "relation": "decomposes_into",
+      "target_expression": "CC-022, CC-024, CC-025",
+      "boundary": "Qualified finite-set projection",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 200,
+        "section": "11. Semantic relationship registry"
+      }
+    },
+    {
+      "subject": "CC-049",
+      "relation": "uses",
+      "target_expression": "CC-036–CC-046",
+      "boundary": "Composable responsibilities",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 201,
+        "section": "11. Semantic relationship registry"
+      }
+    },
+    {
+      "subject": "CC-050",
+      "relation": "persists",
+      "target_expression": "CC-051",
+      "boundary": "Versioned pairwise relationships",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 202,
+        "section": "11. Semantic relationship registry"
+      }
+    },
+    {
+      "subject": "CC-053",
+      "relation": "operates_on",
+      "target_expression": "CC-052",
+      "boundary": "Qualified nonempty group",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 203,
+        "section": "11. Semantic relationship registry"
+      }
+    },
+    {
+      "subject": "CC-056",
+      "relation": "organizes",
+      "target_expression": "CC-054",
+      "boundary": "Fixed strict group contract",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 204,
+        "section": "11. Semantic relationship registry"
+      }
+    },
+    {
+      "subject": "CC-055",
+      "relation": "requires",
+      "target_expression": "CC-039",
+      "boundary": "Local and joint qualification separately",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 205,
+        "section": "11. Semantic relationship registry"
+      }
+    },
+    {
+      "subject": "CC-058",
+      "relation": "may_trigger",
+      "target_expression": "CC-035, CC-049",
+      "boundary": "Diagnosed collective discrepancy",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 206,
+        "section": "11. Semantic relationship registry"
+      }
+    },
+    {
+      "subject": "CC-064",
+      "relation": "learns",
+      "target_expression": "CC-049, CC-050, CC-053",
+      "boundary": "Evidence and cost tracked",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 207,
+        "section": "11. Semantic relationship registry"
+      }
+    },
+    {
+      "subject": "CC-065",
+      "relation": "does_not_confer",
+      "target_expression": "CC-043 authorization",
+      "boundary": "Independent local authorization",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 208,
+        "section": "11. Semantic relationship registry"
+      }
+    },
+    {
+      "subject": "CC-072",
+      "relation": "supplies_candidates_to",
+      "target_expression": "CC-073",
+      "boundary": "Versioned dispatch and requalification",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 209,
+        "section": "11. Semantic relationship registry"
+      }
+    },
+    {
+      "subject": "CC-073",
+      "relation": "supplies_evidence_to",
+      "target_expression": "CC-072",
+      "boundary": "Permitted, contextual feedback",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 210,
+        "section": "11. Semantic relationship registry"
+      }
+    },
+    {
+      "subject": "CC-087",
+      "relation": "supports",
+      "target_expression": "CC-086",
+      "boundary": "Qualified interaction interfaces",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 211,
+        "section": "11. Semantic relationship registry"
+      }
+    },
+    {
+      "subject": "CC-098",
+      "relation": "specializes",
+      "target_expression": "CC-042",
+      "boundary": "Compatible method contract",
+      "provenance": {
+        "source": "CORE-CONCEPT-REGISTRY.md",
+        "line": 212,
+        "section": "11. Semantic relationship registry"
+      }
+    }
+  ],
+  "validation": {
+    "counts": {
+      "concepts": 101,
+      "objects": 41,
+      "algorithms": 31,
+      "methods": 24,
+      "relays": 30,
+      "method_assets": 15
+    },
+    "total_primary_records": 242,
+    "checks_passed": [
+      "contiguous primary identifiers",
+      "unique primary identifiers",
+      "expected source inventory counts",
+      "method template and algorithm references",
+      "semantic relationship explicit endpoint references"
+    ],
+    "limitations": [
+      "No full repository anchor resolution",
+      "No external UTN qualification",
+      "No empirical or execution qualification",
+      "Supplementary rows preserve source text; range expressions are not fully normalized."
+    ]
+  }
+}
