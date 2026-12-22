@@ -1,0 +1,41 @@
+{
+  "title": "Rational Irrationality and MTE Selection in Intelligent Societies (RIMTE-SI): From Heterogeneous Rationality and Collective Acceptance Thresholds to Dual-Space Alignment, Active Intervention, and Growing Society Intelligence",
+  "creators": [
+    {
+      "name": "Tan, Sizhe"
+    }
+  ],
+  "version": "0.1.0",
+  "upload_type": "software",
+  "description": "<p>RIMTE-SI proposes a Structural Intelligence (SI) research framework for separating rational optimality from practical adoptability under heterogeneous knowledge, capabilities, resources, acceptance thresholds, and governance constraints. MTE denotes Minimal Threshold Evolution. The central hypothesis is that viable evolutionary entry may precede optimal selection.</p><p>The framework represents Rational Space and Selection Space as independently evolving structures. Qualified perspective mapping and Two-Ways CCC expose directional residuals that guide four families of active intervention: Rational Space Intervention, Selection Space Intervention, Cross-Space Translation, and Intermediate Structure Generation.</p><p>Three composable core algorithms are proposed: Dual-Residual Driven Space Alignment (DRDSA), Pairwise Space Alignment (PSA), and Unaligned AND (UA-AND). Persistent pairwise alignment records and groups support shared residual discovery, Unaligned Group Differential Trees (UGDT), and per-node intervention intelligence. Shared residuals, shared causes, shared methods, and collective execution feasibility require distinct qualification.</p><p>Growing Alignment Method Learning (GAML) extends the framework from alignment and intervention to method discovery, adaptation, weak inheritance, independent verification, and controlled proliferation. Temporal research addresses threshold debt, lock-in, and evolutionary freedom. The framework complements Dual-System Mountain-Echo Intelligence (DSMEI) and Brain Unit Society Intelligence (BUSI), with open research relays for management education and AI engineering.</p><p>Version 0.1.0 is an initial research and engineering framework, including proposed specifications, synthetic examples, comparative baselines, testable hypotheses, and an MVP roadmap. Synthetic demonstrations and conditional mathematical properties do not establish empirical superiority or autonomous society-scale learning. The proposed research advantages remain subject to independent validation.</p>",
+  "keywords": [
+    "Structural Intelligence",
+    "Rational Irrationality",
+    "Minimal Threshold Evolution",
+    "Heterogeneous Rationality",
+    "Rational Space",
+    "Selection Space",
+    "Two-Ways CCC",
+    "Dual Residuals",
+    "Active Intervention",
+    "Dual-Residual Driven Space Alignment",
+    "Pairwise Space Alignment",
+    "Unaligned AND",
+    "Unaligned Group Differential Tree",
+    "Growing Alignment Method Learning",
+    "Weak Inheritance",
+    "Threshold Debt",
+    "Evolutionary Freedom",
+    "Brain Unit Society Intelligence",
+    "Management Intelligence",
+    "Collective Learning"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/sizhet/Rational-Irrationality-and-MTE-Selection-in-Intelligent-Societies",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

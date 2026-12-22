@@ -1,0 +1,52 @@
+cff-version: 1.2.0
+message: "If you use this research framework, its algorithms, specifications, or examples, please cite this work."
+type: software
+title: "Rational Irrationality and MTE Selection in Intelligent Societies: From Heterogeneous Rationality and Collective Acceptance Thresholds to Dual-Space Alignment, Active Intervention, and Growing Society Intelligence"
+authors:
+  - family-names: Tan
+    given-names: Sizhe
+version: "0.1.0"
+repository-code: "https://github.com/sizhet/Rational-Irrationality-and-MTE-Selection-in-Intelligent-Societies"
+abstract: >-
+  Rational Irrationality and MTE Selection in Intelligent Societies (RIMTE-SI)
+  proposes a Structural Intelligence (SI) research framework for separating
+  rational optimality from practical adoptability under heterogeneous
+  capabilities, resources, acceptance thresholds, and governance constraints.
+  MTE denotes Minimal Threshold Evolution. The framework represents Rational
+  Space and Selection Space as independently evolving structures and uses
+  qualified cross-space perspective mapping, Two-Ways CCC, and directional
+  residuals to localize opportunities for active intervention. Three composable
+  core algorithms are proposed: Dual-Residual Driven Space Alignment (DRDSA),
+  Pairwise Space Alignment (PSA), and Unaligned AND (UA-AND). Unaligned Group
+  Differential Trees (UGDT), per-node intervention intelligence, and Growing
+  Alignment Method Learning (GAML) organize reusable and independently qualified
+  methods across individual and collective contexts. The framework distinguishes
+  shared residuals, shared causes, shared methods, and collective execution
+  feasibility. It also investigates viable transition paths, threshold debt,
+  lock-in, evolutionary freedom, and autonomous cooperation among Brain Units.
+  The initial research release presents conceptual models, algorithmic
+  specifications, synthetic examples, and proposed comparative validation
+  protocols, with open research relays for management education and AI
+  engineering. Comparative advantages and real-world effectiveness remain
+  research hypotheses requiring independent empirical validation.
+keywords:
+  - Structural Intelligence
+  - Rational Irrationality
+  - Minimal Threshold Evolution
+  - Heterogeneous Rationality
+  - Dual-Space Alignment
+  - Rational Space
+  - Selection Space
+  - Two-Ways CCC
+  - Active Intervention
+  - Dual-Residual Driven Space Alignment
+  - Pairwise Space Alignment
+  - Unaligned AND
+  - Unaligned Group Differential Tree
+  - Growing Alignment Method Learning
+  - Threshold Debt
+  - Evolutionary Freedom
+  - Brain Unit Society Intelligence
+  - Collective Learning
+  - Management Intelligence
+  - Method Learning
