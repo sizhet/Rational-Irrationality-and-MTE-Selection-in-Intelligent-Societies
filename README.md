@@ -219,4 +219,11 @@ Use the final `CITATION.cff` and archived release metadata when available. No DO
 
 ---
 
+## DBM-SI Series Navigation
+
+See:\
+[./research/DBM-SI-Series-of-gitHub-Repositories/DBM-SI-Series-of-gitHub-Repositories.md](./research/DBM-SI-Series-of-gitHub-Repositories/DBM-SI-Series-of-gitHub-Repositories.md)
+
+---
+
 **Research high-water marks are starting platforms, not finish lines.** Preserve verified intelligence, expose unresolved residuals, and enable the next generation of independent research.
