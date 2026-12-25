@@ -217,6 +217,14 @@ Repository: `Rational-Irrationality-and-MTE-Selection-in-Intelligent-Societies`.
 
 Use the final `CITATION.cff` and archived release metadata when available. No DOI is asserted before registration. The repository's final LICENSE governs reuse; this README does not independently grant or restrict rights. Verify release links, figure availability, metadata and license before publication.
 
+**Human Author and Research Lead:** Sizhe Tan  
+**AI Research Collaborator (acknowledged):** GPT-Obot (ChatGPT, OpenAI)
+
+**Version:** v0.1.0 (conceptual research collection)  
+**License:** Apache-2.0
+
+**DOI:** TBD
+
 ---
 
 ## DBM-SI Series Navigation
