@@ -13,7 +13,7 @@ MUST denotes a mandatory conformance requirement; SHOULD denotes a recommended d
 
 The specification builds on SPEC-003 through SPEC-009, particularly the IMA, Execution Contract (EC), Verification Contract (VC), PAR, PAG and strict UA-AND interfaces. It supplies the method qualification layer used by the Unaligned Group Differential Tree (UGDT) and the Growing Alignment Method Learning (GAML) loop.
 
-Planned illustration: [Fig-010 — Shared Residuals and Shared Intervention Methods](../figures/Fig-010-Shared-Residuals-and-Shared-Intervention-Methods.png). The illustration is a planned repository asset, not a prerequisite for implementing this specification.
+Illustration: [Fig-010 — Shared Residuals and Shared Intervention Methods](../figures/Fig-010-Shared-Residuals-and-Shared-Intervention-Methods.png). 
 
 ## 2. Four independent intelligence responsibilities
 

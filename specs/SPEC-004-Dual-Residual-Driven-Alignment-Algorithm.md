@@ -19,7 +19,7 @@ The initial MVP MUST support finite typed objects, qualified exact-set compariso
 
 **Research basis:** [RIMTE-011](../papers/RIMTE-011-Dual-Residual-Driven-Space-Alignment.md), [RIMTE-012](../papers/RIMTE-012-Intervention-Localization-and-MTE-Qualification.md).
 
-Planned architecture figure: [Fig-006](../figures/Fig-006-Dual-Residual-Driven-Space-Alignment.png). The figure is a repository reference, not an assertion of completed implementation.
+Architecture figure: [Fig-006](../figures/Fig-006-Dual-Residual-Driven-Space-Alignment.png). The figure is a repository reference, not an assertion of completed implementation.
 
 ## 2. Algorithm boundary and responsibilities
 
@@ -315,7 +315,7 @@ Candidate hypotheses: localized updates reduce total cost under sparse change; b
 
 SPEC-005 will define intervention method assets and execution contracts. SPEC-006 will specify MTE qualification and scoring. SPEC-007 and SPEC-008 will organize persistent pairwise records and groups. SPEC-009 and SPEC-010 will govern strict Unaligned AND and shared-method qualification. SPEC-011 will organize UGDT; SPEC-012 will close the growing learning loop.
 
-The initial implementation SHOULD start with [EX-001](../examples/EX-001-Minimal-Dual-Space-Alignment-Lab.md) and [EX-002](../examples/EX-002-Active-Intervention-and-MTE-Path-Lab.md), using deterministic comparison, explicit evidence, and simulated execution before introducing learned mapping or autonomous external actions. These are planned repository references.
+The initial implementation SHOULD start with [EX-001](../examples/EX-001-Minimal-Dual-Space-Alignment-Lab.md) and [EX-002](../examples/EX-002-Active-Intervention-and-MTE-Path-Lab.md), using deterministic comparison, explicit evidence, and simulated execution before introducing learned mapping or autonomous external actions. 
 
 > Localize the difference, investigate its cause, qualify the intervention, verify the transition, and learn the method without sacrificing the independence of either space.
 

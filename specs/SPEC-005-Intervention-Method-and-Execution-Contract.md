@@ -325,6 +325,6 @@ This specification intentionally does not prescribe a universal workflow engine,
 - Next: [SPEC-006 — MTE Qualification and Intervention Scoring](SPEC-006-MTE-Qualification-and-Intervention-Scoring.md)
 - Related: [RIMTE-018 — Per-Node Intervention Intelligence](../papers/RIMTE-018-Per-Node-Intervention-Intelligence.md)
 - Related: [RIMTE-022 — From Management Knowledge to AI-Native Intelligence](../papers/RIMTE-022-From-Management-Knowledge-to-AI-Native-Intelligence.md)
-- Planned figure: [Fig-007 — MTE Qualification and Growing Intervention Paths](../figures/Fig-007-MTE-Qualification-and-Growing-Intervention-Paths.png)
+- Figure: [Fig-007 — MTE Qualification and Growing Intervention Paths](../figures/Fig-007-MTE-Qualification-and-Growing-Intervention-Paths.png)
 
 > Let methods grow through inheritance and verified experience, but bind every execution to its own qualified reality, explicit authority, and independently verifiable consequences.

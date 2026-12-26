@@ -15,9 +15,7 @@ The MVP supports finite typed records, explicit directional mappings, versioned 
 
 ## 2. Architectural position
 
-![Planned Figure 003: Rational Space and Selection Space](../figures/Fig-003-Rational-Space-and-Selection-Space.png)
-
-The figure reference is reserved for the planned release asset.
+![Figure 003: Rational Space and Selection Space](../figures/Fig-003-Rational-Space-and-Selection-Space.png)
 
 A Rational Space RS contains objectives, knowledge, methods, perspectives, evidence, constraints, and evaluation records. A Selection Space SS contains acceptance conditions, capabilities, resources, thresholds, dependencies, governance, and history. Either may expose multiple perspectives. A perspective is a qualified view of a space for a particular computational purpose, not the space itself.
 
@@ -247,6 +245,6 @@ The test suite SHOULD also measure false alignment, false unalignment, unresolve
 
 The six qualification dimensions are a proposed engineering decomposition, not a proof of semantic equivalence in arbitrary domains. Human interpretation, causal knowledge, privacy-preserving evidence, and strategic behavior remain open research problems. Mapping costs may outweigh reuse benefits for small or rapidly changing tasks. Comparative evaluation SHOULD include manual adapters, direct matching, and learned translation with and without qualification gates.
 
-The next specification, [SPEC-003 — CCC and Dual Residual Representation](SPEC-003-CCC-and-Dual-Residual-Representation.md), defines the downstream residual objects and comparison outputs. SPEC-004 uses these outputs for DRDSA; SPEC-007 and SPEC-008 organize pairwise and group records; SPEC-009 defines strict UA-AND; SPEC-012 closes the growing alignment learning loop. These are planned repository interfaces, not claims of completed implementations.
+The next specification, [SPEC-003 — CCC and Dual Residual Representation](SPEC-003-CCC-and-Dual-Residual-Representation.md), defines the downstream residual objects and comparison outputs. SPEC-004 uses these outputs for DRDSA; SPEC-007 and SPEC-008 organize pairwise and group records; SPEC-009 defines strict UA-AND; SPEC-012 closes the growing alignment learning loop. 
 
 > Qualify the language of comparison before computing the difference, and learn the mapping without erasing the independence of the spaces being mapped.

@@ -14,9 +14,7 @@ MUST denotes a requirement for conformance to this proposed specification; SHOUL
 
 Related specifications: [SPEC-004](SPEC-004-Dual-Residual-Driven-Alignment-Algorithm.md), [SPEC-005](SPEC-005-Intervention-Method-and-Execution-Contract.md), and [SPEC-012](SPEC-012-Growing-Alignment-Learning-Loop.md).
 
-![Planned Figure 007 — MTE qualification and growing intervention paths](../figures/Fig-007-MTE-Qualification-and-Growing-Intervention-Paths.png)
-
-*Figure reference reserved for the planned repository illustration.*
+![Figure 007 — MTE qualification and growing intervention paths](../figures/Fig-007-MTE-Qualification-and-Growing-Intervention-Paths.png)
 
 ## 2. Intelligence responsibility separation
 

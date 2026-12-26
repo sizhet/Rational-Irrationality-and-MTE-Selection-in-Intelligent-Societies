@@ -13,9 +13,7 @@ MUST, SHOULD, and MAY denote requirements, recommendations, and optional extensi
 
 The central design principle is to standardize the interfaces through which intelligence can cooperate without standardizing away the differences through which intelligence can grow.
 
-![Planned dual-space architecture](../figures/Fig-003-Rational-Space-and-Selection-Space.png)
-
-*Figure 003 is a planned repository asset.*
+![Dual-space architecture](../figures/Fig-003-Rational-Space-and-Selection-Space.png)
 
 ## 2. Scope and non-goals
 

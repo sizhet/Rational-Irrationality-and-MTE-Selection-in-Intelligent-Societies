@@ -17,7 +17,7 @@ This specification defines a logical contract, not a physical database schema. M
 
 ![Pairwise Space Alignment architecture](../figures/Fig-008-Pairwise-Space-Alignment-Architecture.png)
 
-*Planned figure reference; the illustration is a proposed architecture, not evidence of implementation.*
+*Figure reference; the illustration is a proposed architecture, not evidence of implementation.*
 
 A PAR MUST distinguish the following responsibilities:
 
@@ -274,8 +274,8 @@ Compare global recomputation, independent pairwise matching and persistent index
 - [SPEC-005 — Intervention Method and Execution Contract](SPEC-005-Intervention-Method-and-Execution-Contract.md)
 - [SPEC-006 — MTE Qualification and Intervention Scoring](SPEC-006-MTE-Qualification-and-Intervention-Scoring.md)
 - [RIMTE-013 — Pairwise Space Alignment](../papers/RIMTE-013-Pairwise-Space-Alignment.md)
-- [SPEC-008 — Pairwise Alignment Group](SPEC-008-Pairwise-Alignment-Group.md) (planned)
-- [SPEC-009 — Unaligned AND Operator](SPEC-009-Unaligned-AND-Operator.md) (planned)
+- [SPEC-008 — Pairwise Alignment Group](SPEC-008-Pairwise-Alignment-Group.md) 
+- [SPEC-009 — Unaligned AND Operator](SPEC-009-Unaligned-AND-Operator.md) 
 
 Open research includes automatic dependency discovery, learned pair selection, privacy-preserving group projections, cross-pair method transfer and the economics of persistent relationship intelligence. These are candidate research directions, not validated capabilities.
 

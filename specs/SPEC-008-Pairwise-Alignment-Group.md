@@ -315,7 +315,7 @@ The initial implementation SHOULD use finite typed keys, deterministic group con
 
 Compare independent pairwise matching, PSA with persistent PAGs, and PSA plus strict UA-AND under the same evidence, budgets and contracts. Measure end-to-end computation, maintenance cost, discovery coverage, false commonality, verified method reuse and collective feasibility. Include negative cases, changing membership, mapping errors and resource conflicts.
 
-Planned figure: [Fig-008 — Pairwise Space Alignment Architecture](../figures/Fig-008-Pairwise-Space-Alignment-Architecture.png). The figure is a planned repository asset, not required to execute this specification.
+Figure: [Fig-008 — Pairwise Space Alignment Architecture](../figures/Fig-008-Pairwise-Space-Alignment-Architecture.png). 
 
 Next specifications: [SPEC-009 — Unaligned AND Operator](SPEC-009-Unaligned-AND-Operator.md), [SPEC-010 — Shared Residual and Method Qualification](SPEC-010-Shared-Residual-and-Method-Qualification.md), and [SPEC-011 — Unaligned Group Differential Tree](SPEC-011-Unaligned-Group-Differential-Tree.md).
 

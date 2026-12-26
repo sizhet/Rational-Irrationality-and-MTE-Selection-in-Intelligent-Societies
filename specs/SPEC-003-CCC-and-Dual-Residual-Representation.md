@@ -7,8 +7,6 @@
 
 ![Two-Ways CCC and Dual Residuals](../figures/Fig-004-Two-Ways-CCC-and-Dual-Residuals.png)
 
-*Figure reference reserved for the planned repository illustration.*
-
 ## 1. Purpose and normative language
 
 This specification defines the comparison products consumed by Dual-Residual Driven Space Alignment (DRDSA), Pairwise Space Alignment (PSA), and Unaligned AND (UA-AND). It separates qualified commonality, directional substantive residuals, mapping defects, and evidence gaps. It also defines how these products can become independently addressable objects of further comparison, intervention, and method learning.

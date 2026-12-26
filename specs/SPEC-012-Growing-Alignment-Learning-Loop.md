@@ -14,7 +14,7 @@ MUST denotes a conformance requirement, SHOULD a recommended default, and MAY an
 
 ![Growing Alignment Method Learning](../figures/Fig-012-Growing-Alignment-Method-Learning.png)
 
-*Planned Figure 012: three learning levels, online application, offline abstraction and independent verification.*
+*Figure 012: three learning levels, online application, offline abstraction and independent verification.*
 
 ## 2. Three levels of learning
 

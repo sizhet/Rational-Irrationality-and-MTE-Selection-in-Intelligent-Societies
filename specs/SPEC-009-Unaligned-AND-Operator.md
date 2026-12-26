@@ -15,7 +15,7 @@ The three algorithms are composable rather than a mandatory linear pipeline: ALG
 
 MTE means **Minimal Threshold Evolution**; MET means **Method Evolution and Transfer**. They are distinct concepts.
 
-Planned illustration: [Fig-009 — Unaligned AND of Pairwise Alignment Groups](../figures/Fig-009-Unaligned-AND-of-Pairwise-Alignment-Groups.png).
+Illustration: [Fig-009 — Unaligned AND of Pairwise Alignment Groups](../figures/Fig-009-Unaligned-AND-of-Pairwise-Alignment-Groups.png).
 
 ## 2. Normative language and dependencies
 
@@ -297,6 +297,6 @@ Extensions include multi-granularity CCC, threshold and weighted commonality, co
 
 Related papers: [RIMTE-015](../papers/RIMTE-015-Unaligned-AND-of-Pairwise-Alignment-Groups.md), [RIMTE-016](../papers/RIMTE-016-Shared-Residuals-and-Shared-Intervention-Intelligence.md), and [RIMTE-017](../papers/RIMTE-017-Unaligned-Group-Differential-Trees.md).
 
-Next specifications: [SPEC-010 — Shared Residual and Method Qualification](SPEC-010-Shared-Residual-and-Method-Qualification.md), [SPEC-011 — Unaligned Group Differential Tree](SPEC-011-Unaligned-Group-Differential-Tree.md), and [SPEC-012 — Growing Alignment Learning Loop](SPEC-012-Growing-Alignment-Learning-Loop.md). Links are repository-relative planned integration points, not assertions that all target files are already published.
+Next specifications: [SPEC-010 — Shared Residual and Method Qualification](SPEC-010-Shared-Residual-and-Method-Qualification.md), [SPEC-011 — Unaligned Group Differential Tree](SPEC-011-Unaligned-Group-Differential-Tree.md), and [SPEC-012 — Growing Alignment Learning Loop](SPEC-012-Growing-Alignment-Learning-Loop.md). 
 
 > Discover the commonality of qualified differences, preserve the intelligence of local differences, and turn shared problems into opportunities for collective learning without converting them into obligations to act.

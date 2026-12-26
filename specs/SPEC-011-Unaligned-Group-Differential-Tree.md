@@ -12,9 +12,7 @@ The Unaligned Group Differential Tree (UGDT) organizes the commonality of qualif
 
 MUST denotes a conformance requirement, SHOULD a recommended engineering practice, and MAY an optional extension. These requirements describe a proposed MVP, not a claim of implemented capability. MTE means Minimal Threshold Evolution; MET means Method Evolution and Transfer.
 
-![Planned UGDT architecture](../figures/Fig-011-Unaligned-Group-Differential-Tree.png)
-
-The figure reference is reserved for the planned repository illustration.
+![UGDT architecture](../figures/Fig-011-Unaligned-Group-Differential-Tree.png)
 
 ## 2. Responsibility and scope
 
