@@ -4,7 +4,7 @@
 
 **Research series:** Rational Irrationality and MTE Selection in Intelligent Societies (RIMTE-SI)  
 **Version:** v0.1.0  
-**Date:** 2026-12-21  
+**Date:** 2026-12-26  
 **Part B:** Dual-Space Structural Representation  
 **Evidence status:** Conceptual framework and proposed engineering model; not empirically validated.
 

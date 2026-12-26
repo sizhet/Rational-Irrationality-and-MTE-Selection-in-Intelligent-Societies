@@ -1,7 +1,7 @@
 # Baselines and Related Work
 
 **Rational Irrationality and MTE Selection in Intelligent Societies (RIMTE-SI)**  
-Research document · v0.1.0 · 2026-12-21  
+Research document · v0.1.0 · 2026-12-26  
 Status: proposed comparative research framework; not a systematic literature review or a completed benchmark.
 
 ## 1. Purpose and research position

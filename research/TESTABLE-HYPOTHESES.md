@@ -1,7 +1,7 @@
 # Testable Hypotheses
 
 **Rational Irrationality and MTE Selection in Intelligent Societies (RIMTE-SI)**  
-Version: v0.1.0 | Research protocol proposal | 2026-12-21
+Version: v0.1.0 | Research protocol proposal | 2026-12-26
 
 ## 1. Purpose and evidence boundary
 

@@ -1,7 +1,7 @@
 # DISC-004 — From MBA Education to AI-Native Intelligence
 
 **Rational Irrationality and MTE Selection in Intelligent Societies (RIMTE-SI)**  
-Version: v0.1.0 | Research discussion | 2026-12-21
+Version: v0.1.0 | Research discussion | 2026-12-26
 
 > From AI for Management to Management Intelligence as AI: learn to produce, verify, inherit and evolve the methods of management itself.
 
