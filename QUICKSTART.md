@@ -232,6 +232,6 @@ For MBA readers, use Story + Rules + Algorithm + Verification + Relay Questions 
 
 ## 11. Evidence boundary
 
-The reference laboratory checks finite-set decomposition, strict intersection, subgroup monotonicity, edge-relative reconstruction, explicit unknown handling, and arithmetic counterexamples. It assumes qualified mappings and does not implement real-world intervention, persistent records, autonomous learning, or a full G0–G4 benchmark. The illustrative cost and capacity figures are stipulated. No empirical superiority or educational benefit is established. Relative links target the planned repository layout and require release-time verification.
+The reference laboratory checks finite-set decomposition, strict intersection, subgroup monotonicity, edge-relative reconstruction, explicit unknown handling, and arithmetic counterexamples. It assumes qualified mappings and does not implement real-world intervention, persistent records, autonomous learning, or a full G0–G4 benchmark. The illustrative cost and capacity figures are stipulated. No empirical superiority or educational benefit is established. 
 
 > Build the smallest independently verifiable alignment loop, then learn how to grow its methods without sacrificing the freedom of its participants.

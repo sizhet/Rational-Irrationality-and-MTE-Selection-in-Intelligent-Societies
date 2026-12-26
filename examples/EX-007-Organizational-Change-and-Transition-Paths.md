@@ -52,7 +52,7 @@ Use a canonical comparison contract for the same pilot scope and time window. U 
 
 Create PAR-A through PAR-D, each with pinned space, mapping, evidence and comparison versions. Under strict UA-AND the root group ABCD shares training readiness; AC additionally shares interface; BD additionally shares evidence controls. AD cannot confirm interface commonality until D supplies qualified evidence.
 
-For a group G let C(G) be the intersection of its confirmed unaligned keys. For H contained in G, the edge differential is C(H) minus C(G). Under a fixed contract, the parent commonality plus this differential reconstructs the child. See the planned [Fig-011](../figures/Fig-011-Unaligned-Group-Differential-Tree.png).
+For a group G let C(G) be the intersection of its confirmed unaligned keys. For H contained in G, the edge differential is C(H) minus C(G). Under a fixed contract, the parent commonality plus this differential reconstructs the child. See [Fig-011](../figures/Fig-011-Unaligned-Group-Differential-Tree.png).
 
 A and C have a supported hypothesis of insufficient practice time. B has a certification dependency; D's cause is unknown. A common training residual therefore does not establish that one training method fits everyone. A generic diagnostic method may still be shared.
 
@@ -89,7 +89,7 @@ The direct edge fails the budget gate by 3. The staged path has planned cost 11 
 
 After pilot execution, a measured readiness of 58 blocks expansion. A pilot cost of 7 leaves 5, insufficient for expansion costing 6. An authorization withdrawal or UNKNOWN audit gate also blocks expansion. Costs already incurred remain in the ledger. An observed state that fails verification is not a qualified operational state.
 
-See [Fig-007](../figures/Fig-007-MTE-Qualification-and-Growing-Intervention-Paths.png) for the planned architecture illustration.
+See [Fig-007](../figures/Fig-007-MTE-Qualification-and-Growing-Intervention-Paths.png) for the architecture illustration.
 
 ## 8. Threshold debt and evolutionary freedom
 

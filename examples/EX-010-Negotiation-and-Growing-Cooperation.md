@@ -303,4 +303,4 @@ Relay questions:
 
 **Research conclusion:** Learn how to discover new possibilities of cooperation, not merely how to divide existing benefits. Preserve independent choice while growing qualified shared methods.
 
-Related repository assets: RIMTE-011, RIMTE-013, RIMTE-015 through RIMTE-020, RIMTE-023; SPEC-004 through SPEC-012; EX-004 and EX-008. Figure references: planned Fig-009, Fig-010, Fig-012 and Fig-016. These identifiers are navigation guidance, not claims that the full repository has been checked.
+Related repository assets: RIMTE-011, RIMTE-013, RIMTE-015 through RIMTE-020, RIMTE-023; SPEC-004 through SPEC-012; EX-004 and EX-008. Figure references: Fig-009, Fig-010, Fig-012 and Fig-016. These identifiers are navigation guidance, not claims that the full repository has been checked.

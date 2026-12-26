@@ -292,7 +292,7 @@ MBA teams provide a narrative case, competing objectives, domain perspectives, c
 5. Can successive MBA cohorts demonstrate measurable held-out method learning gains?
 6. How can method-learning control itself improve without acquiring unauthorized power?
 
-Planned figure: `../figures/Fig-015-From-MBA-Cases-to-AI-Native-Organization-Intelligence.png` (not required to run the lab). Related research: RIMTE-019, RIMTE-021–024; SPEC-004, SPEC-010–012; BUSI and DSMEI.
+Figure: `../figures/Fig-015-From-MBA-Cases-to-AI-Native-Organization-Intelligence.png` (not required to run the lab). Related research: RIMTE-019, RIMTE-021–024; SPEC-004, SPEC-010–012; BUSI and DSMEI.
 
 > Do not require reality to submit to rationality, nor rationality to surrender to reality. Learn the methods by which both can grow together.
 

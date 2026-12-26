@@ -207,4 +207,3 @@ Open questions include semantic comparability, causal localization, bounded grou
 - [MVP roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 - [Research high-water marks](../research/RESEARCH-HIGH-WATER-MARKS.md)
 
-Relative links follow the planned repository layout and require release-time verification. This discussion introduces no replacement algorithm or high-water-mark numbering scheme.

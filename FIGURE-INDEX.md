@@ -2,13 +2,11 @@
 
 **Rational Irrationality and MTE Selection in Intelligent Societies (RIMTE-SI)**  
 *From Heterogeneous Rationality and Collective Acceptance Thresholds to Dual-Space Alignment, Active Intervention, and Growing Society Intelligence*  
-Version: v0.1.0 — planned figure collection
+Version: v0.1.0 — figure collection
 
 ## 1. Purpose and status
 
 The sixteen figures form a visual research narrative: foundational separation, dual-space representation, active intervention, collective structural computation, growing method intelligence, and open research relay. They describe proposed architectures and conditional mathematical relationships, not independently established empirical results.
-
-Figures 001–003 have been generated in the preceding research workflow but await release inspection. Figures 004–016 remain planned. This index is not a certification that image files exist in the final repository. All paths are relative to the repository root.
 
 ## 2. Figure catalog and insertion guidance
 

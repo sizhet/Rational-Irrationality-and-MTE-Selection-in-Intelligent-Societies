@@ -188,7 +188,7 @@ These questions connect to the existing MBA, SI/AI and joint research relay fami
 
 ## 15. Research continuity and closing reflection
 
-Related planned repository texts include [RIMTE-021](../papers/RIMTE-021-Structural-Intelligence-for-MBA-and-Management.md), [RIMTE-022](../papers/RIMTE-022-From-Management-Knowledge-to-AI-Native-Intelligence.md), [RIMTE-023](../papers/RIMTE-023-Brain-Unit-Societies-and-Growing-Organization-Intelligence.md), [EX-012](../examples/EX-012-From-MBA-Case-to-Self-Evolving-AI-System.md), the [Research Relay Registry](../registry/RESEARCH-RELAY-REGISTRY.md) and the [Benchmark and Evaluation Metrics](../research/BENCHMARK-AND-EVALUATION-METRICS.md). Repository links require release-time verification.
+Related repository texts include [RIMTE-021](../papers/RIMTE-021-Structural-Intelligence-for-MBA-and-Management.md), [RIMTE-022](../papers/RIMTE-022-From-Management-Knowledge-to-AI-Native-Intelligence.md), [RIMTE-023](../papers/RIMTE-023-Brain-Unit-Societies-and-Growing-Organization-Intelligence.md), [EX-012](../examples/EX-012-From-MBA-Case-to-Self-Evolving-AI-System.md), the [Research Relay Registry](../registry/RESEARCH-RELAY-REGISTRY.md) and the [Benchmark and Evaluation Metrics](../research/BENCHMARK-AND-EVALUATION-METRICS.md). Repository links require release-time verification.
 
 The central opportunity is not to make management students into software engineers, nor to make AI engineers substitutes for managers. It is to establish a shared medium through which both disciplines can contribute to the production and independent verification of growing method intelligence.
 

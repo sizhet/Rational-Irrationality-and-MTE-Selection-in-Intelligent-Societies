@@ -295,6 +295,6 @@ Collective intelligence can grow through qualified shared differences, even when
 
 > Discover common differences, grow reusable methods, and let qualified cooperation emerge without making cooperation compulsory.
 
-Related: [BUSI integration paper](../papers/RIMTE-023-Brain-Unit-Societies-and-Growing-Organization-Intelligence.md), [shared method specification](../specs/SPEC-010-Shared-Residual-and-Method-Qualification.md), [learning loop](../specs/SPEC-012-Growing-Alignment-Learning-Loop.md). Planned architecture figure: `../figures/Fig-016-BUSI-Integration-and-Open-Research-Relay.png`.
+Related: [BUSI integration paper](../papers/RIMTE-023-Brain-Unit-Societies-and-Growing-Organization-Intelligence.md), [shared method specification](../specs/SPEC-010-Shared-Residual-and-Method-Qualification.md), [learning loop](../specs/SPEC-012-Growing-Alignment-Learning-Loop.md). Architecture figure: `../figures/Fig-016-BUSI-Integration-and-Open-Research-Relay.png`.
 
 Next: `EX-012-From-MBA-Case-to-Self-Evolving-AI-System.md`.

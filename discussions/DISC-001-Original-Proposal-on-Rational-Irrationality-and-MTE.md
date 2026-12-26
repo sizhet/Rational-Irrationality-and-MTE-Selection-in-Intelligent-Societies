@@ -214,4 +214,4 @@ The next discussion records how this foundational contradiction was transformed 
 - `../research/RESEARCH-HIGH-WATER-MARKS.md`
 - `DISC-002-From-Social-Contradictions-to-Dual-Space-Intervention.md`
 
-Repository-relative references follow the planned v0.1.0 structure and require final repository-level link validation.
+Repository-relative references follow the v0.1.0 structure and require final repository-level link validation.

@@ -278,7 +278,7 @@ Hypotheses: reusable signatures reduce discovery cost after amortization; counte
 - [EXT-005 — Weak Inheritance of Intervention Methods](EXT-005-Weak-Inheritance-of-Intervention-Methods.md)
 - [EX-012 — From MBA Case to Self-Evolving AI System](../examples/EX-012-From-MBA-Case-to-Self-Evolving-AI-System.md)
 
-Conceptual interfaces: NCII (weak inheritance), MET (Method Evolution and Transfer), SISL (secondary structures), DSMEI (cross-system calling), BUSI (collective learning), EFI (evolutionary freedom). MTE denotes Minimal Threshold Evolution, not MET. Repository links are planned relative references pending release-wide verification.
+Conceptual interfaces: NCII (weak inheritance), MET (Method Evolution and Transfer), SISL (secondary structures), DSMEI (cross-system calling), BUSI (collective learning), EFI (evolutionary freedom). MTE denotes Minimal Threshold Evolution, not MET. 
 
 ## Conclusion
 

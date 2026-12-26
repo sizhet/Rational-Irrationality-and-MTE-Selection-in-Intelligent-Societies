@@ -229,6 +229,6 @@ MBA and domain researchers can contribute case-specific objectives, constraints,
 
 Open questions include signature generalization, causal discrimination, adaptation cost, collective feasibility, method proliferation, uncertainty calibration and evolutionary freedom. The next registry should organize these as explicit research relays rather than treating unverified methods as completed research.
 
-**Research anchors:** RIMTE-009, RIMTE-011–012, RIMTE-016, RIMTE-018–023; SPEC-004–006, SPEC-010–012; EXT-002–008. Anchor identifiers refer to the planned repository inventory; cross-file links and machine-readable synchronization require release reconciliation.
+**Research anchors:** RIMTE-009, RIMTE-011–012, RIMTE-016, RIMTE-018–023; SPEC-004–006, SPEC-010–012; EXT-002–008. 
 
 > Grow the intelligence that makes intervention possible, while preserving the freedom to choose whether and how to intervene.

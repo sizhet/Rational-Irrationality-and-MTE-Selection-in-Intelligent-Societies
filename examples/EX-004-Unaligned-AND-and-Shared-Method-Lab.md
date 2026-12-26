@@ -50,7 +50,7 @@ The result is a set of common differences, not a set of common causes. It is a s
 
 B's aligned interface disproves strict commonality for ABCD even though D is unknown. D's unknown interface prevents confirmation for AD. These are distinct conclusions.
 
-![Planned UA-AND architecture](../figures/Fig-009-Unaligned-AND-of-Pairwise-Alignment-Groups.png)
+![UA-AND architecture](../figures/Fig-009-Unaligned-AND-of-Pairwise-Alignment-Groups.png)
 
 ## 5. Organize the group differential tree
 
@@ -74,7 +74,7 @@ AD is an additional overlapping group with an empty initial edge differential re
 
 Each node may retain diagnostic methods, intervention candidates, verification contracts and counterexamples. Structural commonality can be inherited exactly under the fixed contract; method suitability and evidence are conditional; authority is never inherited automatically.
 
-![Planned UGDT architecture](../figures/Fig-011-Unaligned-Group-Differential-Tree.png)
+![UGDT architecture](../figures/Fig-011-Unaligned-Group-Differential-Tree.png)
 
 ## 6. Diagnose the common compute residual
 

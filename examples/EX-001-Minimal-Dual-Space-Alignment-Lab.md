@@ -246,6 +246,6 @@ Continue with [EX-002 — Active Intervention and MTE Path Lab](EX-002-Active-In
 
 Relevant specifications: [SPEC-003](../specs/SPEC-003-CCC-and-Dual-Residual-Representation.md), [SPEC-004](../specs/SPEC-004-Dual-Residual-Driven-Alignment-Algorithm.md), [SPEC-005](../specs/SPEC-005-Intervention-Method-and-Execution-Contract.md), [SPEC-006](../specs/SPEC-006-MTE-Qualification-and-Intervention-Scoring.md), and [SPEC-012](../specs/SPEC-012-Growing-Alignment-Learning-Loop.md).
 
-Planned visual reference: `../figures/Fig-004-Two-Ways-CCC-and-Dual-Residuals.png` (repository-relative, pending figure integration).
+Visual reference: `../figures/Fig-004-Two-Ways-CCC-and-Dual-Residuals.png` (repository-relative, pending figure integration).
 
 **Closing principle:** Do not require reality to submit to rationality, nor rationality to surrender to reality. Learn the methods by which both can grow together.

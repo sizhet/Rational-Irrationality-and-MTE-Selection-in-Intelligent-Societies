@@ -290,6 +290,4 @@ MBA participants specify supplier incentives, service-level equivalence, cost al
 - [GAML](../specs/SPEC-012-Growing-Alignment-Learning-Loop.md)
 - [BUSI and growing organization intelligence](../papers/RIMTE-023-Brain-Unit-Societies-and-Growing-Organization-Intelligence.md)
 
-These are planned repository-relative references; resolve them during release checks.
-
 > Learn how independent partners can discover and verify cooperation without surrendering their independent choices or future paths of evolution.

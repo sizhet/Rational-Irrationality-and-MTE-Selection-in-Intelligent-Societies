@@ -287,6 +287,6 @@ Compare G0 global re-optimization, G1 independent pairwise matching, G2 DRDSA, G
 - [SPEC-010 — Shared Residual and Method Qualification](../specs/SPEC-010-Shared-Residual-and-Method-Qualification.md)
 - [SPEC-012 — Growing Alignment Learning Loop](../specs/SPEC-012-Growing-Alignment-Learning-Loop.md)
 - [EX-004 — Unaligned AND and Shared Method Lab](EX-004-Unaligned-AND-and-Shared-Method-Lab.md)
-- [Fig-014 — MBA Domains as Structural Alignment Problems](../figures/Fig-014-MBA-Domains-as-Structural-Alignment-Problems.png) (planned figure)
+- [Fig-014 — MBA Domains as Structural Alignment Problems](../figures/Fig-014-MBA-Domains-as-Structural-Alignment-Problems.png) 
 
 **Closing principle:** Strategy intelligence grows when rational objectives and operational realities can learn from one another, without making conformity the measure of intelligence.

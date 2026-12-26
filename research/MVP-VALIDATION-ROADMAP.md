@@ -241,6 +241,6 @@ The v0.1.0 research release proposes the architecture and validation plan. The e
 
 The immediate engineering priority is E0–E3 with explicit contracts and a full-recomputation oracle. E4 should follow once the pairwise and group semantics are stable. E5–E6 should proceed through independently reviewed experiments, not through claims of maturity based on the number of registered objects.
 
-Related documents: [Guiding Research Principles](GUIDING-RESEARCH-PRINCIPLES.md), [Claims and Evidence](CLAIMS-AND-EVIDENCE.md), [Testable Hypotheses](TESTABLE-HYPOTHESES.md), [Baselines and Related Work](BASELINES-AND-RELATED-WORK.md), [Benchmark and Evaluation Metrics](BENCHMARK-AND-EVALUATION-METRICS.md), and [Algorithm Registry](../registry/ALGORITHM-REGISTRY.md). The benchmark metrics document is a planned companion; repository-wide link resolution remains a release task.
+Related documents: [Guiding Research Principles](GUIDING-RESEARCH-PRINCIPLES.md), [Claims and Evidence](CLAIMS-AND-EVIDENCE.md), [Testable Hypotheses](TESTABLE-HYPOTHESES.md), [Baselines and Related Work](BASELINES-AND-RELATED-WORK.md), [Benchmark and Evaluation Metrics](BENCHMARK-AND-EVALUATION-METRICS.md), and [Algorithm Registry](../registry/ALGORITHM-REGISTRY.md). 
 
 > Build the smallest independently verifiable alignment loop, then learn how to grow its methods, structures, and freedom of evolution.

@@ -214,6 +214,6 @@ Use the [Root README](README.md) as the repository directory map and the [Guidin
 
 A useful contribution need not solve the entire architecture. Select one residual, identify the inherited research anchor, pin the comparison contract and data, state a falsifiable claim, implement a minimal test, compare against a competent baseline, and record positive and negative outcomes. Separate synthetic fixtures from empirical evidence. Publish the method's applicability and limitations, and identify a new residual for the next researcher.
 
-This compass describes a proposed research program and conditional formal properties. It does not certify a production implementation, empirical superiority, autonomous learning, or repository-wide release readiness. Relative links follow the planned repository layout and require final release verification.
+This compass describes a proposed research program and conditional formal properties. It does not certify a production implementation, empirical superiority, autonomous learning, or repository-wide release readiness. 
 
 The desired research outcome is not merely a larger library of solutions. It is a growing ability to discover, qualify, inherit, adapt and improve methods while preserving the autonomy of the intelligent systems that use them.

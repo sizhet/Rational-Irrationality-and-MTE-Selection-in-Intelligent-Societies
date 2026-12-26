@@ -225,6 +225,4 @@ The resulting direction is not merely to align more objects, but to learn how al
 - [Research High-Water Marks](../research/RESEARCH-HIGH-WATER-MARKS.md)
 - Next discussion: [DISC-003 — Discovery of the Three-Level Alignment Architecture](DISC-003-Discovery-of-the-Three-Level-Alignment-Architecture.md)
 
-Relative links follow the planned repository organization and require release-time verification.
-
 **Closing reflection:** A contradiction becomes a productive research seed when its representations, residuals, possible causes and intervention methods can be independently examined. The ambition of RIMTE-SI is to learn the methods by which rationality and feasible reality can grow together, rather than to enforce one upon the other.

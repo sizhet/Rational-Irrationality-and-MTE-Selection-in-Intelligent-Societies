@@ -170,8 +170,6 @@ Every research relay should identify its source version, comparison contract, cl
 - [Implementation entry](implementation/README.md)
 - [Relay challenges for MBA and AI engineers](relay/RELAY-CHALLENGES-FOR-MBA-AND-AI-ENGINEERS.md)
 
-The links follow the planned repository layout and should be verified against the assembled release.
-
 ## 13. Closing perspective
 
 The most valuable future outcome may not be a single optimal alignment algorithm. It may be an evolving ecology of independently qualified methods, capable of discovering new commonality, recognizing legitimate differences, and opening new paths for cooperation.

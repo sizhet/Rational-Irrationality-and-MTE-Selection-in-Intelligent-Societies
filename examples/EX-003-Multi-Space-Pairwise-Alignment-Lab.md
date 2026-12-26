@@ -56,9 +56,7 @@ For each pair, positive CCC consists of aligned required capabilities. RS-origin
 
 ## 5. Persistent relationship organization
 
-![Planned pairwise space alignment architecture](../figures/Fig-008-Pairwise-Space-Alignment-Architecture.png)
-
-The figure reference is reserved for the planned repository illustration.
+![Pairwise space alignment architecture](../figures/Fig-008-Pairwise-Space-Alignment-Architecture.png)
 
 A typed multigraph represents spaces as vertices and PARs as typed, oriented edges. Multiple edges between the same vertices are permitted when comparison contracts differ. Each record pins the RS and SS versions, comparison and mapping versions, evidence references, CCC, directional residuals, unknowns, dependencies and learning history. Reversing an edge is not automatically equivalent to a newly qualified reverse comparison.
 

@@ -267,6 +267,6 @@ The reference code does not implement real reservations, portfolio optimization,
 
 ## 17. Related research and conclusion
 
-See [dual-residual alignment](../papers/RIMTE-011-Dual-Residual-Driven-Space-Alignment.md), [MTE qualification](../specs/SPEC-006-MTE-Qualification-and-Intervention-Scoring.md), [shared methods](../specs/SPEC-010-Shared-Residual-and-Method-Qualification.md), and [threshold debt](../papers/RIMTE-020-Threshold-Debt-Lock-In-and-Evolutionary-Freedom.md). The planned Fig-014 illustrates MBA domains as structural alignment problems.
+See [dual-residual alignment](../papers/RIMTE-011-Dual-Residual-Driven-Space-Alignment.md), [MTE qualification](../specs/SPEC-006-MTE-Qualification-and-Intervention-Scoring.md), [shared methods](../specs/SPEC-010-Shared-Residual-and-Method-Qualification.md), and [threshold debt](../papers/RIMTE-020-Threshold-Debt-Lock-In-and-Evolutionary-Freedom.md). Fig-014 illustrates MBA domains as structural alignment problems.
 
 The objective is not to make capital conform to an abstract optimum, but to learn qualified allocation methods through which economic objectives, operational capabilities and independent decision rights can grow together.

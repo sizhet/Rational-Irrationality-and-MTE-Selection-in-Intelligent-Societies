@@ -219,8 +219,6 @@ MBA contributors can supply domain cases, institutional constraints, outcome cri
 
 ## 12. Repository reading path
 
-The following links target the planned repository layout and should be checked during release integration.
-
 - [Dual-space representation](../specs/SPEC-001-Dual-Space-Representation.md)
 - [DRDSA specification](../specs/SPEC-004-Dual-Residual-Driven-Alignment-Algorithm.md)
 - [MTE qualification](../specs/SPEC-006-MTE-Qualification-and-Intervention-Scoring.md)

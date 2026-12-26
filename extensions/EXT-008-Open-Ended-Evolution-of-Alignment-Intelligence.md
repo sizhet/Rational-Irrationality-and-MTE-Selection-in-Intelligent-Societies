@@ -256,6 +256,4 @@ Open-ended alignment intelligence should be judged by its ability to discover ne
 - [Threshold Debt, Lock-In and Evolutionary Freedom](../papers/RIMTE-020-Threshold-Debt-Lock-In-and-Evolutionary-Freedom.md)
 - [Growing Alignment Learning Loop](../specs/SPEC-012-Growing-Alignment-Learning-Loop.md)
 - [MBA Capstone](../examples/EX-012-From-MBA-Case-to-Self-Evolving-AI-System.md)
-- [Planned integration figure](../figures/Fig-016-BUSI-Integration-and-Open-Research-Relay.png)
-
-Relative links follow the planned repository layout and require release-time verification.
+- [Integration figure](../figures/Fig-016-BUSI-Integration-and-Open-Research-Relay.png)

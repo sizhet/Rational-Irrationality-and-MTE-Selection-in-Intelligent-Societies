@@ -192,4 +192,4 @@ The proposed relay architecture is itself a research hypothesis: can independent
 
 > A research result should not only answer a question; it should make the next qualified question easier to discover and investigate.
 
-Related planned repository documents: `../research/OPEN-RESIDUALS-AND-RELAY.md`, `../research/MVP-VALIDATION-ROADMAP.md`, `../research/BENCHMARK-AND-EVALUATION-METRICS.md`, and `../relay/RELAY-CHALLENGES-FOR-MBA-AND-AI-ENGINEERS.md`. Their final links and registry synchronization remain release-check obligations.
+Related repository documents: `../research/OPEN-RESIDUALS-AND-RELAY.md`, `../research/MVP-VALIDATION-ROADMAP.md`, `../research/BENCHMARK-AND-EVALUATION-METRICS.md`, and `../relay/RELAY-CHALLENGES-FOR-MBA-AND-AI-ENGINEERS.md`. Their final links and registry synchronization remain release-check obligations.

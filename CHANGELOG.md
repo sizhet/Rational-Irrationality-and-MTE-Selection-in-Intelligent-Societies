@@ -4,7 +4,7 @@
 
 All notable changes to this research repository will be documented here. The repository uses semantic versioning for research releases; version numbers describe changes to the published research assets and interfaces, not the maturity or empirical validity of the theory.
 
-## [0.1.0] — Initial research release (planned)
+## [0.1.0] — Initial research release
 
 **Status:** Release candidate. The publication date, DOI, final license and release tag are to be confirmed at publication.
 
@@ -45,7 +45,7 @@ All notable changes to this research repository will be documented here. The rep
 
 The following inventory describes the intended v0.1.0 release scope, not an independently audited file count.
 
-| Asset family | Planned scope |
+| Asset family | Scope |
 | --- | ---: |
 | Papers | 24 |
 | Specifications | 12 |
@@ -60,7 +60,7 @@ The following inventory describes the intended v0.1.0 release scope, not an inde
 | **Core text assets** | **91** |
 | Research figures | 16 |
 | License and ResearchGate overview PDF | 2 |
-| **Total planned files** | **109** |
+| **Total files** | **109** |
 
 Research assets include guiding principles, claims and evidence, testable hypotheses, comparative baselines, benchmark metrics, open residuals and research high-water marks. The engineering roadmap defines E0–E6, from finite-set representation to temporal and collective feasibility experiments. Comparative configurations G0–G4 range from global re-optimization to growing alignment method learning.
 
@@ -83,7 +83,7 @@ No production-ready autonomous alignment engine, empirical superiority, or compl
 ### Pending release checks
 
 - Audit the complete repository inventory and resolve relative links, registry identifiers and terminology inconsistencies.
-- Complete and inspect the sixteen planned figures; check mathematical notation, English labels, evidence-status captions and file sizes.
+- Complete and inspect the sixteen figures; check mathematical notation, English labels, evidence-status captions and file sizes.
 - Re-run reference examples from the final repository and record actual outputs and environment details.
 - Validate citation metadata and Zenodo metadata; confirm authorship, license, publication date and DOI.
 - Generate the ResearchGate overview PDF from the final checked release assets.

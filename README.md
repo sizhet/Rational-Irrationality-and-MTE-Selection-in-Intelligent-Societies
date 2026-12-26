@@ -189,7 +189,7 @@ Formal properties are conditional mathematical results. Synthetic laboratories c
 
 ## 11. Repository organization
 
-| Directory | Planned contents for v0.1.0 |
+| Directory | Contents for v0.1.0 |
 |---|---|
 | `papers/` | 24 research papers |
 | `specs/` | 12 candidate engineering specifications |
@@ -198,10 +198,10 @@ Formal properties are conditional mathematical results. Synthetic laboratories c
 | `registry/` | 6 concept, object, algorithm, method and relay registry files |
 | `research/` | 8 research governance and validation documents |
 | `discussions/` | 4 retrospective research discussions |
-| `figures/` | 16 planned research figures |
+| `figures/` | 16 research figures |
 | `implementation/` | Engineering entry guide |
 | `relay/` | 2 research relay guides |
-| Root | 14 planned overview and release texts, plus license and overview PDF |
+| Root | 14 overview and release texts, plus license and overview PDF |
 
 This is the intended release inventory, not an assertion that all files or illustrations have already been published. Figure production and release verification are separate tasks.
 

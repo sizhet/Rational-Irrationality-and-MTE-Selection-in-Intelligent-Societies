@@ -189,8 +189,6 @@ For human-participant research, obtain applicable ethics review and consent, min
 
 ## 12. Research anchors and maintenance
 
-The following planned repository paths identify the primary research anchors; their existence and cross-file consistency should be checked against the assembled release.
-
 - [Foundational proposal](../papers/RIMTE-001-Rational-Irrationality-and-MTE-Selection.md)
 - [Dual-space representation](../specs/SPEC-001-Dual-Space-Representation.md)
 - [CCC and residual representation](../specs/SPEC-003-CCC-and-Dual-Residual-Representation.md)

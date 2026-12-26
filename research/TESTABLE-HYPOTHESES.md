@@ -145,7 +145,7 @@ Each relay should publish a hypothesis ID, versioned protocol, baseline implemen
 
 ## 12. Research anchors and status
 
-Primary anchors: RIMTE-003/004 (optimality and adoptability), RIMTE-006–012 (dual spaces and intervention), RIMTE-013–018 (pairwise and collective structures), RIMTE-019–024 (learning, temporal intelligence and relay); SPEC-003, SPEC-006, SPEC-009–012; EX-002, EX-004, EX-011, EX-012; EXT-001–008. These are document identifiers, not verified hyperlinks. Cross-reference with `../registry/RESEARCH-RELAY-REGISTRY.md`, `CLAIMS-AND-EVIDENCE.md`, and the planned `BENCHMARK-AND-EVALUATION-METRICS.md` during release review.
+Primary anchors: RIMTE-003/004 (optimality and adoptability), RIMTE-006–012 (dual spaces and intervention), RIMTE-013–018 (pairwise and collective structures), RIMTE-019–024 (learning, temporal intelligence and relay); SPEC-003, SPEC-006, SPEC-009–012; EX-002, EX-004, EX-011, EX-012; EXT-001–008. 
 
 The 29 hypotheses are research proposals, not demonstrated effects. The reference fixture checks a narrow deterministic subset of the architecture. No controlled comparative benchmark, human-subject experiment or longitudinal operational study is reported here.
 

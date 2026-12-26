@@ -50,7 +50,7 @@ For a nonempty qualified group G, let U_i be the confirmed substantive residual 
 
 AD's export is unresolved, not disproven. ABCD's export is not common because B is aligned. If D later supplies qualified evidence of export failure, AD gains export as a common residual while ABCD does not. This is discovery growth, not a change in the actual product.
 
-The UGDT root can retain a generic onboarding diagnostic method; AC can develop export adapters; BD can investigate evidence controls. Overlapping groups are permitted, but membership does not confer authority or justify double-counting resources. See Fig-009 through Fig-012 in the planned figure series.
+The UGDT root can retain a generic onboarding diagnostic method; AC can develop export adapters; BD can investigate evidence controls. Overlapping groups are permitted, but membership does not confer authority or justify double-counting resources. See Fig-009 through Fig-012 in the figure series.
 
 ## 6. Residual localization and heterogeneous causes
 

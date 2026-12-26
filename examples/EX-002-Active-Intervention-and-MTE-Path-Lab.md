@@ -79,7 +79,7 @@ flowchart TD
     K -->|FAIL or UNKNOWN| M[Record failure and recover]
 ```
 
-Figure reference (planned): `../figures/Fig-007-MTE-Qualification-and-Growing-Intervention-Paths.png`.
+Figure reference: `../figures/Fig-007-MTE-Qualification-and-Growing-Intervention-Paths.png`.
 
 ## 6. Threshold margins and scoring
 

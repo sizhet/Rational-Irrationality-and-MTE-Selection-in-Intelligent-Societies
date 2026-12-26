@@ -279,7 +279,7 @@ Weak inheritance turns a successful intervention into a candidate seed for furth
 
 > Inherit the intelligence that opens a path, not the authority to compel others to follow it.
 
-Related repository texts (planned relative paths; verify during release):
+Related repository texts:
 
 - [Intervention Method and Execution Contract](../specs/SPEC-005-Intervention-Method-and-Execution-Contract.md)
 - [Growing Alignment Learning Loop](../specs/SPEC-012-Growing-Alignment-Learning-Loop.md)
