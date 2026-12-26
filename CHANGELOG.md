@@ -14,6 +14,8 @@ All notable changes to this research repository will be documented here. The rep
 **License:** [Apache-2.0](LICENSE).  
 **Release tag, actual publication date and version-specific DOI:** pending final publication.
 
+**DOI:** 10.5281/zenodo.25670102
+
 This is the initial research framework and engineering-specification collection, including deterministic synthetic reference laboratories. The corrections recorded below belong to preparation for v0.1.0, not a subsequent v0.1.1 release or a claim that a public version has already been tagged.
 
 ### Added — Foundational research

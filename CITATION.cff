@@ -61,3 +61,4 @@ license: Apache-2.0
 # Confirm the actual date at publication; adjust if the release date changes.
 date-released: "2026-12-26"
 # Add the version-specific DOI once Zenodo registers the release.
+doi: 10.5281/zenodo.25670102

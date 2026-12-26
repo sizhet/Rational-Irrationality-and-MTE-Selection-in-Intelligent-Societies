@@ -304,7 +304,7 @@ See [research relay challenges](relay/RELAY-CHALLENGES-FOR-MBA-AND-AI-ENGINEERS.
 **AI Research Collaborator:** GPT-Obot (ChatGPT, OpenAI)  
 **Version:** v0.1.0  
 **License:** [Apache-2.0](LICENSE)  
-**DOI:** Pending registration — use the version-specific DOI after archival publication.
+**DOI:** 10.5281/zenodo.25670102
 
 **Repository:** [Rational-Irrationality-and-MTE-Selection-in-Intelligent-Societies](https://github.com/sizhet/Rational-Irrationality-and-MTE-Selection-in-Intelligent-Societies)
 
