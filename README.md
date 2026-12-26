@@ -2,11 +2,17 @@
 
 **From Heterogeneous Rationality and Collective Acceptance Thresholds to Dual-Space Alignment, Active Intervention, and Growing Society Intelligence**
 
-**Version:** v0.1.0 — initial research release candidate  
+**Version:** v0.1.0 — initial research release, prepared for publication  
 **Research family:** Structural Intelligence (SI)  
-**Status:** Research framework, candidate specifications, and synthetic reference laboratories; full comparative and operational validation remains open.
+**License:** [Apache-2.0](LICENSE)  
+**Status:** Research framework, candidate specifications and synthetic reference laboratories; integrated implementation, comparative performance and real-world effectiveness remain open research questions.  
+**Human Author and Research Lead:** Sizhe Tan · **AI Research Collaborator:** GPT-Obot (ChatGPT, OpenAI)
 
-![RIMTE-SI research overview](figures/Fig-001-RIMTE-SI-Overview.png)
+[Abstract](ABSTRACT.md) · [Executive Summary](EXECUTIVE-SUMMARY.md) · [Quickstart](QUICKSTART.md) · [Research Compass](RESEARCH-COMPASS.md) · [Glossary](GLOSSARY.md) · [Figure Index](FIGURE-INDEX.md) · [ResearchGate Overview (PDF)](RIMTE-SI-v0.1.0-ResearchGate-Overview.pdf)
+
+![RIMTE-SI: qualified dual-space comparison, composable alignment algorithms, active intervention, verification and growing method intelligence](figures/Fig-001-RIMTE-SI-Overview.png)
+
+*Figure 1. Proposed research architecture. The arrows describe candidate computational responsibilities and conditional learning paths, not a demonstrated autonomous system.*
 
 ## 1. Research motivation
 
@@ -22,29 +28,43 @@ The term rational irrationality is used here in a structural research sense; it 
 
 ## 2. Research architecture
 
-One foundational contradiction, two independently evolving spaces, three composable core algorithms, one growing method-learning loop, and two open research relay directions organize this repository.
+One foundational distinction (rational optimality versus practical adoptability), two independently evolving spaces, three composable core algorithms, one growing method-learning architecture, and two open research relay directions organize this repository. The point is not to make rationality submit to present feasibility, but to learn qualified paths by which both can grow.
+
+The following compact map complements Figure 1. Each participant retains its own evolving spaces, comparison contracts and governance boundaries.
 
 ```mermaid
 flowchart TD
-    R[Rational optimality] --> M[Qualified perspective mapping]
-    S[MTE adoptability] --> M
-    M --> C[Two-Ways CCC and directional residuals]
-    C --> A[ALG-001 DRDSA]
-    C --> B[ALG-002 PSA]
-    B --> D[ALG-003 UA-AND]
-    D --> U[UGDT and per-node intelligence]
-    A --> Q[Qualified intervention]
-    U --> Q
-    Q --> V[Independent verification]
-    V --> L[GAML]
-    L --> R
-    L --> S
-    L --> M
-    L --> E[MBA and management research]
-    L --> F[AI engineering and BUSI research]
+    R["Versioned Rational Space(s)"] --> M["Qualify cross-space perspective mapping"]
+    S["Versioned Selection Space(s)"] --> M
+    M --> C["Two-Ways CCC and directional residuals"]
+    M -.->|unqualified or unknown| X["Clarify, revise, defer or stop"]
+    C --> A["ALG-001 DRDSA: local residuals"]
+    C --> B["ALG-002 PSA: versioned PARs and PAGs"]
+    B --> D["ALG-003 UA-AND: confirmed shared residuals"]
+    D --> U["UGDT and per-node intelligence"]
+    A --> J["Diagnose causes; generate or adapt candidate methods"]
+    U --> J
+    J --> Q{"Applicable mandatory MTE gates"}
+    Q -->|PASS| T["Score eligible options"]
+    Q -->|FAIL or UNKNOWN| X
+    T --> P{"Separate execution authorization"}
+    P -->|Granted| E["Authorized bounded execution"]
+    P -->|Not granted| X
+    E --> V["Independent outcome verification"]
+    V --> L["GAML: versioned methods and counterexamples"]
+    X -.->|permitted diagnostic evidence| L
+    L -.->|qualified learning| R
+    L -.->|qualified learning| S
+    L -.->|mapping refinement| M
+    L --> K["MBA / Management Science relay"]
+    L --> I["SI / AI Engineering relay"]
+    K -.->|cases and outcome evidence| L
+    I -.->|tests and method assets| L
 ```
 
-The diagram describes composable responsibilities, not a mandatory execution order or a validated autonomous system.
+The algorithms are composable, rather than a mandatory global pipeline. UA-AND discovers residual commonality; it does not establish a shared cause, a qualified method, a coalition, or a feasible joint solution. Each needs its own evidence. An unknown gate may motivate a separately qualified and authorized probe, not unqualified execution. Verification records successes and failures; learning is not guaranteed to reduce residuals monotonically.
+
+See the [core algorithms](registry/ALGORITHM-REGISTRY.md), [implementation guide](implementation/README.md), and [research roadmap](research/MVP-VALIDATION-ROADMAP.md).
 
 ## 3. Dual-space representation
 
@@ -55,11 +75,12 @@ The diagram describes composable responsibilities, not a mandatory execution ord
 
 Both spaces can evolve independently. Neither is inherently superior, and either may contain incomplete or mistaken knowledge. Each Brain Unit may possess both spaces. Comparison requires a qualified perspective mapping, including semantic, metric, granularity, contextual, evidential and governance compatibility.
 
-For finite-set projections X and Y restricted to a qualified universe with known membership, define:
+For finite-set projections X and Y restricted to a qualified comparison universe K with known membership on both sides, define:
 
 - Commonality (CCC): C = X ∩ Y.
 - RS-originating residual: R_RS = X ∖ Y.
 - SS-originating residual: R_SS = Y ∖ X.
+- Mutual absence: N = K ∖ (X ∪ Y), distinct from positive CCC.
 
 These are directional set residuals, not causal explanations. Positive commonality is distinct from alignment by mutual absence. Whether a surplus constitutes misalignment depends on the comparison contract. Unknown and not-applicable states must not be silently classified as aligned or unaligned.
 
@@ -76,7 +97,11 @@ See [dual-space representation](specs/SPEC-001-Dual-Space-Representation.md), [m
 
 Residual origin does not determine intervention direction. Diagnose before dispatch. A candidate intervention must pass applicable mandatory qualification gates before execution-oriented scoring; FAIL and UNKNOWN cannot be compensated by a high utility score. Qualification does not itself confer execution authority. Generation, execution and independent verification remain distinct responsibilities.
 
-MTE can enable entry through a viable intermediate state rather than a direct jump to an infeasible target. It must not be used to bypass safety, consent, legal or other mandatory constraints. Threshold debt records deferred or transferred burdens; evolutionary freedom concerns viable alternatives, reversibility, portability, exit and independent exploration.
+MTE can enable entry through a viable intermediate state rather than a direct jump to an infeasible target. It must not be used to bypass safety, consent, legal or other mandatory constraints. Minimal threshold entry is not global optimality, minimal intervention distance or proof of long-term viability.
+
+Threshold debt records deferred obligations and transferred burdens, not permission to ignore mandatory gates. Transferring a burden is not necessarily repaying it. Evolutionary freedom concerns qualified alternative paths, reversibility, portability, exit and independent exploration.
+
+See [intervention contracts](specs/SPEC-005-Intervention-Method-and-Execution-Contract.md), [MTE qualification and scoring](specs/SPEC-006-MTE-Qualification-and-Intervention-Scoring.md), and [threshold debt and evolutionary freedom](papers/RIMTE-020-Threshold-Debt-Lock-In-and-Evolutionary-Freedom.md).
 
 ## 5. Three composable core algorithms
 
@@ -104,9 +129,11 @@ This conditional mathematical property motivates the Unaligned Group Differentia
 
 U = confirmed unaligned; A = confirmed aligned; ? = unknown.
 
-The full group shares the compute residual. Subgroup AC additionally shares the interface residual; subgroup BD additionally shares the evidence-control residual. Unknown interface status for D is not evidence of a residual.
+The full group shares the compute residual. Subgroup AC additionally shares the interface residual; subgroup BD additionally shares the evidence-control residual. Unknown interface status for D is neither confirmed alignment nor confirmed unalignment. This matrix is a synthetic reference fixture, not an observed enterprise.
 
-Shared residual, shared cause, shared method and shared execution feasibility are four distinct objects. For example, two members with demands 6 and 5 can each qualify against capacity 10, yet their concurrent execution fails by 1. Shared learning can remain useful even when shared execution is blocked.
+Shared residual, shared cause, shared method and shared execution feasibility are four distinct qualification responsibilities. A and C may lack certified capacity, B may lack certification rather than hardware, and D's cause may remain unknown. Even if A and C separately satisfy a capacity-10 check with demands 6 and 5, concurrent demand is 11, so the joint check fails by 1. Shared learning can remain useful even when shared execution is blocked.
+
+Use [EX-004](examples/EX-004-Unaligned-AND-and-Shared-Method-Lab.md) for a small falsification laboratory and [SPEC-009](specs/SPEC-009-Unaligned-AND-Operator.md) for the operator contract.
 
 ## 6. Growing Alignment Method Learning (GAML)
 
@@ -114,33 +141,55 @@ GAML proposes three recursively connected learning responsibilities: learning to
 
 Methods are versioned assets with applicability envelopes, execution and verification contracts, provenance, counterexamples and governance boundaries. Weak inheritance permits adaptation, not automatic transfer of evidence or authority. Offline abstraction and online dispatch should be compared using complete lifecycle costs. Per-node intelligence can grow locally, abstract upward and transfer laterally under independent qualification.
 
-The research objective is verified growth in method capability, not merely an increasing number of stored methods or a decreasing alignment distance.
+The growing dual-space architecture retains five evolving objects: RS, SS, qualified CCC, mapping intelligence and intervention method intelligence. A mapping improvement can reveal an existing commonality without transforming either underlying space. Record discovery, mapping improvement, substantive growth, qualification change, retirement and scope change separately.
+
+The research objective is verified growth in method capability, not merely an increasing number of stored methods or a decreasing alignment distance. Rejected intervention proposals, failed transfer, rising residuals and preserved alternatives can carry valuable intelligence.
+
+See [growing dual-space intelligence](papers/RIMTE-010-From-Space-Alignment-to-Growing-Dual-Space-Intelligence.md), [GAML](papers/RIMTE-019-Growing-Alignment-Method-Learning.md) and [learning-loop specification](specs/SPEC-012-Growing-Alignment-Learning-Loop.md).
 
 ## 7. Management intelligence and intelligent societies
 
 RIMTE-SI distinguishes **AI for Management** from **Management Intelligence as AI**. The former assists current tasks; the latter investigates how management knowledge can become qualified, reusable and evolving method assets. Both can coexist.
 
-The candidate educational progression runs from narrative cases through structural expression, method proposals, operational qualification and independent verification to growing Management Method Assets. MBA researchers contribute domain knowledge, perspectives, constraints and outcome evaluation; AI engineers contribute representations, algorithms, learning structures and verification infrastructure.
+The candidate educational progression comprises six recursive research responsibilities (not an inevitable maturation sequence): K0 narrative knowledge, K1 structural expression, K2 method proposal, K3 operational qualification, K4 independent verification, and K5 growing Management Method Asset (MMA). The suggested teaching pattern is **Story + Rules + Algorithm + Verification + Relay Questions**. MBA researchers contribute domain knowledge, perspectives, constraints and outcome evaluation; AI engineers contribute representations, algorithms, learning structures and verification infrastructure.
 
-Applications include strategy, product-market fit, organizational change, operations, capital allocation, negotiation and innovation. Human autonomy, privacy, consent and legitimate disagreement remain essential; the framework does not authorize manipulation or automated high-stakes decisions.
+See [management intelligence](papers/RIMTE-021-Structural-Intelligence-for-MBA-and-Management.md), [AI-native management knowledge](papers/RIMTE-022-From-Management-Knowledge-to-AI-Native-Intelligence.md), and the [cross-cohort case laboratory](examples/EX-012-From-MBA-Case-to-Self-Evolving-AI-System.md).
+
+Application domains include strategy, marketing and product-market fit, human resources, organizational change, supply chains and operations, capital allocation, negotiation, and innovation. Human autonomy, privacy, consent and legitimate disagreement remain essential; the framework does not authorize manipulation or automated high-stakes decisions.
 
 ### Relationship to adjacent SI research
 
-- **DSMEI — Dual-System Mountain-Echo Intelligence:** cross-system Calling–Echoing–Grouping, perspective translation and independent system growth.
-- **BUSI — Brain Unit Society Intelligence:** progressive handshaking, autonomous cooperation, structural contracts, collective learning and growing organizations.
-- **RIMTE-SI:** qualified alignment, residual-driven intervention, collective feasibility and learning the methods of co-evolution.
+| Research program | Complementary research responsibility |
+|---|---|
+| [DSMEI — Dual-System Mountain-Echo Intelligence](https://github.com/sizhet/Dual-System-Mountain-Echo-Intelligence) | Cross-system Calling–Echoing–Grouping; calling drivers, caller-side perspective translation and independent growth |
+| [BUSI — Brain Unit Society Intelligence](https://github.com/sizhet/Brain-Unit-Society-Intelligence) | Autonomous social cooperation; progressive handshaking, negotiation, structural contracts, collective learning and growing organizations |
+| RIMTE-SI — this repository | Qualified alignment, dual-residual driven active intervention, collective feasibility and learning methods of co-evolution |
 
-Together these research projects propose complementary responsibilities for interaction, organization and alignment in intelligent societies. Their integrated operational effectiveness remains to be tested.
+Each Brain Unit may have both RS and SS, along with its own Digital Handshaking Profile (DHP), disclosure permissions, objectives and governance. The caller bears the initial responsibility for mapping a request into the responder's advertised perspectives; the responder may correct, refuse or negotiate. A PAG organizes qualified records for analysis. A voluntary coalition requires independent willingness and joint feasibility qualification; a structural contract establishes authorized commitments. A durable organization requires further evidence of continuing purpose, resources, governance and exit conditions.
+
+Together these research projects propose complementary responsibilities for interaction, organization and alignment in intelligent societies. Their integrated operational effectiveness remains to be tested. Shared intelligence does not entail shared authority.
+
+![DSMEI, BUSI and RIMTE-SI integration, voluntary cooperation and two open research relays](figures/Fig-016-BUSI-Integration-and-Open-Research-Relay.png)
+
+*Figure 16. Proposed complementary research interfaces and open relay, not a claim of completed system interoperability.*
+
+See [RIMTE-023](papers/RIMTE-023-Brain-Unit-Societies-and-Growing-Organization-Intelligence.md) and [RIMTE-024](papers/RIMTE-024-Comparative-Advantages-Open-Residuals-and-Research-Relay.md).
 
 ## 8. Reading paths
 
-| Reader | Recommended entry |
+| Reader | Recommended starting point |
 |---|---|
-| New researcher | [Foundational paper](papers/RIMTE-001-Rational-Irrationality-and-MTE-Selection.md) and [high-water marks](research/RESEARCH-HIGH-WATER-MARKS.md) |
-| Algorithm engineer | [Implementation guide](implementation/README.md) and [MVP roadmap](research/MVP-VALIDATION-ROADMAP.md) |
+| General reader | [Abstract](ABSTRACT.md), [Executive Summary](EXECUTIVE-SUMMARY.md), [ResearchGate overview](RIMTE-SI-v0.1.0-ResearchGate-Overview.pdf) |
+| New researcher | [Foundational paper](papers/RIMTE-001-Rational-Irrationality-and-MTE-Selection.md), [Research Compass](RESEARCH-COMPASS.md), [high-water marks](research/RESEARCH-HIGH-WATER-MARKS.md) |
+| Algorithm engineer | [Quickstart](QUICKSTART.md), [implementation guide](implementation/README.md), [MVP roadmap](research/MVP-VALIDATION-ROADMAP.md) |
 | Experimental researcher | [Claims and evidence](research/CLAIMS-AND-EVIDENCE.md), [hypotheses](research/TESTABLE-HYPOTHESES.md), [baselines](research/BASELINES-AND-RELATED-WORK.md), [metrics](research/BENCHMARK-AND-EVALUATION-METRICS.md) |
-| MBA student | [Management paper](papers/RIMTE-021-Structural-Intelligence-for-MBA-and-Management.md) and [joint challenges](relay/RELAY-CHALLENGES-FOR-MBA-AND-AI-ENGINEERS.md) |
-| Research contributor | [Open residuals](research/OPEN-RESIDUALS-AND-RELAY.md) and [relay guide](relay/README.md) |
+| MBA student / teacher | [Management paper](papers/RIMTE-021-Structural-Intelligence-for-MBA-and-Management.md), [case-to-intelligence laboratory](examples/EX-012-From-MBA-Case-to-Self-Evolving-AI-System.md), [joint challenges](relay/RELAY-CHALLENGES-FOR-MBA-AND-AI-ENGINEERS.md) |
+| BUSI / multi-agent researcher | [Brain Unit society paper](papers/RIMTE-023-Brain-Unit-Societies-and-Growing-Organization-Intelligence.md), [shared residuals lab](examples/EX-011-Brain-Unit-Society-and-Shared-Residuals.md) |
+| Research contributor | [Open residuals](research/OPEN-RESIDUALS-AND-RELAY.md), [relay guide](relay/README.md), [future directions](FUTURE-DIRECTIONS.md) |
+| Terminology and structural objects | [Glossary](GLOSSARY.md), [core concept registry](registry/CORE-CONCEPT-REGISTRY.md), [structural object registry](registry/STRUCTURAL-OBJECT-REGISTRY.md), [machine-readable registry](registry/rimte-si-registry.json) |
+| Visual learner | [Figure Index](FIGURE-INDEX.md): Figs 001–005 (foundation), 006–011 (algorithms), 012–013 (growth), 014–016 (applications and relay) |
+
+For research history and publication status, see [Authors' Reflection](AUTHORS-REFLECTION.md) and [Changelog](CHANGELOG.md).
 
 ## 9. Quick start: a dependency-free reference calculation
 
@@ -177,60 +226,103 @@ assert max(0, 6 + 5 - 10) == 1
 print('Reference assertions passed.')
 ```
 
+Expected output: `Reference assertions passed.` The assertions test strict commonality, subgroup monotonicity, differential reconstruction and a joint resource conflict for this finite synthetic fixture, not the accuracy of a causal diagnosis or a production system.
+
 Continue with [EX-001](examples/EX-001-Minimal-Dual-Space-Alignment-Lab.md), [EX-002](examples/EX-002-Active-Intervention-and-MTE-Path-Lab.md), and [EX-004](examples/EX-004-Unaligned-AND-and-Shared-Method-Lab.md).
 
 ## 10. Validation and comparative research
 
-The proposed MVP progresses from E0 dual-space representation through E1 DRDSA, E2 PSA, E3 UA-AND, E4 UGDT and per-node intelligence, E5 GAML, and E6 temporal and society intelligence.
+The proposed MVP progresses through independent acceptance milestones:
 
-The G0–G4 comparative ladder consists of global re-optimization, independent pairwise matching, DRDSA, PSA plus UA-AND, and GAML. Compare competent implementations under equivalent information, constraints and outcome requirements. Measure alignment quality, computational economy, intervention economy, method reuse, collective feasibility, evolutionary freedom and learning efficiency. Include mapping, indexing, learning, coordination, verification and recovery costs. Small stable problems may favor direct computation.
+| Stage | Candidate validation milestone |
+|---|---|
+| E0 | Typed dual-space representation, explicit epistemic states and comparison contracts |
+| E1 | DRDSA kernel and independently verified synthetic transitions |
+| E2 | Persistent PAR store and dependency invalidation |
+| E3 | Strict UA-AND and bounded subgroup search, compared with a small-instance oracle |
+| E4 | UGDT reconstruction and per-node method references |
+| E5 | GAML registry, held-out transfer experiments and full cost accounting |
+| E6 | Temporal debt, evolutionary freedom and collective feasibility extensions |
 
-Formal properties are conditional mathematical results. Synthetic laboratories clarify mechanisms and counterexamples; they do not establish real-world causal effects. Comparative performance, educational benefits, autonomous learning and longitudinal society evolution remain open research hypotheses. See [guiding principles](research/GUIDING-RESEARCH-PRINCIPLES.md).
+The G0–G4 comparative ladder consists of competent global re-optimization, independent pairwise matching, DRDSA, PSA plus UA-AND (with DRDSA), and GAML. Compare competent implementations under equivalent information, constraints, budgets and outcome requirements. Measure alignment quality on a fixed qualified comparison universe, computational and intervention economy, verified reuse and negative transfer, joint feasibility, debt and recovery costs, evolutionary freedom and learning efficiency. Include mapping, indexing, learning, coordination, verification and recovery costs. Small stable problems may favor direct computation.
+
+Formal properties are conditional mathematical results. Synthetic laboratories clarify mechanisms and counterexamples; they do not establish real-world causal effects. Comparative performance, educational benefits, autonomous learning and longitudinal society evolution remain open research hypotheses. See [guiding principles](research/GUIDING-RESEARCH-PRINCIPLES.md) and [benchmark and evaluation metrics](research/BENCHMARK-AND-EVALUATION-METRICS.md).
+
+### Pre-release review record (2026-12-26)
+
+These results refer to the reviewed ZIP and separately regenerated candidate assets, not a final tagged repository or integrated benchmark.
+
+- **Reference computations:** 38/38 standalone Python blocks in the reviewed ZIP executed successfully with Python 3.12.16, including all twelve example laboratories. The original snapshot had 515 relative Markdown link occurrences outside fenced code with no missing targets. This does not establish integrated software correctness.
+- **Registry:** the corrected JSON retains 242 primary records, 82 supplementary rows and 17 semantic relationships; SHA-256 provenance is reconciled for all five authoritative Markdown registry sources in the review snapshot. Reverify after any later source change.
+- **Figures:** all sixteen candidate PNG revisions were produced under canonical filenames and individually checked for readability. Each is 1920 × 1350 pixels and below 300 KB; the complete revised set is approximately 2.08 MB. The new figures replace semantic errors and distinguish discovery, qualification, authority, execution and verification.
+- **Metadata and overview:** regenerated citation and Zenodo metadata, and a ResearchGate overview with independently typeset schematics and an explicit evidence-status statement.
+
+The final assembled tree, Git tag, archive metadata, reference checks and DOI still require publication-stage verification. No completed benchmark or enterprise deployment is claimed.
 
 ## 11. Repository organization
 
-| Directory | Contents for v0.1.0 |
-|---|---|
-| `papers/` | 24 research papers |
-| `specs/` | 12 candidate engineering specifications |
-| `examples/` | 12 reference laboratories and management cases |
-| `extensions/` | 8 research extensions |
-| `registry/` | 6 concept, object, algorithm, method and relay registry files |
-| `research/` | 8 research governance and validation documents |
-| `discussions/` | 4 retrospective research discussions |
-| `figures/` | 16 research figures |
-| `implementation/` | Engineering entry guide |
-| `relay/` | 2 research relay guides |
-| Root | 14 overview and release texts, plus license and overview PDF |
+| Directory / asset family | Contents | Count |
+|---|---|---:|
+| `papers/` | RIMTE-001–024 | 24 |
+| `specs/` | SPEC-001–012 candidate engineering specifications | 12 |
+| `examples/` | EX-001–012 reference laboratories and management cases | 12 |
+| `extensions/` | EXT-001–008 open research extensions | 8 |
+| `registry/` | Five authoritative Markdown registries and one generated JSON registry | 6 |
+| `research/` (core) | Research governance, claims, hypotheses, baselines, roadmap, metrics, open residuals and high-water marks | 8 |
+| `discussions/` | DISC-001–004 retrospective research discussions | 4 |
+| `implementation/` | Engineering entry guide | 1 |
+| `relay/` | Relay entry and challenges for MBA and AI engineers | 2 |
+| Root core texts | Nine overview / navigation / reflection documents, changelog, citation and Zenodo metadata | 12 |
+| **Core text and metadata assets** | **Directory-level core assets plus root core texts** | **89** |
+| `figures/` | Sixteen research figures | 16 |
+| Root publication assets | License and ResearchGate overview PDF | 2 |
+| Other tracked supporting files | Git ignore and two DBM-SI series navigation assets | 3 |
+| **Total files in reviewed ZIP** | **Excludes directory entries** | **110** |
 
-This is the intended release inventory, not an assertion that all files or illustrations have already been published. Figure production and release verification are separate tasks.
+This inventory describes the reviewed source ZIP (2026-12-26), not an assertion that the final GitHub tag or Zenodo archival snapshot has already been published. The proposed replacement files preserve the same source-tree paths and counts, with the Zenodo metadata placed as `.zenodo.json` in the repository root.
+
+GitHub release notes and the ResearchGate description are planned publication-side assets, separate from the reviewed source tree. If tracked in the repository instead, two additional root texts bring the core asset count to 91 and the total to 112, assuming no other additions. Confirm the final count when assembling the release.
+
+Consult the [Figure Index](FIGURE-INDEX.md), [Changelog](CHANGELOG.md) and [ResearchGate overview](RIMTE-SI-v0.1.0-ResearchGate-Overview.pdf) for related release information.
 
 ## 12. Open research invitation
 
 Contributions may address a single residual, counterexample, mapping method, benchmark, management case or implementation module. No agreement with the entire framework is required. Provide a pinned research starting point, explicit assumptions, reproducible evidence, negative results, limitations and a next research question. Respect data permissions and independent participant autonomy.
 
-See [research relay challenges](relay/RELAY-CHALLENGES-FOR-MBA-AND-AI-ENGINEERS.md) and [research relay registry](registry/RESEARCH-RELAY-REGISTRY.md).
+Two complementary open relays welcome independent contributions:
+
+- **MBA / Management Science:** ground cases in stakeholder perspectives, constraints, operational practices and outcome evidence; turn usable knowledge into locally qualified Management Method Assets. A baseline management approach, alternative diagnosis, verification procedure and failure scenario are essential to a meaningful case.
+- **SI / AI Engineering:** implement small deterministic kernels first, test finite-set contracts, counterexamples, dependency invalidation and transfer boundaries; compare with competent baselines and publish reproducible evidence. LLMs, ANN and Transformer components may later be introduced and tested independently.
+
+A joint relay can itself investigate BUSI: independently evolving teams share qualified knowledge and methods without sharing authority, preserving the freedom to refuse, revise, exit or take an alternative path. A counterexample or a simpler competing method is a valuable contribution.
+
+See [research relay challenges](relay/RELAY-CHALLENGES-FOR-MBA-AND-AI-ENGINEERS.md), [research relay registry](registry/RESEARCH-RELAY-REGISTRY.md) and [open residuals and relay](research/OPEN-RESIDUALS-AND-RELAY.md).
 
 ## 13. Citation, release and license
 
-Repository: `Rational-Irrationality-and-MTE-Selection-in-Intelligent-Societies`.
-
-Use the final `CITATION.cff` and archived release metadata when available. No DOI is asserted before registration. The repository's final LICENSE governs reuse; this README does not independently grant or restrict rights. Verify release links, figure availability, metadata and license before publication.
-
 **Human Author and Research Lead:** Sizhe Tan  
-**AI Research Collaborator (acknowledged):** GPT-Obot (ChatGPT, OpenAI)
+**AI Research Collaborator:** GPT-Obot (ChatGPT, OpenAI)  
+**Version:** v0.1.0  
+**License:** [Apache-2.0](LICENSE)  
+**DOI:** Pending registration — use the version-specific DOI after archival publication.
 
-**Version:** v0.1.0 (conceptual research collection)  
-**License:** Apache-2.0
+**Repository:** [Rational-Irrationality-and-MTE-Selection-in-Intelligent-Societies](https://github.com/sizhet/Rational-Irrationality-and-MTE-Selection-in-Intelligent-Societies)
 
-**DOI:** TBD
+Suggested citation before registration:
+
+> Tan, Sizhe; GPT-Obot (ChatGPT, OpenAI; AI Research Collaborator). *Rational Irrationality and MTE Selection in Intelligent Societies (RIMTE-SI): From Heterogeneous Rationality and Collective Acceptance Thresholds to Dual-Space Alignment, Active Intervention, and Growing Society Intelligence*. Version 0.1.0. Structural Intelligence research repository.
+
+GPT-Obot's credit acknowledges non-human collaborative contributions to conceptual development, structural synthesis, text and specification drafting, reference examples, diagrams and research review. It is not an institutional authorship claim by OpenAI. Human responsibility for research, verification and publication remains with Sizhe Tan.
+
+Use [CITATION.cff](CITATION.cff) and the [Zenodo metadata](.zenodo.json) for versioned citation and archival description, subject to final platform metadata acceptance. This release is a conceptual research and engineering-specification collection with synthetic examples, not a mature installed software package. The actual publication date, release tag and version-specific DOI must be confirmed after publication. Cite the archived release rather than an evolving branch where reproducibility matters.
+
+The repository's LICENSE governs reuse. See the [Changelog](CHANGELOG.md) for version history.
 
 ---
 
 ## DBM-SI Series Navigation
 
-See:\
-[./research/DBM-SI-Series-of-gitHub-Repositories/DBM-SI-Series-of-gitHub-Repositories.md](./research/DBM-SI-Series-of-gitHub-Repositories/DBM-SI-Series-of-gitHub-Repositories.md)
+See the [DBM-SI Series of GitHub Repositories](research/DBM-SI-Series-of-gitHub-Repositories/DBM-SI-Series-of-gitHub-Repositories.md) for the broader research lineage and related Structural Intelligence projects.
 
 ---
 
