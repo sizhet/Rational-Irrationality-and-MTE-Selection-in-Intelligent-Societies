@@ -1,10 +1,17 @@
 cff-version: 1.2.0
-message: "If you use this research framework, its algorithms, specifications, or examples, please cite this work."
+message: >-
+  If you use this research framework, its algorithms, specifications, or
+  examples, please cite this work. Sizhe Tan is the human author and research
+  lead; GPT-Obot (ChatGPT, OpenAI) is credited as an AI research collaborator.
+  Human responsibility for the research and its publication remains with
+  the human author.
 type: software
-title: "Rational Irrationality and MTE Selection in Intelligent Societies: From Heterogeneous Rationality and Collective Acceptance Thresholds to Dual-Space Alignment, Active Intervention, and Growing Society Intelligence"
+title: "Rational Irrationality and MTE Selection in Intelligent Societies (RIMTE-SI): From Heterogeneous Rationality and Collective Acceptance Thresholds to Dual-Space Alignment, Active Intervention, and Growing Society Intelligence"
 authors:
   - family-names: Tan
     given-names: Sizhe
+  # Non-human collaborative contribution; not an institutional author.
+  - name: "GPT-Obot (ChatGPT, OpenAI; AI Research Collaborator)"
 version: "0.1.0"
 repository-code: "https://github.com/sizhet/Rational-Irrationality-and-MTE-Selection-in-Intelligent-Societies"
 abstract: >-
@@ -51,5 +58,6 @@ keywords:
   - Management Intelligence
   - Method Learning
 license: Apache-2.0
-date-released: '2026-12-26'
-repository-code: https://github.com/sizhet/Rational-Irrationality-and-MTE-Selection-in-Intelligent-Societies
+# Confirm the actual date at publication; adjust if the release date changes.
+date-released: "2026-12-26"
+# Add the version-specific DOI once Zenodo registers the release.

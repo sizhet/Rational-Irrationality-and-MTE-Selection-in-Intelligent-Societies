@@ -11,7 +11,7 @@
     },
     "objects": {
       "path": "STRUCTURAL-OBJECT-REGISTRY.md",
-      "sha256": "d22856c4692ef10a26fd9ae11e1aa3b675803ac33516adacccceb09157b0b206"
+      "sha256": "e75e54b6cf55a84645e61f3ae5bfaad0fb9ed04173cfa21a95556425a7ce3642"
     },
     "algorithms": {
       "path": "ALGORITHM-REGISTRY.md",
@@ -19,11 +19,11 @@
     },
     "methods": {
       "path": "INTERVENTION-METHOD-REGISTRY.md",
-      "sha256": "216e9526ddd003c64da97f142c695cfa1cf7508488e487898e640a5252c29e36"
+      "sha256": "50ff3a884bb10eea68579308c876d3b34aeaa4e70324fd880e9a96f947ea7823"
     },
     "relays": {
       "path": "RESEARCH-RELAY-REGISTRY.md",
-      "sha256": "6a483a7dd7b8091dcefe9b038b0f6782f4b907c3b325be6797b69ab2bb958bc0"
+      "sha256": "ccfc37c746fbfca6fa56618150137e332b0b31935629023113390d5327784fbd"
     }
   },
   "policy": {
@@ -4790,10 +4790,16 @@
       "unique primary identifiers",
       "expected source inventory counts",
       "method template and algorithm references",
-      "semantic relationship explicit endpoint references"
+      "semantic relationship explicit endpoint references",
+      "all five source SHA-256 digests reconciled and verified against the reviewed Markdown bytes",
+      "all 242 primary records, 82 supplementary rows and 17 semantic relationships matched their exact source table cells, line positions and section headings",
+      "all 309 distinct Markdown table data rows represented; duplicated views counted once for coverage",
+      "primary research document-ID anchors resolved to unique local paper, specification, example or extension filenames",
+      "semantic relationship explicit endpoints and same-prefix target ranges resolved to local registry IDs",
+      "candidate method assets retain proposed status and no execution authorization"
     ],
     "limitations": [
-      "No full repository anchor resolution",
+      "Document-ID anchor filename resolution was checked for primary records; full repository-wide subsection, semantic, and external reference resolution remains pending.",
       "No external UTN qualification",
       "No empirical or execution qualification",
       "Supplementary rows preserve source text; range expressions are not fully normalized."
