@@ -12,7 +12,7 @@ Management is not merely the discovery of desirable decisions. It is also the or
 
 ![Candidate mapping of MBA domains to structural alignment problems](../figures/Fig-014-MBA-Domains-as-Structural-Alignment-Problems.png)
 
-*Figure 014 (planned): management domains as different instances of a shared structural intelligence framework.*
+*Figure 014: management domains as different instances of a shared structural intelligence framework.*
 
 ## 1. Management as a research frontier for intelligence
 
@@ -287,5 +287,3 @@ Its ambition is not to turn every management decision into a centralized algorit
 - [EX-005 — Enterprise Strategy and Department Alignment](../examples/EX-005-Enterprise-Strategy-and-Department-Alignment.md)
 - [EX-012 — From MBA Case to Self-Evolving AI System](../examples/EX-012-From-MBA-Case-to-Self-Evolving-AI-System.md)
 - [Relay challenges for MBA and AI engineers](../relay/RELAY-CHALLENGES-FOR-MBA-AND-AI-ENGINEERS.md)
-
-*Repository links include planned assets. Evidence status: conceptual proposal, candidate algorithms, synthetic illustration, and untested hypotheses.*

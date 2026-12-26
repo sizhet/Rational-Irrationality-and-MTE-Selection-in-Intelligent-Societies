@@ -31,8 +31,6 @@ These are logical responsibilities, not necessarily separate servers or organiza
 
 ![Fig-003 — Rational Space and Selection Space](../figures/Fig-003-Rational-Space-and-Selection-Space.png)
 
-*Figure placeholder: independent spaces, qualified perspective mapping, common structures and directional residuals. The figure is planned for this release.*
-
 ## 2. Rational Space
 
 A Rational Space is a versioned structural representation of what an intelligence system currently considers relevant, defensible or desirable under explicitly declared objectives, perspectives and evidence.
@@ -299,7 +297,7 @@ The central objective is not to force one space to conform to the other. It is t
 
 - RIMTE-003 — Optimality and Adoptability Separation.
 - RIMTE-004 — MTE Selection and Evolutionary Entry Thresholds.
-- RIMTE-007 — Cross-Space Perspective Mapping (planned next paper).
+- RIMTE-007 — Cross-Space Perspective Mapping.
 - RIMTE-008 — Two-Ways CCC and Dual Residuals.
 - RIMTE-009 — Active Intervention in Dual Spaces.
 - RIMTE-011, RIMTE-013, RIMTE-015 — the three Anchor Papers.

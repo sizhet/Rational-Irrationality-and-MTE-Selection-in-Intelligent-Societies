@@ -261,7 +261,7 @@ This foundation leads directly to the separation of optimality and adoptability 
 
 - Previous: [RIMTE-001 — Rational Irrationality and MTE Selection](RIMTE-001-Rational-Irrationality-and-MTE-Selection.md)
 - Next: [RIMTE-003 — Optimality and Adoptability Separation](RIMTE-003-Optimality-and-Adoptability-Separation.md)
-- Planned related papers: RIMTE-004, RIMTE-005, RIMTE-006–009, RIMTE-011, RIMTE-013, RIMTE-015, RIMTE-023.
-- Planned engineering companions: SPEC-001–003, SPEC-006–010.
+- Related papers: RIMTE-004, RIMTE-005, RIMTE-006–009, RIMTE-011, RIMTE-013, RIMTE-015, RIMTE-023.
+- Engineering companions: SPEC-001–003, SPEC-006–010.
 
 *Research seed for open verification, implementation, criticism, and Relay.*

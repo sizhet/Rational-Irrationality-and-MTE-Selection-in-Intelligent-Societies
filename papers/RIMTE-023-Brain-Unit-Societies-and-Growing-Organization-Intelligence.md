@@ -10,9 +10,7 @@ Brain Unit Society Intelligence (BUSI) investigates how independently evolving i
 
 **Keywords:** BUSI; Structural Intelligence; MTE; dual-space alignment; collective method learning; structural contracts; organization intelligence; autonomous cooperation.
 
-![Planned Figure 016 — BUSI integration and open research relay](../figures/Fig-016-BUSI-Integration-and-Open-Research-Relay.png)
-
-*Figure 016 is a planned conceptual illustration, not evidence of an implemented integration.*
+![Figure 016 — BUSI integration and open research relay](../figures/Fig-016-BUSI-Integration-and-Open-Research-Relay.png)
 
 ## 1. Two Complementary Research Responsibilities
 
@@ -309,6 +307,6 @@ The proposed architecture is a research hypothesis. No implementation, empirical
 - [RIMTE-019 — Growing Alignment Method Learning](RIMTE-019-Growing-Alignment-Method-Learning.md)
 - [RIMTE-020 — Threshold Debt, Lock-In and Evolutionary Freedom](RIMTE-020-Threshold-Debt-Lock-In-and-Evolutionary-Freedom.md)
 - [RIMTE-022 — From Management Knowledge to AI-Native Intelligence](RIMTE-022-From-Management-Knowledge-to-AI-Native-Intelligence.md)
-- Planned companion: [SPEC-012 — Growing Alignment Learning Loop](../specs/SPEC-012-Growing-Alignment-Learning-Loop.md)
-- Planned laboratory: [EX-011 — Brain Unit Society and Shared Residuals](../examples/EX-011-Brain-Unit-Society-and-Shared-Residuals.md)
+- Companion: [SPEC-012 — Growing Alignment Learning Loop](../specs/SPEC-012-Growing-Alignment-Learning-Loop.md)
+- Laboratory: [EX-011 — Brain Unit Society and Shared Residuals](../examples/EX-011-Brain-Unit-Society-and-Shared-Residuals.md)
 - Next: [RIMTE-024 — Comparative Advantages, Open Residuals and Research Relay](RIMTE-024-Comparative-Advantages-Open-Residuals-and-Research-Relay.md)

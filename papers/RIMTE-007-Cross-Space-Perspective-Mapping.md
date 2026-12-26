@@ -7,7 +7,7 @@
 
 ![Proposed dual-space architecture](../figures/Fig-003-Rational-Space-and-Selection-Space.png)
 
-*Figure 003 (planned repository asset). Rational Space and Selection Space retain independent representations and communicate through qualified perspective mappings.*
+*Figure 003. Rational Space and Selection Space retain independent representations and communicate through qualified perspective mappings.*
 
 ## Abstract
 
@@ -322,7 +322,5 @@ Cross-Space Perspective Mapping is the proposed bridge between independent intel
 
 - Previous: [RIMTE-006 — Rational Space and Selection Space](RIMTE-006-Rational-Space-and-Selection-Space.md)
 - Next: [RIMTE-008 — Two-Ways CCC and Dual Residuals](RIMTE-008-Two-Ways-CCC-and-Dual-Residuals.md)
-- Planned engineering contract: [SPEC-002 — Perspective Mapping and Qualification](../specs/SPEC-002-Perspective-Mapping-and-Qualification.md)
-- Planned extension: [EXT-006 — Offline Learning and Online Alignment](../extensions/EXT-006-Offline-Learning-and-Online-Alignment.md)
-
-*Navigation targets and the figure are planned repository assets; their inclusion does not imply that they have already been generated or validated.*
+- Engineering contract: [SPEC-002 — Perspective Mapping and Qualification](../specs/SPEC-002-Perspective-Mapping-and-Qualification.md)
+- Extension: [EXT-006 — Offline Learning and Online Alignment](../extensions/EXT-006-Offline-Learning-and-Online-Alignment.md)

@@ -22,7 +22,7 @@ A residual is therefore neither an instruction nor a defect by definition. It is
 
 ![Fig-005 — Four Families of Active Intervention](../figures/Fig-005-Four-Families-of-Active-Intervention.png)
 
-*Planned figure: the four intervention families and their common qualification and verification interfaces.*
+*Figure: the four intervention families and their common qualification and verification interfaces.*
 
 ## 2. Intervention as an independent structural object
 

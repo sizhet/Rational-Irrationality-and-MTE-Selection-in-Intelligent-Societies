@@ -10,9 +10,7 @@ Management education produces rich knowledge about strategy, cooperation, organi
 
 **Keywords:** management knowledge, AI-native intelligence, structural intelligence, method learning, MTE, MBA laboratories, dual-space alignment, collective learning, organizational evolution.
 
-![Planned Figure 015: From MBA cases to AI-native organization intelligence](../figures/Fig-015-From-MBA-Cases-to-AI-Native-Organization-Intelligence.png)
-
-*Figure 015 is a planned conceptual illustration, not evidence of an implemented system.*
+![Figure 015: From MBA cases to AI-native organization intelligence](../figures/Fig-015-From-MBA-Cases-to-AI-Native-Organization-Intelligence.png)
 
 ## 1. The research frontier: knowledge is not yet operational intelligence
 
@@ -295,8 +293,7 @@ The proposed relay connects management education with AI engineering without tre
 - Next: [RIMTE-023 — Brain Unit Societies and Growing Organization Intelligence](RIMTE-023-Brain-Unit-Societies-and-Growing-Organization-Intelligence.md)
 - Learning architecture: [RIMTE-019](RIMTE-019-Growing-Alignment-Method-Learning.md)
 - Evolutionary boundaries: [RIMTE-020](RIMTE-020-Threshold-Debt-Lock-In-and-Evolutionary-Freedom.md)
-- Planned specification: [SPEC-012](../specs/SPEC-012-Growing-Alignment-Learning-Loop.md)
-- Planned capstone: [EX-012](../examples/EX-012-From-MBA-Case-to-Self-Evolving-AI-System.md)
+- Specification: [SPEC-012](../specs/SPEC-012-Growing-Alignment-Learning-Loop.md)
+- Capstone: [EX-012](../examples/EX-012-From-MBA-Case-to-Self-Evolving-AI-System.md)
 - Planned relay: [Relay Challenges for MBA and AI Engineers](../relay/RELAY-CHALLENGES-FOR-MBA-AND-AI-ENGINEERS.md)
 
-*Forward references identify planned repository assets. All architectures, records, examples and hypotheses in this paper are proposals or synthetic demonstrations unless explicitly stated otherwise.*

@@ -10,7 +10,7 @@ Minimal Threshold Evolution (MTE) offers a perspective on how independently evol
 
 ![Growing dual-space intelligence and evolutionary freedom](../figures/Fig-013-Growing-Dual-Space-Intelligence-and-Evolutionary-Freedom.png)
 
-*Figure 13 (planned): Growing dual-space intelligence, threshold debt, lock-in, and evolutionary freedom.*
+*Figure 13: Growing dual-space intelligence, threshold debt, lock-in, and evolutionary freedom.*
 
 ## 1. The evolutionary contradiction
 
@@ -279,6 +279,6 @@ Can a learned method distinguish productive commitment from avoidable lock-in? C
 - [RIMTE-004 — MTE Selection and Evolutionary Entry Thresholds](RIMTE-004-MTE-Selection-and-Evolutionary-Entry-Thresholds.md)
 - [RIMTE-010 — Growing Dual-Space Intelligence](RIMTE-010-From-Space-Alignment-to-Growing-Dual-Space-Intelligence.md)
 - [RIMTE-019 — Growing Alignment Method Learning](RIMTE-019-Growing-Alignment-Method-Learning.md)
-- [SPEC-006 — MTE Qualification and Intervention Scoring](../specs/SPEC-006-MTE-Qualification-and-Intervention-Scoring.md) (planned)
-- [EXT-008 — Open-Ended Evolution of Alignment Intelligence](../extensions/EXT-008-Open-Ended-Evolution-of-Alignment-Intelligence.md) (planned)
-- Next: [RIMTE-021 — Structural Intelligence for MBA and Management](RIMTE-021-Structural-Intelligence-for-MBA-and-Management.md) (planned).
+- [SPEC-006 — MTE Qualification and Intervention Scoring](../specs/SPEC-006-MTE-Qualification-and-Intervention-Scoring.md) 
+- [EXT-008 — Open-Ended Evolution of Alignment Intelligence](../extensions/EXT-008-Open-Ended-Evolution-of-Alignment-Intelligence.md) 
+- Next: [RIMTE-021 — Structural Intelligence for MBA and Management](RIMTE-021-Structural-Intelligence-for-MBA-and-Management.md).

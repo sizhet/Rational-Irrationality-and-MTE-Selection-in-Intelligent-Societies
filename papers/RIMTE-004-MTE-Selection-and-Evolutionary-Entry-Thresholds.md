@@ -275,4 +275,4 @@ MTE provides a candidate qualification mechanism for such transitions. Dual-resi
 - [SPEC-006 — MTE Qualification and Intervention Scoring](../specs/SPEC-006-MTE-Qualification-and-Intervention-Scoring.md)
 - [EX-002 — Active Intervention and MTE Path Lab](../examples/EX-002-Active-Intervention-and-MTE-Path-Lab.md)
 
-**Planned figure:** Fig-002 — Optimality and Adoptability Separation (shared with RIMTE-003). Fig-007 — MTE Qualification and Growing Intervention Paths provides complementary engineering detail. Figures and forward references are planned repository assets, not completed evidence.
+**Figure:** Fig-002 — Optimality and Adoptability Separation (shared with RIMTE-003). Fig-007 — MTE Qualification and Growing Intervention Paths provides complementary engineering detail. 

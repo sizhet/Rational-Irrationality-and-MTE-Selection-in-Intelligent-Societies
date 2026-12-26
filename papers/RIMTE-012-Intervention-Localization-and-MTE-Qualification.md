@@ -145,7 +145,7 @@ The scoring tree should retain the right to select no intervention. Persistent l
 
 ## 11. Growing transition paths
 
-![MTE qualification and growing intervention paths — planned figure](../figures/Fig-007-MTE-Qualification-and-Growing-Intervention-Paths.png)
+![MTE qualification and growing intervention paths](../figures/Fig-007-MTE-Qualification-and-Growing-Intervention-Paths.png)
 
 A desired method may be infeasible in the current state but reachable through intermediate states. Represent a transition path as
 
@@ -281,8 +281,8 @@ The central contribution proposed here is a separation of intelligence responsib
 
 **Navigation:** [Previous — RIMTE-011](RIMTE-011-Dual-Residual-Driven-Space-Alignment.md) · [Next — RIMTE-013](RIMTE-013-Pairwise-Space-Alignment.md)
 
-**Planned companion specifications:** [SPEC-005](../specs/SPEC-005-Intervention-Method-and-Execution-Contract.md), [SPEC-006](../specs/SPEC-006-MTE-Qualification-and-Intervention-Scoring.md).
+**Companion specifications:** [SPEC-005](../specs/SPEC-005-Intervention-Method-and-Execution-Contract.md), [SPEC-006](../specs/SPEC-006-MTE-Qualification-and-Intervention-Scoring.md).
 
-**Planned laboratory:** [EX-002](../examples/EX-002-Active-Intervention-and-MTE-Path-Lab.md).
+**Laboratory:** [EX-002](../examples/EX-002-Active-Intervention-and-MTE-Path-Lab.md).
 
 All forward references and the figure are planned repository assets. The models, pseudocode, and numerical examples are proposed designs; no implementation or empirical benchmark has been performed for this paper.

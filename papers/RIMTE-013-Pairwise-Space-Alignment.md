@@ -11,9 +11,7 @@ An intelligent society contains multiple independently evolving spaces of knowle
 
 **Keywords:** Pairwise Space Alignment; Two-Ways CCC; dual residuals; Structural Intelligence; MTE; Method Learning; Brain Unit Society; incremental computation.
 
-![Planned Figure 008 — Pairwise Space Alignment Architecture](../figures/Fig-008-Pairwise-Space-Alignment-Architecture.png)
-
-*Figure 008. Proposed architecture; the figure is a planned repository asset.*
+![Figure 008 — Pairwise Space Alignment Architecture](../figures/Fig-008-Pairwise-Space-Alignment-Architecture.png)
 
 ## 1. From a Pair of Spaces to a Society of Spaces
 
@@ -276,7 +274,7 @@ The central principle is: maintain local alignment intelligence independently, d
 - Next: [RIMTE-014 — Pairwise Alignment Group Organization](RIMTE-014-Pairwise-Alignment-Group-Organization.md)
 - Foundation: [RIMTE-011 — DRDSA](RIMTE-011-Dual-Residual-Driven-Space-Alignment.md)
 - Group operator: [RIMTE-015 — Unaligned AND](RIMTE-015-Unaligned-AND-of-Pairwise-Alignment-Groups.md)
-- Planned specifications: [SPEC-007](../specs/SPEC-007-Pairwise-Alignment-Record.md), [SPEC-008](../specs/SPEC-008-Pairwise-Alignment-Group.md)
-- Planned laboratory: [EX-003](../examples/EX-003-Multi-Space-Pairwise-Alignment-Lab.md)
+- Specifications: [SPEC-007](../specs/SPEC-007-Pairwise-Alignment-Record.md), [SPEC-008](../specs/SPEC-008-Pairwise-Alignment-Group.md)
+- Laboratory: [EX-003](../examples/EX-003-Multi-Space-Pairwise-Alignment-Lab.md)
 
 *Research status: candidate architecture, formal definitions and synthetic examples. Repository links to later assets are intentional placeholders pending their creation. Cross-repository conceptual references are not empirical validation.*

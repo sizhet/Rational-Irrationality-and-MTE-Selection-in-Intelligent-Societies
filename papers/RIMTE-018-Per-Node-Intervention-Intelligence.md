@@ -14,7 +14,7 @@ An Unaligned Group Differential Tree (UGDT) organizes common and differential re
 
 ![UGDT and node-level intervention organization](../figures/Fig-011-Unaligned-Group-Differential-Tree.png)
 
-*Figure 11 (planned repository asset). Structural organization and intervention intelligence at multiple granularities.*
+*Figure 11. Structural organization and intervention intelligence at multiple granularities.*
 
 ## 1. Research position
 
@@ -263,7 +263,7 @@ The central proposition is that a differential tree can organize not only differ
 
 - Previous: [RIMTE-017 — Unaligned Group Differential Trees](RIMTE-017-Unaligned-Group-Differential-Trees.md)
 - Next: [RIMTE-019 — Growing Alignment Method Learning](RIMTE-019-Growing-Alignment-Method-Learning.md)
-- Related planned specifications: SPEC-005 (Intervention Method and Execution Contract), SPEC-006 (MTE Qualification and Intervention Scoring), SPEC-010 (Shared Residual and Method Qualification), SPEC-011 (Unaligned Group Differential Tree), SPEC-012 (Growing Alignment Learning Loop).
-- Related planned extensions: EXT-005 (Weak Inheritance of Intervention Methods), EXT-006 (Offline Learning and Online Alignment), EXT-007 (Multi-Perspective Scoring with Uncertainty).
+- Related specifications: SPEC-005 (Intervention Method and Execution Contract), SPEC-006 (MTE Qualification and Intervention Scoring), SPEC-010 (Shared Residual and Method Qualification), SPEC-011 (Unaligned Group Differential Tree), SPEC-012 (Growing Alignment Learning Loop).
+- Related extensions: EXT-005 (Weak Inheritance of Intervention Methods), EXT-006 (Offline Learning and Online Alignment), EXT-007 (Multi-Perspective Scoring with Uncertainty).
 
 All cross-repository relationships and implementation contracts in this paper are research proposals. The laboratory uses synthetic values; no implementation, empirical benchmark or external literature verification was performed for this paper.

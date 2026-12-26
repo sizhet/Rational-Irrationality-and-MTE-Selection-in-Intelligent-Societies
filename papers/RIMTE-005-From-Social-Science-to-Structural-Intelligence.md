@@ -294,5 +294,5 @@ The following is a selective orientation bibliography, not a systematic or exhau
 
 - Previous: [RIMTE-004 — MTE Selection and Evolutionary Entry Thresholds](RIMTE-004-MTE-Selection-and-Evolutionary-Entry-Thresholds.md)
 - Next: [RIMTE-006 — Rational Space and Selection Space](RIMTE-006-Rational-Space-and-Selection-Space.md)
-- Planned companion: `research/BASELINES-AND-RELATED-WORK.md`
-- Planned anchor papers: RIMTE-011, RIMTE-013, RIMTE-015.
+- Companion: `research/BASELINES-AND-RELATED-WORK.md`
+- Anchor papers: RIMTE-011, RIMTE-013, RIMTE-015.

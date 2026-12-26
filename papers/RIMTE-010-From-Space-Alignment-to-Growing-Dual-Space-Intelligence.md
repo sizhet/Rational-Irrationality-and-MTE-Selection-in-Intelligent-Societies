@@ -13,7 +13,7 @@ Alignment between a Rational Space (RS) and a Selection Space (SS) is often trea
 
 ![Proposed growing dual-space intelligence and evolutionary freedom architecture](../figures/Fig-013-Growing-Dual-Space-Intelligence-and-Evolutionary-Freedom.png)
 
-*Figure 13. Planned illustration of the proposed architecture; the figure asset is to be produced separately.*
+*Figure 13. Illustration of the proposed architecture; the figure asset is to be produced separately.*
 
 ## 1. From a terminal answer to an evolving capability
 
@@ -253,7 +253,7 @@ Two-Ways CCC reveals where learning may be needed. MTE qualifies entry into feas
 - Previous: [RIMTE-009 — Active Intervention in Dual Spaces](RIMTE-009-Active-Intervention-in-Dual-Spaces.md).
 - Next: [RIMTE-011 — Dual-Residual Driven Space Alignment](RIMTE-011-Dual-Residual-Driven-Space-Alignment.md).
 - Related: RIMTE-006 through RIMTE-008 (representation, mapping and residuals); RIMTE-019 (method learning); RIMTE-020 (threshold debt and evolutionary freedom).
-- Planned engineering companions: SPEC-004, SPEC-005, SPEC-006, SPEC-012; EX-001, EX-002, EX-012; EXT-008.
+- Engineering companions: SPEC-004, SPEC-005, SPEC-006, SPEC-012; EX-001, EX-002, EX-012; EXT-008.
 - Related SI research directions: SISL, NCII, FIU, MET, EFI, DSMEI and BUSI. These are conceptual cross-research connections, not independently validated performance claims.
 
 All models, procedures and laboratory values in this paper are proposed research assets. Repository-wide terminology, cross-references and evidence status should be checked during release preparation.

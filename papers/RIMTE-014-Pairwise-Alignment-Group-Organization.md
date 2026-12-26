@@ -11,7 +11,7 @@ Pairwise Space Alignment (PSA, ALG-002) provides independently maintained alignm
 
 ![Fig-008 — Pairwise Space Alignment Architecture](../figures/Fig-008-Pairwise-Space-Alignment-Architecture.png)
 
-*Planned figure reference; the illustration is a separate repository asset.*
+*Figure reference; the illustration is a separate repository asset.*
 
 ## 1. From pairwise intelligence to group intelligence
 
@@ -283,7 +283,5 @@ The next paper defines ALG-003 in detail. The present architecture is a proposed
 - Previous: [RIMTE-013 — Pairwise Space Alignment](RIMTE-013-Pairwise-Space-Alignment.md)
 - Next: [RIMTE-015 — Unaligned AND of Pairwise Alignment Groups](RIMTE-015-Unaligned-AND-of-Pairwise-Alignment-Groups.md)
 - Related: [RIMTE-016 — Shared Residuals and Shared Intervention Intelligence](RIMTE-016-Shared-Residuals-and-Shared-Intervention-Intelligence.md)
-- Planned specification: [SPEC-008 — Pairwise Alignment Group](../specs/SPEC-008-Pairwise-Alignment-Group.md)
-- Planned laboratory: [EX-004 — Unaligned AND and Shared Method Lab](../examples/EX-004-Unaligned-AND-and-Shared-Method-Lab.md)
-
-Internal cross-references identify planned repository assets; their availability is not asserted by this draft.
+- Specification: [SPEC-008 — Pairwise Alignment Group](../specs/SPEC-008-Pairwise-Alignment-Group.md)
+- Laboratory: [EX-004 — Unaligned AND and Shared Method Lab](../examples/EX-004-Unaligned-AND-and-Shared-Method-Lab.md)

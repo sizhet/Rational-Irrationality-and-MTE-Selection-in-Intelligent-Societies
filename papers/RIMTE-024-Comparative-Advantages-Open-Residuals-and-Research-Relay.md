@@ -11,7 +11,7 @@ An intelligent society does not necessarily select the most rational solution it
 
 **Keywords:** Structural Intelligence; Minimal Threshold Evolution; dual-space alignment; Two-Ways CCC; Unaligned AND; method learning; threshold debt; MBA; Brain Unit Society Intelligence.
 
-> Figure reference (planned): [Fig-016 — BUSI Integration and Open Research Relay](../figures/Fig-016-BUSI-Integration-and-Open-Research-Relay.png). The figure is a conceptual architecture, not evidence of a deployed system.
+> Figure reference: [Fig-016 — BUSI Integration and Open Research Relay](../figures/Fig-016-BUSI-Integration-and-Open-Research-Relay.png). The figure is a conceptual architecture, not evidence of a deployed system.
 
 ## 1. The foundational contradiction and the research boundary
 
@@ -268,7 +268,7 @@ The research should remain open to the possibility that some proposed structures
 - Core algorithms: [RIMTE-011](RIMTE-011-Dual-Residual-Driven-Space-Alignment.md), [RIMTE-013](RIMTE-013-Pairwise-Space-Alignment.md), [RIMTE-015](RIMTE-015-Unaligned-AND-of-Pairwise-Alignment-Groups.md)
 - Learning and freedom: [RIMTE-019](RIMTE-019-Growing-Alignment-Method-Learning.md), [RIMTE-020](RIMTE-020-Threshold-Debt-Lock-In-and-Evolutionary-Freedom.md)
 - Application relays: [RIMTE-021](RIMTE-021-Structural-Intelligence-for-MBA-and-Management.md), [RIMTE-022](RIMTE-022-From-Management-Knowledge-to-AI-Native-Intelligence.md), [RIMTE-023](RIMTE-023-Brain-Unit-Societies-and-Growing-Organization-Intelligence.md)
-- Planned engineering specification: [SPEC-001](../specs/SPEC-001-Dual-Space-Representation.md)
-- Planned research assets: [Claims and Evidence](../research/CLAIMS-AND-EVIDENCE.md), [Benchmark and Evaluation Metrics](../research/BENCHMARK-AND-EVALUATION-METRICS.md), [Open Residuals and Relay](../research/OPEN-RESIDUALS-AND-RELAY.md), [Research High-Water Marks](../research/RESEARCH-HIGH-WATER-MARKS.md)
+- Engineering specification: [SPEC-001](../specs/SPEC-001-Dual-Space-Representation.md)
+- Research assets: [Claims and Evidence](../research/CLAIMS-AND-EVIDENCE.md), [Benchmark and Evaluation Metrics](../research/BENCHMARK-AND-EVALUATION-METRICS.md), [Open Residuals and Relay](../research/OPEN-RESIDUALS-AND-RELAY.md), [Research High-Water Marks](../research/RESEARCH-HIGH-WATER-MARKS.md)
 - Planned joint relay: [Relay Challenges for MBA and AI Engineers](../relay/RELAY-CHALLENGES-FOR-MBA-AND-AI-ENGINEERS.md)
 

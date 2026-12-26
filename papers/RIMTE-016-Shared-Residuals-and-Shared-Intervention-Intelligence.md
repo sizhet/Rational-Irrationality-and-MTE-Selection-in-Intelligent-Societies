@@ -11,9 +11,7 @@ Unaligned AND (UA-AND) discovers qualified common residuals among pairwise align
 
 **Keywords:** Structural Intelligence, Shared Residual, Residual-Level CCC, Unaligned AND, Shared Intervention Intelligence, MTE, Method Learning, Weak Inheritance, Brain Unit Society.
 
-![Planned Figure 010 — Shared residuals and shared intervention methods](../figures/Fig-010-Shared-Residuals-and-Shared-Intervention-Methods.png)
-
-*Figure 010. Proposed architecture; figure asset is planned for the repository's figure-generation phase.*
+![Figure 010 — Shared residuals and shared intervention methods](../figures/Fig-010-Shared-Residuals-and-Shared-Intervention-Methods.png)
 
 ## 1. From common computation to common intelligence production
 
@@ -280,6 +278,6 @@ For MBA researchers, the relay is to identify repeated organizational problems, 
 
 - Previous: [RIMTE-015 — Unaligned AND of Pairwise Alignment Groups](RIMTE-015-Unaligned-AND-of-Pairwise-Alignment-Groups.md)
 - Next: [RIMTE-017 — Unaligned Group Differential Trees](RIMTE-017-Unaligned-Group-Differential-Trees.md)
-- Planned specification: [SPEC-010 — Shared Residual and Method Qualification](../specs/SPEC-010-Shared-Residual-and-Method-Qualification.md)
-- Planned laboratory: [EX-004 — Unaligned AND and Shared Method Lab](../examples/EX-004-Unaligned-AND-and-Shared-Method-Lab.md)
+- Specification: [SPEC-010 — Shared Residual and Method Qualification](../specs/SPEC-010-Shared-Residual-and-Method-Qualification.md)
+- Laboratory: [EX-004 — Unaligned AND and Shared Method Lab](../examples/EX-004-Unaligned-AND-and-Shared-Method-Lab.md)
 - Related SI research directions: NCII, FIU, MET, SISL, EFI, DSMEI and BUSI. These are conceptual research connections, not claims of independently validated implementations.

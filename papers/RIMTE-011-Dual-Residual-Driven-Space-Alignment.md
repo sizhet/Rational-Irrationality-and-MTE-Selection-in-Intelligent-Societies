@@ -11,7 +11,7 @@ Dual-Residual Driven Space Alignment (DRDSA) is a proposed Structural Intelligen
 
 ![Fig-006 — Dual-Residual Driven Space Alignment](../figures/Fig-006-Dual-Residual-Driven-Space-Alignment.png)
 
-*Figure 006: planned illustration of the candidate algorithm; the figure is a repository asset to be produced separately.*
+*Figure 006: Illustration of the candidate algorithm; the figure is a repository asset to be produced separately.*
 
 ## 1. From comparison to active alignment
 
@@ -286,4 +286,4 @@ The guiding principle is to learn methods through which rationality and reality 
 - Companion laboratory: [EX-001 — Minimal Dual-Space Alignment Lab](../examples/EX-001-Minimal-Dual-Space-Alignment-Lab.md)
 - Companion laboratory: [EX-002 — Active Intervention and MTE Path Lab](../examples/EX-002-Active-Intervention-and-MTE-Path-Lab.md)
 
-*Repository links refer to the planned v0.1.0 structure; companion assets may not yet exist. This paper is a research design, not a validated implementation.*
+*Repository links refer to the v0.1.0 structure; companion assets may not yet exist. This paper is a research design, not a validated implementation.*

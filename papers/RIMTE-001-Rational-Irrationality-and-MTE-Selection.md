@@ -288,5 +288,3 @@ The following works provide conceptual background; this list is not an exhaustiv
 - Management and AI-native intelligence: RIMTE-021–023.
 - Validation: `../research/MVP-VALIDATION-ROADMAP.md`.
 - Open relay: `../relay/RELAY-CHALLENGES-FOR-MBA-AND-AI-ENGINEERS.md`.
-
-*Repository development note: referenced companion assets and figures are planned for subsequent generation in v0.1.0.*

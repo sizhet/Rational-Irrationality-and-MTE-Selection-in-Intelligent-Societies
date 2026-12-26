@@ -88,7 +88,7 @@ A minimal comparison contract records the perspective identifier, mapping versio
 
 ![Optimality and Adoptability Separation](../figures/Fig-002-Optimality-and-Adoptability-Separation.png)
 
-*Figure 002 (planned). Conceptual separation between rational evaluation, feasible selection, and transition thresholds. The illustration is not empirical evidence.*
+*Figure 002. Conceptual separation between rational evaluation, feasible selection, and transition thresholds. The illustration is not empirical evidence.*
 
 ## 5. Two-Ways CCC and directional residuals
 
@@ -256,5 +256,3 @@ The following foundational works are provided as orientation; bibliographic deta
 - Structural foundation: [RIMTE-006](RIMTE-006-Rational-Space-and-Selection-Space.md), [RIMTE-008](RIMTE-008-Two-Ways-CCC-and-Dual-Residuals.md)
 - Anchor papers: [RIMTE-011](RIMTE-011-Dual-Residual-Driven-Space-Alignment.md), [RIMTE-013](RIMTE-013-Pairwise-Space-Alignment.md), [RIMTE-015](RIMTE-015-Unaligned-AND-of-Pairwise-Alignment-Groups.md)
 - Validation: [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)
-
-Forward references are planned repository assets and may not yet exist during manuscript generation.

@@ -21,7 +21,7 @@ Two-Ways CCC is used here as a structural comparison primitive that preserves co
 
 ![Fig-004 — Two-Ways CCC and Dual Residuals](../figures/Fig-004-Two-Ways-CCC-and-Dual-Residuals.png)
 
-*Planned figure: qualified perspective mapping, common structure, two directional residuals, independent intervention responsibilities, and feedback into both spaces. The figure is a proposed architecture, not an experimental result.*
+*Figure: qualified perspective mapping, common structure, two directional residuals, independent intervention responsibilities, and feedback into both spaces. The figure is a proposed architecture, not an experimental result.*
 
 ## 2. Comparison prerequisites
 
@@ -330,8 +330,6 @@ The research direction is not universal agreement, but growing dual-space intell
 
 ## Research connections and navigation
 
-The following are internal research connections and planned repository documents, not claims of external validation:
-
 - [RIMTE-006 — Rational Space and Selection Space](RIMTE-006-Rational-Space-and-Selection-Space.md)
 - [RIMTE-007 — Cross-Space Perspective Mapping](RIMTE-007-Cross-Space-Perspective-Mapping.md)
 - [RIMTE-009 — Active Intervention in Dual Spaces](RIMTE-009-Active-Intervention-in-Dual-Spaces.md)
@@ -340,4 +338,4 @@ The following are internal research connections and planned repository documents
 - [RIMTE-015 — Unaligned AND of Pairwise Alignment Groups](RIMTE-015-Unaligned-AND-of-Pairwise-Alignment-Groups.md)
 - [SPEC-003 — CCC and Dual Residual Representation](../specs/SPEC-003-CCC-and-Dual-Residual-Representation.md)
 
-**Evidence status:** All formal representations, algorithms, complexity conditions, and laboratory scenarios in this paper are proposed designs or analytical illustrations. No implementation benchmark or empirical validation has been performed for this paper. Forward references and the planned figure are to be completed and checked during repository assembly.
+**Evidence status:** All formal representations, algorithms, complexity conditions, and laboratory scenarios in this paper are proposed designs or analytical illustrations. No implementation benchmark or empirical validation has been performed for this paper. 

@@ -11,7 +11,7 @@ Independent pairwise alignment produces valuable local intelligence but can repe
 
 ![Proposed UA-AND architecture](../figures/Fig-009-Unaligned-AND-of-Pairwise-Alignment-Groups.png)
 
-*Figure 9. Planned illustration: qualified pairwise residuals, cross-pair mapping, strict AND, subgroup localization, and downstream intervention qualification. The figure is a conceptual architecture, not empirical evidence.*
+*Figure 9. Illustration: qualified pairwise residuals, cross-pair mapping, strict AND, subgroup localization, and downstream intervention qualification. The figure is a conceptual architecture, not empirical evidence.*
 
 ## 1. Research position
 
@@ -281,8 +281,8 @@ The long-term objective is to learn how to create better feasible cooperation pa
 - Previous: [RIMTE-014 — Pairwise Alignment Group Organization](RIMTE-014-Pairwise-Alignment-Group-Organization.md)
 - Next: [RIMTE-016 — Shared Residuals and Shared Intervention Intelligence](RIMTE-016-Shared-Residuals-and-Shared-Intervention-Intelligence.md)
 - Companion: [RIMTE-013 — Pairwise Space Alignment](RIMTE-013-Pairwise-Space-Alignment.md)
-- Planned specifications: [SPEC-009](../specs/SPEC-009-Unaligned-AND-Operator.md), [SPEC-010](../specs/SPEC-010-Shared-Residual-and-Method-Qualification.md)
-- Planned laboratory: [EX-004](../examples/EX-004-Unaligned-AND-and-Shared-Method-Lab.md)
-- Planned extension: [EXT-001](../extensions/EXT-001-From-Strict-AND-to-Multi-Granularity-CCC.md)
+- Specifications: [SPEC-009](../specs/SPEC-009-Unaligned-AND-Operator.md), [SPEC-010](../specs/SPEC-010-Shared-Residual-and-Method-Qualification.md)
+- Laboratory: [EX-004](../examples/EX-004-Unaligned-AND-and-Shared-Method-Lab.md)
+- Extension: [EXT-001](../extensions/EXT-001-From-Strict-AND-to-Multi-Granularity-CCC.md)
 
-The finite-set intersection and inverted-index techniques are established computational primitives. The proposed contribution is their qualification-aware organization around directional residuals, active intervention and growing method intelligence. Comparative novelty and empirical advantages remain open research questions. Repository links to later assets are planned references for the v0.1.0 release.
+The finite-set intersection and inverted-index techniques are established computational primitives. The proposed contribution is their qualification-aware organization around directional residuals, active intervention and growing method intelligence. Comparative novelty and empirical advantages remain open research questions. 

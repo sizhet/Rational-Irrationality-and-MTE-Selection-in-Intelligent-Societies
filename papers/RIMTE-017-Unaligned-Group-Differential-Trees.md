@@ -10,7 +10,7 @@ Pairwise Space Alignment (PSA) preserves the independent alignment intelligence 
 
 ![Proposed Unaligned Group Differential Tree architecture](../figures/Fig-011-Unaligned-Group-Differential-Tree.png)
 
-*Figure 11 (planned): full-group common residuals, subgroup increments, local residuals, and node-level intervention intelligence. The figure is a conceptual architecture, not experimental evidence.*
+*Figure 11: full-group common residuals, subgroup increments, local residuals, and node-level intervention intelligence. The figure is a conceptual architecture, not experimental evidence.*
 
 ## 1. From a computed commonality to a growing structure
 
@@ -232,7 +232,7 @@ The following illustrative record uses references rather than duplicating author
 }
 ```
 
-A production implementation should define version compatibility, evidence expiry, authorization, idempotent updates, and transactional consistency. The planned SPEC-011 provides the detailed contract; SPEC-007 through SPEC-010 supply the upstream record and operator definitions.
+A production implementation should define version compatibility, evidence expiry, authorization, idempotent updates, and transactional consistency. SPEC-011 provides the detailed contract; SPEC-007 through SPEC-010 supply the upstream record and operator definitions.
 
 ## 14. Validation roadmap
 
@@ -278,5 +278,5 @@ The tree is not a mechanism for forcing uniformity. It preserves local differenc
 - Previous: [RIMTE-016 — Shared Residuals and Shared Intervention Intelligence](RIMTE-016-Shared-Residuals-and-Shared-Intervention-Intelligence.md)
 - Foundations: [RIMTE-013 — Pairwise Space Alignment](RIMTE-013-Pairwise-Space-Alignment.md), [RIMTE-014 — Pairwise Alignment Group Organization](RIMTE-014-Pairwise-Alignment-Group-Organization.md), [RIMTE-015 — Unaligned AND](RIMTE-015-Unaligned-AND-of-Pairwise-Alignment-Groups.md)
 - Next: [RIMTE-018 — Per-Node Intervention Intelligence](RIMTE-018-Per-Node-Intervention-Intelligence.md)
-- Planned specification: [SPEC-011 — Unaligned Group Differential Tree](../specs/SPEC-011-Unaligned-Group-Differential-Tree.md)
-- Planned laboratory: [EX-004 — Unaligned AND and Shared Method Lab](../examples/EX-004-Unaligned-AND-and-Shared-Method-Lab.md)
+- Specification: [SPEC-011 — Unaligned Group Differential Tree](../specs/SPEC-011-Unaligned-Group-Differential-Tree.md)
+- Laboratory: [EX-004 — Unaligned AND and Shared Method Lab](../examples/EX-004-Unaligned-AND-and-Shared-Method-Lab.md)

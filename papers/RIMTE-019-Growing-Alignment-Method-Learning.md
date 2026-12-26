@@ -10,9 +10,9 @@ The preceding RIMTE-SI papers establish three composable algorithms: Dual-Residu
 
 **Keywords:** Structural Intelligence; Method Learning; MTE; dual residuals; Two-Ways CCC; UGDT; weak inheritance; collective learning; evolutionary freedom.
 
-![Planned architecture of growing alignment method learning](../figures/Fig-012-Growing-Alignment-Method-Learning.png)
+![Architecture of growing alignment method learning](../figures/Fig-012-Growing-Alignment-Method-Learning.png)
 
-*Figure 12. Planned illustration: the three alignment algorithms, independent method-generation, execution and verification responsibilities, and multi-granularity learning feedback. The figure is a conceptual architecture, not an experimental result.*
+*Figure 12. Illustration: the three alignment algorithms, independent method-generation, execution and verification responsibilities, and multi-granularity learning feedback. The figure is a conceptual architecture, not an experimental result.*
 
 ## 1. From Alignment Computation to Alignment Method Intelligence
 
@@ -318,6 +318,6 @@ The system should preserve common structure, learn where differences matter, tra
 - [RIMTE-017 — UGDT](RIMTE-017-Unaligned-Group-Differential-Trees.md)
 - [RIMTE-018 — Per-Node Intervention Intelligence](RIMTE-018-Per-Node-Intervention-Intelligence.md)
 - [RIMTE-020 — Threshold Debt, Lock-In, and Evolutionary Freedom](RIMTE-020-Threshold-Debt-Lock-In-and-Evolutionary-Freedom.md)
-- [SPEC-012 — Growing Alignment Learning Loop](../specs/SPEC-012-Growing-Alignment-Learning-Loop.md) (planned)
-- [EXT-005 — Weak Inheritance of Intervention Methods](../extensions/EXT-005-Weak-Inheritance-of-Intervention-Methods.md) (planned)
-- [EXT-008 — Open-Ended Evolution of Alignment Intelligence](../extensions/EXT-008-Open-Ended-Evolution-of-Alignment-Intelligence.md) (planned)
+- [SPEC-012 — Growing Alignment Learning Loop](../specs/SPEC-012-Growing-Alignment-Learning-Loop.md) 
+- [EXT-005 — Weak Inheritance of Intervention Methods](../extensions/EXT-005-Weak-Inheritance-of-Intervention-Methods.md) 
+- [EXT-008 — Open-Ended Evolution of Alignment Intelligence](../extensions/EXT-008-Open-Ended-Evolution-of-Alignment-Intelligence.md) 
