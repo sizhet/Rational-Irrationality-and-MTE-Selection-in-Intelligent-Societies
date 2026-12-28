@@ -1,202 +1,123 @@
-# RIMTE-SI — v0.1.0 Release Notes
+# RIMTE-SI v0.1.0 — Initial Research Release
 
-## Rational Irrationality and MTE Selection in Intelligent Societies
+**Rational Irrationality and MTE Selection in Intelligent Societies (RIMTE-SI)**
 
 *From Heterogeneous Rationality and Collective Acceptance Thresholds to Dual-Space Alignment, Active Intervention, and Growing Society Intelligence*
 
-**Version:** v0.1.0  
-**Release status:** Initial research release candidate; publish after repository verification.  
-**Repository:** [Rational-Irrationality-and-MTE-Selection-in-Intelligent-Societies](https://github.com/sizhet/Rational-Irrationality-and-MTE-Selection-in-Intelligent-Societies)
+**Research family:** Structural Intelligence (SI)  
+**License:** Apache-2.0  
+**Release scope:** Research framework, engineering specifications, synthetic reference laboratories and open research relay.
 
-## 1. Research motivation
+## Why this research?
 
-Why do intelligent societies sometimes adopt decisions that are individually understandable and collectively feasible, yet fall short of a more rational alternative? Why can an apparently superior method fail to enter practice while a less ambitious method becomes widely adopted?
+The rationally preferable solution and the solution that can actually be adopted are not necessarily the same. Individual decisions that are reasonable under local constraints can produce collectively undesirable outcomes. Conversely, apparent irrationality can reveal knowledge, resources, legitimate preferences, or conditions missing from the original rational model.
 
-RIMTE-SI investigates these questions through Structural Intelligence (SI) and Minimal Threshold Evolution (MTE). Its central hypothesis is that threshold-qualified adoption can precede optimization in heterogeneous societies. This is not a universal law of social behavior, a justification of irrational decisions, or a claim that collective acceptance establishes legitimacy.
-
-The research separates rational optimality from practical adoptability and investigates how both can evolve through qualified structural intervention. It moves from explaining discrepancies to constructing methods that can discover, diagnose, and address them.
+RIMTE-SI investigates a conditional hypothesis: **Minimal Threshold Evolution (MTE) selection can precede optimal selection**. Rather than merely explaining the gap between rational desirability and practical adoptability, the framework asks how intelligent societies can express that gap, localize its causes, discover qualified interventions, and learn methods by which both spaces can grow.
 
 > Do not require reality to submit to rationality, nor rationality to surrender to reality. Learn the methods by which both can grow together.
 
-## 2. What is new in v0.1.0
+MTE means **Minimal Threshold Evolution**, distinct from MET (Method Evolution and Transfer). Viable entry does not establish optimality, legitimacy or long-term viability.
 
-The initial research framework is organized around one foundational separation, two independently evolving spaces, three composable core algorithms, one growing method-learning architecture, and two open research relays.
+## Research highlights
 
-### Two independently evolving intelligence spaces
+### Two independently evolving spaces
 
-- **Rational Space (RS):** objectives, knowledge, candidate methods, perspectives, evidence, constraints, and evaluation.
-- **Selection Space (SS):** acceptance, capabilities, resources, thresholds, dependencies, governance, and history.
+Rational Space (RS) expresses objectives, knowledge, candidate methods, perspectives and evaluation. Selection Space (SS) expresses acceptance, capabilities, resources, thresholds, dependencies and governance. Qualified cross-space mappings, Two-Ways CCC and directional residuals help expose both unsupported rational proposals and situated knowledge not yet considered by the rational model.
 
-The spaces are relational roles, not fixed social classes. A Brain Unit can maintain both. Neither space is presumed complete or infallible.
+Neither space is intrinsically superior. Unknown evidence is not confirmed alignment or unalignment. The objective is not forced convergence.
 
-Qualified perspective mapping enables Two-Ways CCC and directional residual discovery. Unknown evidence is not treated as confirmed misalignment. Positive commonality and predicate alignment are distinct concepts.
+### Three composable structural algorithms
 
-### Four families of active intervention
-
-| Family | Responsibility |
-|---|---|
-| RSI — Rational Space Intervention | Improve objectives, evidence, models, or candidate methods. |
-| SSI — Selection Space Intervention | Improve feasible capabilities or remove legitimate implementation barriers. |
-| CST — Cross-Space Translation | Improve qualified semantic and operational correspondence. |
-| ISG — Intermediate Structure Generation | Construct viable intermediate states and transition paths. |
-
-Residual direction is a localization signal, not a causal diagnosis. Intervention selection requires evidence, applicability checks, mandatory constraints, and independent verification. Method qualification does not grant execution authority.
-
-## 3. Three composable core algorithms
-
-| Algorithm | Primary responsibility | Research entry |
+| ID | Candidate algorithm | Research responsibility |
 |---|---|---|
-| ALG-001 — DRDSA | Dual-Residual Driven Space Alignment: localize, diagnose, qualify, intervene, verify, and learn. | [RIMTE-011](papers/RIMTE-011-Dual-Residual-Driven-Space-Alignment.md) |
-| ALG-002 — PSA | Pairwise Space Alignment: organize persistent, versioned comparison records and their dependencies. | [RIMTE-013](papers/RIMTE-013-Pairwise-Space-Alignment.md) |
-| ALG-003 — UA-AND | Unaligned AND: discover confirmed shared residuals across qualified pairwise alignment groups. | [RIMTE-015](papers/RIMTE-015-Unaligned-AND-of-Pairwise-Alignment-Groups.md) |
+| ALG-001 | [Dual-Residual Driven Space Alignment (DRDSA)](https://github.com/sizhet/Rational-Irrationality-and-MTE-Selection-in-Intelligent-Societies/blob/v0.1.0/papers/RIMTE-011-Dual-Residual-Driven-Space-Alignment.md) | Localize residuals, diagnose causes, generate and qualify interventions, verify outcomes |
+| ALG-002 | [Pairwise Space Alignment (PSA)](https://github.com/sizhet/Rational-Irrationality-and-MTE-Selection-in-Intelligent-Societies/blob/v0.1.0/papers/RIMTE-013-Pairwise-Space-Alignment.md) | Organize versioned Pairwise Alignment Records (PARs), Pairwise Alignment Groups (PAGs) and dependencies |
+| ALG-003 | [Unaligned AND (UA-AND)](https://github.com/sizhet/Rational-Irrationality-and-MTE-Selection-in-Intelligent-Societies/blob/v0.1.0/papers/RIMTE-015-Unaligned-AND-of-Pairwise-Alignment-Groups.md) | Discover confirmed common unaligned residuals across qualified nonempty record groups |
 
-These algorithms are composable responsibilities rather than a mandatory linear pipeline. Pairwise Alignment Records (PARs) and Pairwise Alignment Groups (PAGs) support persistent organization and incremental investigation.
+Unaligned Group Differential Trees (UGDTs) organize subgroup commonality, edge-relative differences and per-node intervention intelligence. Shared residuals, shared causes, shared methods and collective execution feasibility are distinct qualification responsibilities.
 
-For a nonempty qualified group G under a fixed comparison contract c, let U_i(c) denote the confirmed unaligned residual set of member i. The strict common residual set is:
+Four families of active intervention—RSI (Rational Space Intervention), SSI (Selection Space Intervention), CST (Cross-Space Translation) and ISG (Intermediate Structure Generation)—support candidate paths for substantive change. Mandatory gates precede scoring; authorization, execution and independent verification remain separate.
 
-`C(G,c) = intersection of U_i(c) for all i in G.`
+### Growing method intelligence and evolutionary freedom
 
-For a nonempty subgroup H contained in G, `C(G,c)` is a subset of `C(H,c)`. The edge-relative differential `D(H|G,c) = C(H,c) - C(G,c)` supports exact reconstruction by union under the same contract and snapshots.
+[Growing Alignment Method Learning (GAML)](https://github.com/sizhet/Rational-Irrationality-and-MTE-Selection-in-Intelligent-Societies/blob/v0.1.0/papers/RIMTE-019-Growing-Alignment-Method-Learning.md) connects learning to align, learning to intervene, and learning to learn alignment methods. Versioned method assets, applicability conditions, execution and verification contracts, conditional inheritance, counterexamples and controlled proliferation support research into reusable and growing intelligence.
 
-These conditional set properties motivate the **Unaligned Group Differential Tree (UGDT)**. Overlapping groups may require a graph representation with edge-relative differentials. Neither the tree nor the graph constitutes an authority hierarchy.
+The proposed architecture tracks five independently evolving objects: RS, SS, qualified CCC, mapping intelligence and intervention method intelligence. [Threshold debt and evolutionary freedom](https://github.com/sizhet/Rational-Irrationality-and-MTE-Selection-in-Intelligent-Societies/blob/v0.1.0/papers/RIMTE-020-Threshold-Debt-Lock-In-and-Evolutionary-Freedom.md) extend the research from immediate entry to future alternatives, portability, reversibility and legitimate exit. Method inheritance does not convey authority.
 
-## 4. A small example with important boundaries
+## From MBA cases to autonomous Brain Unit societies
 
-The following synthetic fixture illustrates collective residual discovery.
+The repository investigates a transition from **AI for Management** to **Management Intelligence as AI**: not only producing recommendations, but representing, qualifying, transferring and revising management methods themselves.
 
-| Qualified predicate | A | B | C | D |
-|---|---|---|---|---|
-| Certified compute | U | U | U | U |
-| Compatible interface | U | A | U | ? |
-| Evidence controls | A | U | A | U |
+The K0–K5 educational model connects narrative knowledge, structural expression, method proposals, operational qualification, independent verification and growing Management Method Assets (MMAs). Strategy, marketing, human resources, organizational change, supply chains, finance, negotiation and innovation provide eight application domains. The suggested teaching pattern is Story + Rules + Algorithm + Verification + Relay Questions.
 
-A = aligned; U = confirmed unaligned; ? = unknown.
+RIMTE-SI complements [Dual-System Mountain-Echo Intelligence (DSMEI)](https://github.com/sizhet/Dual-System-Mountain-Echo-Intelligence) in cross-system interaction and [Brain Unit Society Intelligence (BUSI)](https://github.com/sizhet/Brain-Unit-Society-Intelligence) in autonomous cooperation and organization. Caller-side mapping, progressive handshaking through Digital Handshaking Profiles, independent coalition qualification and structural contracts are candidate interfaces, not evidence of completed system interoperability.
 
-The full group shares the compute residual. Subgroup AC additionally shares the interface residual, while BD additionally shares the evidence-control residual. D's unknown interface status does not qualify as a confirmed residual.
+**Shared intelligence is not shared authority.** An alignment record group is not a voluntary coalition, and a coalition is not necessarily an organization. Cooperation requires independent consent, authority, collective feasibility and legitimate exit.
 
-Suppose A and C each need certified compute capacity, with concurrent demands of 6 and 5 units. A service with capacity 10 can satisfy either demand separately but cannot satisfy both simultaneously. The joint shortfall is 1 unit.
+## Research assets in v0.1.0
 
-This illustrates four independent responsibilities:
-
-1. Discover shared residuals.
-2. Diagnose causes with evidence.
-3. Qualify reusable methods for each intended participant.
-4. Independently qualify collective execution, including resource constraints and authorization.
-
-A shared residual does not imply a shared cause, a shared method, or feasible collective execution. Knowledge and method sharing may remain valuable even when joint execution is blocked.
-
-## 5. From alignment to growing method intelligence
-
-Growing Alignment Method Learning (GAML) introduces three mutually reinforcing learning levels:
-
-- Learning to Align: mapping, localization, comparison, and residual discovery.
-- Learning to Intervene: diagnosis, method retrieval, adaptation, qualification, and verification.
-- Learning to Learn Alignment Methods: abstraction, weak inheritance, controlled proliferation, and learning-control improvement.
-
-Per-Node Intervention Intelligence attaches reusable method intelligence to structural localization points. Intervention Method Assets (IMAs) preserve applicability envelopes, execution and verification contracts, provenance, negative evidence, and learning history.
-
-The proposed architecture separates method generation, execution, and verification. Weak inheritance transfers candidate intelligence, not automatic validity or authority. Offline abstraction and online dispatch are complementary responsibilities whose total costs must be measured.
-
-## 6. MTE entry and evolutionary freedom
-
-A feasible entry step is not necessarily a satisfactory final state. RIMTE-SI investigates intermediate structures that make valuable transitions possible without silently transferring burdens into the future.
-
-Threshold Debt records deferred or transferred burdens associated with crossing an adoption threshold. Mandatory safety, rights, and authorization gates cannot be deferred as debt. Lock-in, reversibility, exit options, portability, independent exploration, and objective revision are explicit research concerns.
-
-The aim is qualified growth of commonality and feasible cooperation, not alignment at any cost. Legitimate disagreement and refusal remain valid outcomes.
-
-## 7. Research and engineering assets
-
-The planned v0.1.0 repository inventory is:
-
-| Category | Planned count |
+| Asset family | Count |
 |---|---:|
-| Papers | 24 |
-| Specifications | 12 |
-| Examples | 12 |
-| Extensions | 8 |
-| Registry | 6 |
-| Research | 8 |
-| Discussions | 4 |
-| Implementation guidance | 1 |
-| Relay documents | 2 |
-| Root and release texts | 14 |
-| **Core texts** | **91** |
-| Figures | 16 |
+| Research papers / candidate engineering specifications | 24 / 12 |
+| Reference laboratories / research extensions | 12 / 8 |
+| Registry assets / core research documents | 6 / 8 |
+| Discussions / implementation guide / relay documents | 4 / 1 / 2 |
+| Root core texts, including citation and archival metadata | 12 |
+| **Core text and metadata assets** | **89** |
+| Research figures | 16 |
 | License and ResearchGate overview PDF | 2 |
-| **Total planned files** | **109** |
+| Supporting Git ignore and DBM-SI series navigation files | 3 |
+| **Files in the reviewed source snapshot** | **110** |
 
-These are target inventory counts, not a verified manifest. The release maintainer should confirm actual files, figure availability, links, and metadata before publishing the tag.
+This inventory refers to the source ZIP reviewed on 2026-12-26. The replacement assets preserve canonical paths. The GitHub release description and ResearchGate description are separate publication-side documents; if both are tracked as additional files, the source inventory becomes 112 assuming no other changes. See [CHANGELOG](https://github.com/sizhet/Rational-Irrationality-and-MTE-Selection-in-Intelligent-Societies/blob/v0.1.0/CHANGELOG.md) for the precise review scope.
 
-## 8. Getting started
+## Release-preparation improvements and checks
 
-- [README](README.md): overall architecture and reading paths.
-- [ABSTRACT](ABSTRACT.md): academic research summary.
-- [EXECUTIVE-SUMMARY](EXECUTIVE-SUMMARY.md): research and engineering significance.
-- [QUICKSTART](QUICKSTART.md): lightweight reference laboratory.
-- [RESEARCH-COMPASS](RESEARCH-COMPASS.md): high-water marks and future research priorities.
-- [GLOSSARY](GLOSSARY.md): terminology and semantic guardrails.
-- [Implementation guide](implementation/README.md): proposed modular implementation route.
-- [Figure index](FIGURE-INDEX.md): planned visual architecture and insertion guidance.
+Before publication, the following semantic and asset-consistency corrections were prepared:
 
-Begin with the finite-set reference laboratory before introducing external models, databases, or distributed execution. The reference examples are synthetic demonstrations, not evidence of production readiness.
+- Regenerated **all sixteen figures** (11 P0 corrections and 5 P1 improvements), including exact finite-set CCC, strict UA-AND, independent collective feasibility, GAML learning responsibilities, and the separation of qualification from execution authority.
+- Standardized the figure collection at 1920 × 1350 pixels. The regenerated PNGs total approximately 2.08 MB, down from 31.77 MB, with every figure below 300 KB.
+- Reconciled the machine-readable registry: 242 primary records, 82 supplementary rows and 17 semantic relationships; all five authoritative source SHA-256 digests match the reviewed Markdown sources.
+- Updated citation and Zenodo metadata, root README, Figure Index and Changelog; regenerated the nine-page ResearchGate overview.
 
-## 9. Comparative validation and evidence status
+**Recorded reference checks:** 38/38 standalone Python blocks from the reviewed ZIP, including all 12 example laboratories, executed successfully with Python 3.12.16. The original snapshot had 515 relative Markdown link occurrences outside fenced code and no missing targets. All sixteen replacement PNGs were individually checked for readability. These checks refer to the reviewed source snapshot and prepared replacement assets, not an integrated implementation or a completed empirical study.
 
-The proposed engineering roadmap progresses from E0 (typed representations) through E1 (DRDSA), E2 (persistent PSA), E3 (strict UA-AND), E4 (UGDT and per-node intelligence), E5 (method learning), and E6 (temporal and collective feasibility).
+## Start here
 
-Comparative research should include competent baselines:
+- [Research overview (README)](https://github.com/sizhet/Rational-Irrationality-and-MTE-Selection-in-Intelligent-Societies/blob/v0.1.0/README.md) and [Executive Summary](https://github.com/sizhet/Rational-Irrationality-and-MTE-Selection-in-Intelligent-Societies/blob/v0.1.0/EXECUTIVE-SUMMARY.md)
+- [Quickstart](https://github.com/sizhet/Rational-Irrationality-and-MTE-Selection-in-Intelligent-Societies/blob/v0.1.0/QUICKSTART.md) and [Implementation guide](https://github.com/sizhet/Rational-Irrationality-and-MTE-Selection-in-Intelligent-Societies/blob/v0.1.0/implementation/README.md)
+- [Research Compass](https://github.com/sizhet/Rational-Irrationality-and-MTE-Selection-in-Intelligent-Societies/blob/v0.1.0/RESEARCH-COMPASS.md), [Glossary](https://github.com/sizhet/Rational-Irrationality-and-MTE-Selection-in-Intelligent-Societies/blob/v0.1.0/GLOSSARY.md) and [Figure Index](https://github.com/sizhet/Rational-Irrationality-and-MTE-Selection-in-Intelligent-Societies/blob/v0.1.0/FIGURE-INDEX.md)
+- [Minimal dual-space alignment lab](https://github.com/sizhet/Rational-Irrationality-and-MTE-Selection-in-Intelligent-Societies/blob/v0.1.0/examples/EX-001-Minimal-Dual-Space-Alignment-Lab.md), [shared-method lab](https://github.com/sizhet/Rational-Irrationality-and-MTE-Selection-in-Intelligent-Societies/blob/v0.1.0/examples/EX-004-Unaligned-AND-and-Shared-Method-Lab.md) and [MBA case-to-intelligence lab](https://github.com/sizhet/Rational-Irrationality-and-MTE-Selection-in-Intelligent-Societies/blob/v0.1.0/examples/EX-012-From-MBA-Case-to-Self-Evolving-AI-System.md)
+- [ResearchGate overview (PDF)](https://github.com/sizhet/Rational-Irrationality-and-MTE-Selection-in-Intelligent-Societies/blob/v0.1.0/RIMTE-SI-v0.1.0-ResearchGate-Overview.pdf)
+- [MVP validation roadmap](https://github.com/sizhet/Rational-Irrationality-and-MTE-Selection-in-Intelligent-Societies/blob/v0.1.0/research/MVP-VALIDATION-ROADMAP.md) and [benchmark and evaluation metrics](https://github.com/sizhet/Rational-Irrationality-and-MTE-Selection-in-Intelligent-Societies/blob/v0.1.0/research/BENCHMARK-AND-EVALUATION-METRICS.md)
 
-| Baseline | Approach |
-|---|---|
-| G0 | Global Re-Optimization |
-| G1 | Independent Pairwise Matching |
-| G2 | Dual-Residual Driven Alignment |
-| G3 | Pairwise Alignment + Unaligned AND |
-| G4 | Growing Alignment Method Learning |
+## Open research relay
 
-Evaluate alignment quality, computational economy, intervention economy, method reuse, collective feasibility, evolutionary freedom, and learning efficiency. Include representation, mapping, qualification, indexing, coordination, verification, maintenance, and recovery costs. Use held-out tasks and preserve counterexamples and negative outcomes.
+We invite two complementary communities to extend, challenge and independently validate the research:
 
-The initial release proposes a research architecture and conditional mathematical properties. It does not establish empirical superiority, autonomous self-evolution, educational effectiveness, or production-scale performance. A conventional solver may outperform the proposed architecture on small stable tasks.
+- **MBA / Management Science:** provide well-grounded cases, stakeholder perspectives, operational constraints, competing diagnoses, verifiable outcomes and transferable management methods.
+- **SI / AI Engineering:** build small deterministic reference kernels, mapping and record contracts, strict group operators, versioned method assets, strong baselines, and independently reproducible tests.
 
-See [claims and evidence](research/CLAIMS-AND-EVIDENCE.md), [testable hypotheses](research/TESTABLE-HYPOTHESES.md), [benchmark metrics](research/BENCHMARK-AND-EVALUATION-METRICS.md), and [MVP roadmap](research/MVP-VALIDATION-ROADMAP.md).
+A failed transfer, a counterexample, a stronger competing method or a simpler implementation can be a valuable contribution. Researchers need not endorse the whole framework. The E0–E6 roadmap and G0–G4 comparisons are proposed validation milestones, not completed capabilities or results.
 
-## 10. Two open research relays
+Explore the [Open Residuals and Relay](https://github.com/sizhet/Rational-Irrationality-and-MTE-Selection-in-Intelligent-Societies/blob/v0.1.0/research/OPEN-RESIDUALS-AND-RELAY.md), [Research High-Water Marks](https://github.com/sizhet/Rational-Irrationality-and-MTE-Selection-in-Intelligent-Societies/blob/v0.1.0/research/RESEARCH-HIGH-WATER-MARKS.md), [Relay Guide](https://github.com/sizhet/Rational-Irrationality-and-MTE-Selection-in-Intelligent-Societies/blob/v0.1.0/relay/README.md) and [Relay Challenges for MBA and AI Engineers](https://github.com/sizhet/Rational-Irrationality-and-MTE-Selection-in-Intelligent-Societies/blob/v0.1.0/relay/RELAY-CHALLENGES-FOR-MBA-AND-AI-ENGINEERS.md).
 
-**MBA and Management Science:** transform management cases into qualified Management Method Assets, with explicit evidence, applicability, execution, verification, and learning history. Candidate domains include strategy, product-market fit, organizational change, operations, capital allocation, negotiation, and innovation.
+## Evidence status, citation and license
 
-**SI and AI Engineering:** implement and compare residual algorithms, persistent structural organization, group qualification, weak method inheritance, and learning control.
+This is an initial research and engineering-specification release. Conditional formal properties and deterministic synthetic examples are not empirical evidence of comparative advantage, management effectiveness, autonomous learning or society-scale deployment. No production-ready autonomous alignment system is claimed. See [Claims and Evidence](https://github.com/sizhet/Rational-Irrationality-and-MTE-Selection-in-Intelligent-Societies/blob/v0.1.0/research/CLAIMS-AND-EVIDENCE.md) and [Testable Hypotheses](https://github.com/sizhet/Rational-Irrationality-and-MTE-Selection-in-Intelligent-Societies/blob/v0.1.0/research/TESTABLE-HYPOTHESES.md).
 
-Joint capstone projects can connect domain knowledge to executable structural intelligence through the Story + Rules + Algorithm + Verification + Relay Questions paradigm. Successive cohorts may inherit qualified assets and their limitations; the educational benefit of this approach remains a research hypothesis.
+**Human Author and Research Lead:** Sizhe Tan  
+**AI Research Collaborator:** GPT-Obot (ChatGPT, OpenAI)
 
-See [relay overview](relay/README.md) and [research challenges](relay/RELAY-CHALLENGES-FOR-MBA-AND-AI-ENGINEERS.md).
+AI collaboration credit acknowledges contributions to conceptual development, structural synthesis, specification drafting, reference examples, diagrams and research review. It is not an institutional authorship claim by OpenAI. Human responsibility for research, verification and publication remains with Sizhe Tan.
 
-## 11. Relationship to the wider SI research program
+**Suggested citation:** Tan, Sizhe; GPT-Obot (ChatGPT, OpenAI; AI Research Collaborator). *Rational Irrationality and MTE Selection in Intelligent Societies (RIMTE-SI): From Heterogeneous Rationality and Collective Acceptance Thresholds to Dual-Space Alignment, Active Intervention, and Growing Society Intelligence*. Version 0.1.0.
 
-RIMTE-SI complements two related research directions:
+**Repository:** [RIMTE-SI on GitHub](https://github.com/sizhet/Rational-Irrationality-and-MTE-Selection-in-Intelligent-Societies)  
+**Citation metadata:** [CITATION.cff](https://github.com/sizhet/Rational-Irrationality-and-MTE-Selection-in-Intelligent-Societies/blob/v0.1.0/CITATION.cff)  
+**License:** [Apache-2.0](https://github.com/sizhet/Rational-Irrationality-and-MTE-Selection-in-Intelligent-Societies/blob/v0.1.0/LICENSE)  
+**DOI:** To be added after the version-specific Zenodo record has been registered and verified.
 
-- **DSMEI — Dual-System Mountain-Echo Intelligence:** interaction intelligence, Calling–Echoing–Grouping, and cross-system perspective translation.
-- **BUSI — Brain Unit Society Intelligence:** autonomous cooperation, progressive handshaking, structural contracts, and collective learning.
-- **RIMTE-SI:** alignment and evolution intelligence through dual residuals, qualified intervention, and growing methods.
+Please cite the exact tagged/archived version when using research assets, and preserve the assumptions, evidence boundaries and applicable license.
 
-The three frameworks offer complementary research responsibilities, not a validated integrated platform. MTE (Minimal Threshold Evolution) remains distinct from MET (Method Evolution and Transfer).
-
-## 12. Publication and release checklist
-
-Before publishing v0.1.0:
-
-- Confirm the actual repository inventory and all relative links.
-- Complete and inspect the planned figures; check mathematical labels and evidence-status captions.
-- Execute the reference programs and record actual results and environment details.
-- Confirm authorship, citation metadata, and the final license.
-- Validate `CITATION.cff` and `.zenodo.json` against the applicable schemas.
-- Ensure the ResearchGate overview reflects the final repository content.
-- Publish the release tag only after the above checks; record the assigned DOI and actual publication date when available.
-
-See [CHANGELOG](CHANGELOG.md) for version history and [FUTURE-DIRECTIONS](FUTURE-DIRECTIONS.md) for proposed research priorities. Cite using [CITATION.cff](CITATION.cff). No DOI or license is asserted in these candidate release notes.
-
-## 13. Invitation
-
-We invite researchers to inherit the qualified intelligence of this release without inheriting its conclusions uncritically. Bring new cases, stronger baselines, counterexamples, alternative methods, and independent verification.
-
-The intended legacy of v0.1.0 is not a finished theory of intelligent societies, but an open research seed from which increasingly capable, independently accountable, and freely cooperating intelligent systems may grow.
+**Research high-water marks are starting platforms, not finish lines.**

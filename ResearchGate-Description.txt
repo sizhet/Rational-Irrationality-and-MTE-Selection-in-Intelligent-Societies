@@ -1,0 +1,19 @@
+Rational Irrationality and MTE Selection in Intelligent Societies (RIMTE-SI) — v0.1.0
+
+A rationally preferred solution need not be collectively adoptable, and an adoptable solution need not be rationally optimal. RIMTE-SI investigates this tension through Structural Intelligence (SI) and Minimal Threshold Evolution (MTE): viable evolutionary entry may precede optimal selection.
+
+The framework represents Rational Space and Selection Space as independently evolving structures. Qualified perspective mapping, Two-Ways CCC and directional residuals guide four families of active intervention. Three composable algorithms—Dual-Residual Driven Space Alignment (DRDSA), Pairwise Space Alignment (PSA), and Unaligned AND (UA-AND)—support local diagnosis, persistent pairwise relations and shared residual discovery. Unaligned Group Differential Trees (UGDTs) organize subgroup differences, while Growing Alignment Method Learning (GAML) investigates qualified method reuse, adaptation and learning from counterexamples.
+
+The research distinguishes shared residuals from shared causes, shared methods and collective execution feasibility. It also examines threshold debt, lock-in and evolutionary freedom. Its proposed interfaces to Dual-System Mountain-Echo Intelligence (DSMEI) and Brain Unit Society Intelligence (BUSI) support the investigation of voluntary cooperation without conflating shared intelligence with shared authority.
+
+Two open research relays invite MBA and management researchers to develop reusable Management Method Assets, and SI and AI engineers to build independently verifiable structural algorithms and learning systems.
+
+Version 0.1.0 presents 24 papers, 12 candidate specifications, 12 reference laboratories, 8 extensions, 16 revised figures and an open validation roadmap. Conditional formal properties and synthetic examples do not establish empirical superiority, management effectiveness or operational society-scale intelligence. Independent experiments, stronger baselines and counterexamples are welcome.
+
+Human Author and Research Lead: Sizhe Tan
+AI Research Collaborator: GPT-Obot (ChatGPT, OpenAI)
+License: Apache-2.0
+Repository: https://github.com/sizhet/Rational-Irrationality-and-MTE-Selection-in-Intelligent-Societies
+DOI: Pending version-specific registration.
+
+Keywords: Structural Intelligence; Minimal Threshold Evolution; dual-space alignment; active intervention; method learning; collective intelligence; evolutionary freedom; management intelligence.
